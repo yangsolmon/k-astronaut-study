@@ -1,0 +1,5 @@
+.claude/
+__pycache__/
+tools/src/
+tools/fonts_sub/
+tools/*.log

@@ -1,0 +1,490 @@
+{
+ "whipple1947": {
+  "short": "Whipple (1947)",
+  "cite": "Whipple, F. L. Meteorites and Space Travel. The Astronomical Journal, 52 (1161), p. 131, 1947.",
+  "summary": [
+   "하버드 대학 천문학자 프레드 휘플이 1947년 미국 천문학회지에 발표한 짧은 글로, 유성체가 장래의 우주 여행에 미칠 위험을 다룬다.",
+   "유성(流星) 관측 자료로부터 우주선이 만나게 될 작은 입자의 수와 속도를 추정하고, 이 입자들이 우주선 외벽을 뚫을 가능성을 논의했다.",
+   "가장 널리 인용되는 착상은 우주선 본체 바깥에 얇은 '유성체 범퍼'를 일정한 간격을 두고 설치하자는 제안이다.",
+   "얇은 바깥판이 고속 입자와 부딪치면 입자가 부서지거나 기화하여 안쪽 벽에는 에너지가 넓게 분산된 상태로 도달한다는 생각이다.",
+   "이 개념은 이후 '휘플 실드(Whipple shield)'라 불리며 우주선 미소유성체·궤도 쓰레기(MMOD) 방호의 기본 구조가 되었다.",
+   "NASA 존슨우주센터의 MMOD 방호 설계 지침(Christiansen et al. 2009)은 휘플의 이 제안을 휘플 실드의 기원으로 소개한다.",
+   "논문이 나온 1947년에는 인공 궤도 쓰레기라는 개념이 아직 없었으므로, 위협 대상은 자연 유성체였다.",
+   "이 책에서는 원문을 직접 확인하지 못했으므로 서지 정보와 NASA 문헌의 설명만을 바탕으로 요지를 적었다."
+  ]
+ },
+ "christiansen2009": {
+  "short": "Christiansen et al. (2009) — MMOD 방호 설계 핸드북",
+  "cite": "Christiansen, E. L., et al. Handbook for Designing MMOD Protection. JSC-64399 Version A, NASA/TM-2009-214785. Houston: NASA Johnson Space Center, 28 January 2009.",
+  "url": "https://ntrs.nasa.gov/citations/20090010053",
+  "summary": [
+   "NASA 존슨우주센터 초고속충돌기술(HVIT) 그룹이 우주선 MMOD 방호 설계에 필요한 지식을 정리한 155쪽 분량의 기술 핸드북이다.",
+   "휘플 실드의 원리(범퍼–간격–후면벽)와 파편 구름(debris cloud)의 생성·확산 과정을 고속 촬영 사진과 함께 설명한다.",
+   "MMOD 위험은 임무 기간과 우주선 크기에 거의 비례해 증가하며, 진행 방향을 향한 면이 뒷면보다 약 20배 많은 충돌을 받는다고 지적한다.",
+   "단일벽(쿠르-팔레 식), 휘플 실드, 넥스텔/케블라 스터프드 휘플, 다중 충격 실드, 메시 이중 범퍼 실드의 탄도한계식(BLE)을 제시한다.",
+   "3중벽 실드는 같은 방호 수준에서 2중벽 알루미늄 실드보다 실드 질량을 50% 이상 줄일 수 있다고 정리한다.",
+   "2단 경가스총은 약 7 km/s까지 발사할 수 있어 평균 9 km/s인 궤도 쓰레기 위협의 약 40%만 직접 모사할 수 있다고 밝힌다.",
+   "그래서 탄도한계식은 시험·해석 모델·하이드로코드 수치모사를 결합해 1~16 km/s(궤도 쓰레기), 11~72 km/s(미소유성체) 범위로 확장된다.",
+   "BUMPER 코드의 위험 평가 절차(PNP=exp(−N))와 ISS 형상 모델(약 15만 개 요소, 500개 이상의 실드 영역)을 소개한다."
+  ],
+  "quotes": [
+   {
+    "orig": "Fred Whipple proposed in the 1940s a meteoroid shield for spacecraft consisting of a thin “sacrificial” bumper followed at a distance from a rear wall [9].",
+    "ko": "프레드 휘플은 1940년대에 얇은 '희생용' 범퍼와 그로부터 일정 거리 떨어진 후면벽으로 이루어진 우주선용 유성체 실드를 제안했다.",
+    "loc": "p. 2"
+   }
+  ]
+ },
+ "christiansen2006": {
+  "short": "Christiansen et al. (2006) — Space Station MMOD Shielding",
+  "cite": "Christiansen, E. L., Nagy, K., Lear, D. M., Prior, T. G. Space Station MMOD Shielding. IAC-06-B6.3.05, 57th International Astronautical Congress, Valencia, 2006.",
+  "url": "https://ntrs.nasa.gov/citations/20060026214",
+  "summary": [
+   "국제우주정거장(ISS)의 MMOD 방호 요구조건과 실드 구성, 위험 평가 현황을 정리한 국제우주대회 발표 논문이다.",
+   "ISS 전체에 대해 10년 동안 실드 관통 확률 24% 미만(무관통 확률 0.76 이상), 치명적 관통 확률 5% 미만(0.95 이상)을 요구한다.",
+   "요구조건은 모듈별 표면적(m²)과 노출 기간(년)에 따라 PNP = 0.99999^(면적×기간) 식으로 각 요소에 배분된다.",
+   "수백 종의 실드가 위치에 따라 재료·질량·두께·부피를 달리하며, 대표 형식은 휘플 실드와 스터프드 휘플 실드라고 설명한다.",
+   "스터프드 휘플 실드는 충돌이 잦은 전면과 좌우 측면에 쓰이며, 미국 실험 모듈 원통부의 약 절반을 덮는다.",
+   "ISS 실드의 범퍼–벽 간격은 대체로 10~30 cm이며 발사체 페어링이 허용하는 최대 간격을 쓴다.",
+   "실드가 잘 갖춰진 요소들은 면적의 85%를 차지하지만 관통 위험의 14%만 차지하며, 평균 방호 능력은 약 1 cm이다.",
+   "반대로 서비스 모듈·소유스·프로그레스 등은 면적의 15%이지만 관통 위험의 86%를 차지해 보강 실드가 추진되었다."
+  ],
+  "quotes": [
+   {
+    "orig": "Many hundreds of MMOD shields protect ISS elements, differing by location and in materials of construction, mass, thickness and volume.",
+    "ko": "수백 종의 MMOD 실드가 ISS 각 요소를 보호하며, 실드는 위치에 따라 재료, 질량, 두께, 부피가 서로 다르다.",
+    "loc": "p. 3"
+   }
+  ]
+ },
+ "johnson2009": {
+  "short": "Johnson & Klinkrad (2009) — ISS와 우주 쓰레기 환경: 10년",
+  "cite": "Johnson, N. L., Klinkrad, H. The International Space Station and the Space Debris Environment: 10 Years On. Proceedings of the 5th European Conference on Space Debris, Darmstadt, 30 March–2 April 2009 (NTRS 20090004997).",
+  "url": "https://ntrs.nasa.gov/citations/20090004997",
+  "summary": [
+   "NASA 궤도쓰레기프로그램실(ODPO)과 ESA 우주쓰레기실의 책임자가 ISS 운용 첫 10년의 우주 쓰레기 경험을 정리한 논문이다.",
+   "ISS 핵심 표면의 다층 실드는 10 km/s로 부딪치는 지름 1 cm 크기의 궤도 쓰레기까지 견디도록 설계되었다고 밝힌다.",
+   "조립 완료 시 실드 총질량은 23톤 이상, ISS 질량의 5% 이상이 될 것으로 보았다.",
+   "10 cm보다 큰 물체는 추적되므로 회피할 수 있고, 남은 위협은 추적되지 않으면서 실드를 뚫을 수 있는 1~10 cm 입자라고 정리한다.",
+   "ISS는 하루 최소 3번 72시간 앞까지의 근접 위험을 계산하고, 충돌확률이 0.0001을 넘으면 원칙적으로 회피 기동을 한다.",
+   "회피 기동은 보통 진행 방향으로 약 1 m/s 증속하며, 기동 후 궤도도 미리 점검해 새로운 위험을 만들지 않도록 한다.",
+   "1999~2008년의 회피 기동 8회(왕복선 수행 2회 포함)를 표로 정리했다.",
+   "첫 4.5년간 7회였던 기동이 다음 5.5년간 1회로 줄어든 것은 환경 개선이 아니라 컨정션 평가 절차 개선 덕분이라고 설명한다."
+  ],
+  "quotes": [
+   {
+    "orig": "This dramatic reduction in collision avoidance maneuver frequency can be attributed primarily to improved conjunction assessment processes, not an improved orbital debris environment (Reference 7).",
+    "ko": "충돌 회피 기동 빈도가 이처럼 극적으로 줄어든 것은 궤도 쓰레기 환경이 개선되어서가 아니라 주로 컨정션 평가 절차가 개선되었기 때문이다.",
+    "loc": "p. 4"
+   }
+  ]
+ },
+ "hyde2019": {
+  "short": "Hyde, Christiansen & Lear (2019) — ISS의 MMOD 손상 관측",
+  "cite": "Hyde, J. L., Christiansen, E. L., Lear, D. M. Observations of MMOD Impact Damage to the ISS. First International Orbital Debris Conference, Sugar Land, Texas, December 2019 (NTRS 20190033989).",
+  "url": "https://ntrs.nasa.gov/citations/20190033989",
+  "summary": [
+   "국제우주정거장에서 관찰된 미소유성체·궤도 쓰레기(MMOD) 손상을 관측 방법별로 정리한 논문이다.",
+   "ISS 창문에서 찍은 사진으로 수백 곳의 손상 지점이 기록되었으며, 이 방법으로는 대개 지름 5 mm 이상의 손상만 보인다.",
+   "우주유영 중 근접 촬영, 로봇팔 카메라, 외부 고해상도 카메라 영상도 손상 조사에 쓰인다.",
+   "우주왕복선 시대에는 ISS에서 교체한 궤도 교체 장치(ORU)와 재사용 보급 모듈을 지상으로 가져와 정밀 검사할 수 있었다.",
+   "보급 모듈은 2001~2011년 11회 비행에서 총 59.4일 동안 ISS에 붙어 있었고, 귀환 장비 검사로 1,400건이 넘는 충돌 기록이 수집되었다.",
+   "2019년 중반 ISS 전체 노출 면적은 약 12,603 m²이며, 이 가운데 미국 측 태양전지판이 약 4,725 m²로 가장 크다.",
+   "태양전지판, 미국·러시아 창문, 우주유영 손잡이, 방열판, 러시아 FGB 모듈의 대표적 손상 사례를 설명한다.",
+   "손잡이의 날카로운 충돌 크레이터 가장자리는 우주복 장갑을 손상시킬 수 있어 운용상 주의 대상이 되었다."
+  ],
+  "quotes": [
+   {
+    "orig": "Several hundred MMOD damage sites on ISS have been documented using imagery taken from ISS windows.",
+    "ko": "ISS 창문에서 촬영한 영상으로 수백 곳의 MMOD 손상 지점이 기록되었다.",
+    "loc": "Abstract"
+   }
+  ]
+ },
+ "cline2026": {
+  "short": "Cline et al. (2026) — NASA HVIT 그룹 개요",
+  "cite": "Cline, C. J., II, Cowardin, H. M., Lawson, C. S., Prior, T. G., et al. A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations. 18th Hypervelocity Impact Symposium, Monterey, California, 1–6 November 2026 (NTRS 20260001987, abstract).",
+  "url": "https://ntrs.nasa.gov/citations/20260001987",
+  "summary": [
+   "NASA 존슨우주센터 초고속충돌기술(HVIT) 그룹의 현재 역량을 소개하는 2026년 초고속충돌 심포지엄 발표 초록이다.",
+   "HVIT는 40년 넘게 우주선·위성·우주복을 MMOD 충돌로부터 보호하는 연구와 분석을 맡아 온 NASA의 주 조직이다.",
+   "임무별 MMOD 안전 요구조건을 정하는 단계부터 프로그램 지도부와 긴밀히 협력하는 것을 최우선 과제로 꼽는다.",
+   "위험 평가의 핵심 도구는 BUMPER 코드로, 유한요소 형상 모델에 환경을 적용해 실드 영역별로 파손을 일으키는 충돌을 합산한다.",
+   "화이트샌즈 시험시설(WSTF)과 협력하여 해마다 평균 350~400회의 초고속 충돌 시험을 수행한다.",
+   "시험 자료로 새 탄도한계식을 만들거나 기존 식을 특수한 실드 구성에 맞게 보정한다.",
+   "하이드로코드 수치모사는 시험 속도를 넘어서는 실제 충돌 조건으로 자료를 확장하는 데 쓰이며, 달·화성 임무로 갈수록 비중이 커진다.",
+   "귀환한 우주 노출 하드웨어는 ISS의 작은 부품부터 민간 유인·화물 우주선 전체까지 가능한 한 검사한다."
+  ],
+  "quotes": [
+   {
+    "orig": "In partnership with White Sands Test Facility (WSTF), HVIT conducts, on average, around 350-400 hypervelocity tests each year.",
+    "ko": "HVIT는 화이트샌즈 시험시설(WSTF)과 협력하여 해마다 평균 350~400회의 초고속 충돌 시험을 수행한다.",
+    "loc": "p. 3"
+   }
+  ]
+ },
+ "odqn2010wfpc2": {
+  "short": "NASA ODPO (2010) — 허블 WFPC2 방열판 MMOD 검사",
+  "cite": "NASA Orbital Debris Program Office. MMOD Inspection of the HST Wide Field Planetary Camera 2 Radiator Update. Orbital Debris Quarterly News, 14 (1), pp. 3–4, January 2010 (see also ODQN 13 (3), July 2009, pp. 2–3).",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv14i1.pdf",
+  "summary": [
+   "2009년 5월 STS-125 마지막 허블 정비 임무에서 회수한 광시야행성카메라 2(WFPC2)의 방열판을 검사한 결과를 보고한 기사이다.",
+   "방열판은 2.2 m × 0.8 m 크기로 1993년 설치 이후 약 16년간 우주에 노출되었으며, 4 mm 두께 알루미늄판에 흰색 열제어 페인트가 칠해져 있다.",
+   "검사는 NASA ODPO가 주도하고 고다드 허블 프로그램, 존슨 큐레이션실, 초고속충돌기술시설, 마셜 유성체환경실이 참여했다.",
+   "고다드우주센터에서 6주 동안 레이저 스캐너와 디지털 현미경으로 약 300 µm보다 큰 흔적을 조사했다.",
+   "모두 685개의 MMOD 충돌 흔적이 확인·기록되었다.",
+   "가장 큰 흔적은 크레이터 지름 1.6 mm, 주변 박리 영역 약 1.4 cm였다.",
+   "대부분의 충돌은 페인트층을 뚫지 못했지만, 일부는 페인트를 관통해 금속까지 파고들었다.",
+   "같은 재료의 표적에 대한 초고속 충돌 시험으로 흔적 크기를 입자 크기로 환산하고, 허블의 자세 이력으로 충돌을 모델링할 계획이었다."
+  ],
+  "quotes": [
+   {
+    "orig": "By the end of the inspection, a total of 685 MMOD impact features were identified and documented.",
+    "ko": "검사가 끝났을 때 모두 685개의 MMOD 충돌 흔적이 확인·기록되었다.",
+    "loc": "p. 3"
+   }
+  ]
+ },
+ "odqn2007sts115": {
+  "short": "Hyde et al. (2007) — STS-115 왕복선 화물칸 문 방열판 충돌 조사",
+  "cite": "Hyde, J., Christiansen, E., Lear, D., Kerr, J., Lyons, F., Yasensky, J. Investigation of MMOD Impact on STS-115 Shuttle Payload Bay Door Radiator. Orbital Debris Quarterly News, 11 (3), pp. 2–5, NASA ODPO, July 2007.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i3.pdf",
+  "summary": [
+   "2006년 STS-115 임무 후 케네디우주센터 검사에서 발견된 우주왕복선 화물칸 문 방열판의 대형 MMOD 충돌 흔적을 분석한 기사이다.",
+   "궤도선의 화물칸 문 안쪽에는 방열판 8장이 있으며, 알루미늄 표면판과 벌집 구조 코어로 되어 있다.",
+   "충돌은 우측 4번 방열판의 경첩선 근처에서 일어났으며, 궤도선 방열판에서 기록된 것 가운데 가장 컸다.",
+   "앞쪽 표면판의 구멍은 지름 2.74 mm였고, 뒤쪽 표면판에는 0.76 mm 구멍과 6.8 mm 길이의 균열이 생겼다.",
+   "벌집 코어 약 31개 셀이 손상되었고, 지름 약 25 mm 영역이 영향을 받았다.",
+   "주사전자현미경·에너지분산 X선 분석으로 유리섬유 복합재 잔류물이 발견되어, 회로기판 조각이 충돌체였던 것으로 추정되었다.",
+   "회로기판 재질의 투사체를 써서 12회의 초고속 충돌 시험을 수행해 관측된 손상을 재현하려 했다.",
+   "4.14 km/s, 45° 조건의 시험(HITF07017)이 관측 손상과 비교적 잘 맞았다."
+  ],
+  "quotes": [
+   {
+    "orig": "The features of this impact make it the largest ever recorded on an orbiter payload bay door radiator.",
+    "ko": "이 충돌 흔적은 궤도선 화물칸 문 방열판에서 기록된 것 가운데 가장 크다.",
+    "loc": "p. 3"
+   }
+  ]
+ },
+ "odqn1999": {
+  "short": "NASA ODPO (2000) — ISS 첫 충돌 회피 기동",
+  "cite": "NASA Orbital Debris Program Office. ISS Performs First Collision Avoidance Maneuver. Orbital Debris Quarterly News, 5 (1), p. 8, January 2000.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv5i1.pdf",
+  "summary": [
+   "국제우주정거장이 1999년 10월 처음으로 충돌 회피 기동을 수행한 경위를 전한 기사이다.",
+   "회피 대상은 1998년 8월 오브콤 위성 8기를 발사한 페가수스 로켓의 상단(HAPS, 1998-046K, 미국 위성번호 25422)이었다.",
+   "미 우주사령부 분석관이 10월 24일 늦게 존슨우주센터에 10월 27일의 근접 가능성을 알렸다.",
+   "추가 추적 결과 충돌확률은 약 0.3%로 낮았지만 ISS 비행 규칙의 기준을 넘었기 때문에 기동이 준비되었다.",
+   "자랴 모듈의 추진계로 1 m/s의 순방향 기동을 계획했으며, 약 30 kg의 추진제가 필요했다.",
+   "휴스턴과 모스크바 관제센터의 협력으로 근접 18시간 전에 ISS 자세를 바꾸고 5초간 엔진을 분사했다.",
+   "그 결과 1 km 미만이 될 뻔한 최근접 거리가 140 km 이상으로 벌어졌다.",
+   "이 상단은 추진제 소진 기동으로 근지점을 낮춰 25년 안에 자연 소멸하도록 처리된 물체였다."
+  ],
+  "quotes": [
+   {
+    "orig": "Instead of a miss distance of less than one kilometer, ISS and the Pegasus stage passed at a safe separation of more than 140 km.",
+    "ko": "1 km 미만이 될 뻔했던 최근접 거리 대신, ISS와 페가수스 상단은 140 km 이상의 안전한 거리를 두고 지나갔다.",
+    "loc": "p. 8"
+   }
+  ]
+ },
+ "corley2016": {
+  "short": "Corley (2016) — ISS 쓰레기 회피 절차",
+  "cite": "Corley, B. International Space Station Debris Avoidance Process. Orbital Debris Quarterly News, 20 (4), pp. 7–8, NASA ODPO, October 2016.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv20i4.pdf",
+  "summary": [
+   "NASA 존슨우주센터 비행운용 담당자가 ISS 쓰레기 회피 기동(DAM) 절차와 그 개선 과정을 설명한 기고이다.",
+   "미 제18우주관제대대가 하루 3번 ISS를 전체 카탈로그와 대조해, 72시간 안에 ±2 km(수직)×25 km×25 km 상자 안으로 들어올 물체를 궤도운용계획관(TOPO)에 통보한다.",
+   "TOPO는 충돌확률(Pc)을 계산해 휴스턴과 모스크바 관제팀에 알리고, 새 추적 자료가 들어올 때마다 Pc를 갱신한다.",
+   "기동 기준은 상황에 따라 달라, 유인 소유스가 접근 중이면 1/100, 평상시에는 1/100,000을 넘으면 기동을 고려한다.",
+   "ISS의 추진은 러시아 구역이 담당하며, 서비스 모듈 엔진이나 도킹한 프로그레스(과거에는 ATV)가 기동을 수행한다.",
+   "예전에는 기동마다 명령 스크립트(사이클로그램)를 새로 만들고 검증하느라 하루가 걸릴 수 있었다.",
+   "24시간 이내 경보로 기동할 수 없을 때는 승무원이 해치를 닫고 소유스로 대피했으며, 이런 대피는 2009~2015년 네 차례 있었다.",
+   "2012년 말 도입된 사전 결정 회피 기동(PDAM)은 미리 탑재된 명령으로 두 번의 명령 후 정확히 1시간 뒤 0.5 m/s 기동을 자동 수행한다."
+  ],
+  "quotes": [
+   {
+    "orig": "For example, if a visiting vehicle such as a crewed Soyuz has launched and is inbound to arrive at the ISS, it takes a higher Pc (collision risk greater than 1 in 100) to warrant a DAM than if the ISS is in the middle of quiescent operations (collision risk greater than 1 in 100,000).",
+    "ko": "예를 들어 유인 소유스 같은 방문 우주선이 발사되어 ISS로 오는 중이라면, ISS가 평상 운용 중일 때(충돌 위험 1/100,000 초과)보다 더 높은 Pc(충돌 위험 1/100 초과)가 되어야 회피 기동을 한다.",
+    "loc": "p. 7"
+   }
+  ]
+ },
+ "odqn2022iss": {
+  "short": "NASA ODPO (2022) — ISS, 러시아 ASAT 파편 회피",
+  "cite": "NASA Orbital Debris Program Office. International Space Station Maneuvers to Avoid Another Russian ASAT Fragment. Orbital Debris Quarterly News, 26 (4), pp. 1–2, December 2022.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv26i4.pdf",
+  "summary": [
+   "ODQN 26권 4호(2022년 12월) 1~2쪽 기사로, 이 장에서는 ASAT 파편이 몇 달 뒤 ISS의 회피 기동으로 이어진 사례로 인용했다.",
+   "회피 대상은 국제 표식 1982-092BMN, 카탈로그 번호 51561인 대형 파편이었다.",
+   "코스모스 1408은 2021년 11월 15일 러시아의 위성 요격 시험으로 파괴되었으며, 시험 전 궤도는 490 × 465 km였다.",
+   "많은 파편이 원래 궤도보다 원지점이 훨씬 높은 궤도로 흩어졌고, 대기 항력으로 고도가 낮아지면서 ISS 궤도와 겹치게 되었다.",
+   "이 기동으로 ISS의 원지점과 근지점은 각각 약 0.4 km, 1.3 km 높아졌다.",
+   "같은 해 6월에도 코스모스 1408 파편을 피하는 기동이 있었으며, 이번이 이 사건 파편에 대한 두 번째 기동이었다.",
+   "1999년 이후 추적 가능한 물체를 피하기 위한 ISS의 충돌 회피 기동은 모두 32회가 되었다."
+  ]
+ },
+ "odqn2025a": {
+  "short": "NASA ODPO (2025a) — ISS, 두 차례 쓰레기 회피",
+  "cite": "NASA Orbital Debris Program Office. ISS Maneuvers Twice to Avoid Debris. Orbital Debris Quarterly News, 29 (2), p. 1, May 2025.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv29i2.pdf",
+  "summary": [
+   "ODQN 29권 2호(2025년 5월) 1쪽 기사로, 이 장에서는 2024년 11월의 연속 기동과 기동 빈도·태양 활동 그래프의 출처로 썼다.",
+   "11월 19일 03:24 GMT의 PDAM은 2015년 배터리 폭발로 부서진 DMSP 5D-2 F13의 파편(40680번)을 겨냥했다.",
+   "엿새 뒤인 11월 25일 03:30 GMT의 PDAM은 2007년 펑윈-1C 위성 요격 시험 파편(30423번)을 피하기 위한 것이었다.",
+   "두 기동을 더해 1999년 이후 미 우주감시망 추적 물체를 피한 ISS 기동은 40회가 되었다.",
+   "기사는 기동 빈도에 영향을 주는 변수로 정거장 궤도를 가로지르는 물체 수, 감시망의 추적 능력과 임무 배정, 태양 활동을 나열한다.",
+   "연도별 기동 횟수 막대와 F10.7 곡선을 겹친 그림으로 기동과 태양 활동의 강한 상관을 보여 준다.",
+   "태양 주기 25가 2025년 극대 이후 내려가면 PDAM도 줄어들 것으로 전망한다."
+  ],
+  "quotes": [
+   {
+    "orig": "These two PDAMs increased the total number of collision avoidance maneuvers conducted by the ISS to mitigate high-risk conjunctions with objects tracked by the Space Surveillance Network (SSN) to a total of 40 since 1999.",
+    "ko": "이 두 번의 PDAM으로 우주감시망(SSN)이 추적하는 물체와의 고위험 근접을 줄이기 위해 ISS가 수행한 충돌 회피 기동은 1999년 이후 모두 40회가 되었다.",
+    "loc": "p. 1"
+   }
+  ]
+ },
+ "odqn2025b": {
+  "short": "NASA ODPO (2025b) — ISS, 다시 쓰레기 회피",
+  "cite": "NASA Orbital Debris Program Office. International Space Station Maneuvers Again to Avoid Debris. Orbital Debris Quarterly News, 29 (3), p. 1, September 2025.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv29i3.pdf",
+  "summary": [
+   "ODQN 29권 3호(2025년 9월) 1쪽의 짧은 소식으로, 이 장에서는 ISS 회피 기동 누적 횟수의 최신 기준점으로 인용했다.",
+   "2025년 4월 30일 22:10 GMT, ISS는 그해 처음으로 사전 결정 회피 기동(PDAM)을 실행했다.",
+   "상대는 국제 표식 2005-024L(35272번)로, 여러 차례 고위험 근접을 되풀이한 물체였다.",
+   "이 물체는 2005년 SJ-7 위성을 쏘아 올린 창정 2D 상단(28738번)에서 떨어져 나온 것으로 추정된다.",
+   "기동으로 정거장 고도는 약 0.53 km 높아졌다.",
+   "기사는 이 기동을 포함해 미 우주감시망 추적 물체를 피한 ISS의 기동이 1999년 이후 41회라고 집계한다.",
+   "오래된 상단 관련 잔해도 수십 년 뒤까지 유인 정거장의 운용 부담이 된다는 점을 보여 준다."
+  ],
+  "quotes": [
+   {
+    "orig": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential collisions with objects tracked by the U.S. Space Surveillance Network (SSN) to a total of 41 since 1999.",
+    "ko": "이 PDAM으로 미 우주감시망(SSN)이 추적하는 물체와의 충돌 가능성을 피하기 위해 ISS가 수행한 충돌 회피 기동은 1999년 이후 모두 41회가 되었다.",
+    "loc": "p. 1"
+   }
+  ]
+ },
+ "nasa2026ca": {
+  "short": "NASA (2026) — 컨정션 평가·충돌 회피 모범사례 핸드북 1권",
+  "cite": "NASA Office of the Chief Engineer. NASA Spacecraft Conjunction Assessment and Collision Avoidance Best Practices Handbook, Volume 1: Best Practices. NASA-SP-20205011318/REV2-VOL1, August 2026.",
+  "url": "https://ntrs.nasa.gov/citations/20260000453",
+  "summary": [
+   "NASA 수석엔지니어실이 우주선 운용자를 위해 컨정션 평가(CA)와 충돌 회피의 모범사례를 정리한 핸드북의 두 번째 개정판(2권 체제 중 1권)이다.",
+   "미 우주군 제18·19우주방어대대(18 SDS, 19 SDS)가 미국 우주물체 카탈로그를 유지하고 미 우주사령부를 대신해 24시간 비행안전 지원을 제공한다고 설명한다.",
+   "19 SDS는 컨정션 평가와 발사 컨정션 평가를, 18 SDS는 고급 분석·센서 최적화·유인 비행 지원·재진입 평가를 맡는다.",
+   "ISS와 방문 우주선은 존슨우주센터 비행운용국의 TOPO가, 유인 비행이 아닌 NASA 위성은 고다드우주센터의 CARA 프로그램이 위험 평가를 맡는다.",
+   "스크리닝 결과는 컨정션 데이터 메시지(CDM)로 전달되며, 운용자는 궤도력과 공분산을 제공하고 기동 계획을 공유해야 한다.",
+   "충돌 가능성 지표로 가장 오래되고 널리 쓰이는 충돌확률(Pc)을 기본으로 쓰도록 권고한다.",
+   "Pc 계산에는 Foster & Estes(1992)가 도입한 2차원 방법과 Coppola(2012)의 3차원 방법이 있으며, CARA가 계산 소프트웨어를 무료 공개한다.",
+   "업계는 사건당 Pc 1×10⁻⁴(1만분의 1)를 회피 기준으로 쓰는 데 폭넓게 수렴했으며, 보수적인 임무는 1×10⁻⁵를 택할 수 있다."
+  ],
+  "quotes": [
+   {
+    "orig": "In the conjunction assessment mission area, however, there has been broad convergence on a per-event Pc mitigation threshold value of 1E-04, meaning that remediation actions are recommended when the likelihood of collision is greater than 1 in 10,000.",
+    "ko": "그러나 컨정션 평가 분야에서는 사건당 Pc 회피 기준값 1E-04에 대한 폭넓은 수렴이 이루어졌다. 즉 충돌 가능성이 1만분의 1보다 크면 위험 완화 조치를 권고한다.",
+    "loc": "Sec. 6"
+   }
+  ]
+ },
+ "esa2016s1a": {
+  "short": "ESA (2016) — 센티넬-1A, 우주 입자에 맞다",
+  "cite": "European Space Agency. Copernicus Sentinel-1A satellite hit by space particle. ESA news, 31 August 2016.",
+  "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Copernicus_Sentinel-1A_satellite_hit_by_space_particle",
+  "summary": [
+   "고도 700 km를 도는 코페르니쿠스 센티넬-1A 위성의 태양전지판이 2016년 8월 23일 밀리미터 크기의 입자에 맞은 사실을 알린 ESA 기사이다.",
+   "8월 23일 17:07 GMT에 태양전지판 출력이 갑자기 조금 떨어졌고, 같은 시각 위성 자세와 궤도에도 작은 변화가 측정되었다.",
+   "다름슈타트 관제센터는 우주 쓰레기나 미소유성체의 충돌을 의심했다.",
+   "원래 2014년 4월 발사 직후 태양전지판 전개를 확인하려고 실었던 탑재 카메라를 다시 켜서 충돌 부위를 촬영했다.",
+   "사진에는 태양전지판 구조에 지름 약 40 cm의 손상 영역이 보였고, 자세 변화율 자료대로 뒷면에서 맞은 것으로 확인되었다.",
+   "자세·궤도 변화와 일반적인 파편 속도 등으로 추정한 입자 크기는 수 밀리미터였다.",
+   "ESA 우주쓰레기실장 홀거 크라크는 이런 충돌이 예상 밖은 아니며, 지상에서는 보통 약 5 cm보다 큰 물체만 추적·회피할 수 있다고 설명했다.",
+   "출력 감소는 전체 발전량에 비해 작았고 위성의 정상 운용에는 영향이 없었다."
+  ],
+  "quotes": [
+   {
+    "orig": "These very small objects are not trackable from the ground, because only objects greater than about 5 cm can usually be tracked and, thus, avoided by manoeuvring the satellites.",
+    "ko": "이렇게 아주 작은 물체는 지상에서 추적할 수 없다. 보통 약 5 cm보다 큰 물체만 추적할 수 있고, 따라서 위성을 기동하여 피할 수 있기 때문이다.",
+    "loc": "Holger Krag 인용"
+   }
+  ]
+ },
+ "esa2019aeolus": {
+  "short": "ESA (2019a) — ESA 위성, 대형 컨스텔레이션을 피하다",
+  "cite": "European Space Agency. ESA spacecraft dodges large constellation. ESA Space Safety news, 3 September 2019.",
+  "url": "https://www.esa.int/Space_Safety/ESA_spacecraft_dodges_large_constellation",
+  "summary": [
+   "ESA가 처음으로 대형 컨스텔레이션 위성과의 충돌을 피하려고 자사 위성을 기동한 사례를 전한 기사이다.",
+   "지구 관측 위성 아이올로스(Aeolus)와 스페이스X 스타링크 44 사이에 2019년 9월 2일 11:02 UTC의 근접이 미국 자료로 예측되었다.",
+   "ESA 우주쓰레기실은 예상 최근접 거리, 조우 기하, 궤도 정보의 불확실성을 결합해 충돌확률을 계산했다.",
+   "확률이 계속 높아지자 8월 28일 스타링크 측에 연락했고, 스타링크 팀은 당장은 조치할 계획이 없다고 답했다.",
+   "ESA의 회피 기준은 충돌확률 1만분의 1 초과이며, 목요일 저녁 처음으로 이 기준에 도달했다.",
+   "고도를 350 m 높이는 기동이 준비되었고, 최종 결정 시점의 확률은 약 1,000분의 1로 기준의 10배였다.",
+   "9월 2일 10:14, 10:17, 10:18 UTC에 반 궤도 앞서 추력기를 분사했고, 근접 예측 시각 약 30분 뒤 위성이 정상 교신했다.",
+   "ESA 회피 기동의 90%는 통제 불능의 우주 쓰레기 때문이라고 밝혔다."
+  ],
+  "quotes": [
+   {
+    "orig": "This example shows that in the absence of traffic rules and communication protocols, collision avoidance depends entirely on the pragmatism of the operators involved,",
+    "ko": "이 사례는 교통 규칙과 통신 규약이 없는 상황에서 충돌 회피가 전적으로 관련 운용자들의 실용적 판단에 달려 있음을 보여 준다.",
+    "loc": "Holger Krag 인용"
+   }
+  ]
+ },
+ "esa2019auto": {
+  "short": "ESA (2019b) — 충돌 회피의 자동화",
+  "cite": "European Space Agency. Automating collision avoidance. ESA Space Safety news, 22 October 2019.",
+  "url": "https://www.esa.int/Space_Safety/Space_Debris/Automating_collision_avoidance",
+  "summary": [
+   "ESA가 기계학습을 이용한 충돌 회피 자동화 시스템을 준비하고 있음을 알린 기사이다.",
+   "새 시스템은 충돌 위험을 자동 평가하고, 기동 필요 여부의 결정을 돕고, 나아가 위성에 회피 명령을 보내는 것을 목표로 한다.",
+   "회피 결정을 위성 자체에서 내리고 다른 운용자에게 의도를 알리는 방안도 언급한다.",
+   "회피 기동은 미국 우주감시망 등의 자료를 바탕으로 한 컨정션 데이터 메시지(CDM)에 의존한다고 설명한다.",
+   "저궤도의 일반적인 위성에는 매주 수백 건의 경보가 발행되며, 대부분은 시간이 지나 정보가 쌓이면서 위험이 줄어든다.",
+   "ESA 저궤도 위성마다 주당 약 2건의 경보가 분석관의 상세 검토를 필요로 하며, 이는 수 시간의 분석을 요한다.",
+   "충돌확률이 대체로 1만분의 1보다 크면 여러 팀이 기동을 준비하고 명령을 올린다.",
+   "ESA는 평균적으로 위성 1기당 1년에 1회 이상 회피 기동을 하며, 대부분은 우주 쓰레기 때문이다."
+  ],
+  "quotes": [
+   {
+    "orig": "For a typical satellite in low-Earth orbit, hundreds of alerts are issued every week.",
+    "ko": "저궤도의 일반적인 위성에는 매주 수백 건의 경보가 발행된다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "esa2025": {
+  "short": "ESA (2025) — ESA 우주환경보고서 2025",
+  "cite": "European Space Agency. ESA Space Environment Report 2025. ESA Space Safety, 2025 (data until end of 2024).",
+  "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025",
+  "summary": [
+   "ESA 우주쓰레기실의 2025년 연례 우주환경보고서(2024년 말까지 자료) 요약 페이지로, 이 장에서는 위성 운용자가 겪는 회피 부담을 보여 주는 근거로 인용했다.",
+   "보고서는 '어떤 궤도에서는 회피 기동이 불가피하다'는 항목에서 저궤도의 충돌 회피 상황을 따로 다룬다.",
+   "저궤도에서는 늘어나는 교통량과 쓰레기가 겹쳐, 충돌 회피 절차를 촉발하는 사건이 해마다 늘고 있다고 경고한다.",
+   "전형적인 위성이 1년 동안 고도별로 몇 건의 컨정션을 겪는지를 그림으로 제시한다.",
+   "2024년에는 여러 대형 파쇄 사건 때문에 한 해 동안 추적 물체가 3,000개 넘게 늘어, 회피해야 할 대상 자체가 늘었다.",
+   "고도 약 550 km 부근에서는 위협이 되는 쓰레기와 운용 위성이 같은 자릿수에 이르러, 대형 컨스텔레이션 고도대의 혼잡을 드러낸다.",
+   "추적 물체·추정 쓰레기 수 같은 전체 현황 수치도 함께 제시한다(이 책에서는 제1장에서 다룸).",
+   "환경 상태를 한눈에 보여 주는 새 '건강 지수'를 도입했다."
+  ],
+  "quotes": [
+   {
+    "orig": "Especially in low-Earth orbits, the growing traffic congestion combined with the space debris cause the number of events triggering collision avoidance procedures to go up each year.",
+    "ko": "특히 저궤도에서는 늘어나는 교통 혼잡과 우주 쓰레기가 겹쳐 충돌 회피 절차를 촉발하는 사건의 수가 해마다 증가하고 있다.",
+    "loc": "Evasive action is unavoidable in certain orbits"
+   }
+  ]
+ },
+ "esa2023canadarm": {
+  "short": "ESA (2023) — 구멍 뚫린 캐나다암2",
+  "cite": "European Space Agency. Pierced Canadarm2 (image and caption, photo by A. Mogensen). ESA Multimedia, 21 December 2023.",
+  "url": "https://www.esa.int/ESA_Multimedia/Images/2023/12/Pierced_Canadarm2",
+  "summary": [
+   "ESA 우주비행사 안드레아스 모겐센이 2023년 12월 2일 ISS에서 촬영한 캐나다암2 로봇팔 사진과 그의 설명을 실은 ESA 이미지 페이지이다.",
+   "모겐센은 미소유성체와 우주 쓰레기가 ISS와 위성에 실제 위협이 된다고 강조했다.",
+   "그는 최근 미소유성체가 러시아 나우카 모듈의 외부 방열판을 때려 냉각수 72리터가 새어 나왔고, 이 때문에 우주유영이 취소되었다고 전했다.",
+   "로봇팔의 구멍은 2021년에 생겼으며, 1 mm 크기의 물체가 ISS에 대해 시속 2만 5,000 km 이상의 상대 속도로 부딪쳐 만든 것이라고 설명했다.",
+   "다행히 핵심 부품은 손상되지 않았다.",
+   "여압 모듈이 이런 충돌을 받으면 감압이 일어날 수 있으며, 대부분의 모듈은 작은 충돌에 대한 실드를 갖췄지만 큰 물체에는 견디지 못한다고 말했다.",
+   "그래서 승무원은 감압을 포함한 비상 상황 대응을 반복해서 훈련한다고 덧붙였다.",
+   "사진의 이용 조건은 ESA 표준 라이선스로, 이 책에는 싣지 않고 내용만 인용했다."
+  ],
+  "quotes": [
+   {
+    "orig": "The hole was made in 2021, where a 1 mm object, traveling at over 25,000 km/h relative to the Space Station hit the robotic arm.",
+    "ko": "이 구멍은 2021년에 생긴 것으로, 1 mm 크기의 물체가 우주정거장에 대해 시속 2만 5,000 km가 넘는 속도로 로봇팔을 때렸다.",
+    "loc": "A. Mogensen 설명"
+   }
+  ]
+ },
+ "ali2026": {
+  "short": "Ali et al. (2026) — 스타링크 컨스텔레이션의 배치·구성·동역학",
+  "cite": "Ali, M., Upadhyay, U., McCormick, S., Hill, J., Zhang, B. Starlink Constellation: Deployment, Configuration, and Dynamics. arXiv:2603.25835 [cs.NI], 26 March 2026.",
+  "url": "https://arxiv.org/abs/2603.25835",
+  "summary": [
+   "미국 애리조나 대학 연구진이 2019~2025년 위성 관측 자료(TLE)로 스타링크 컨스텔레이션의 실제 구조와 움직임을 분석한 프리프린트이다.",
+   "스타링크는 2025년 말 9,000기 이상으로 세계 최대의 상업 컨스텔레이션이 되었다고 소개한다.",
+   "기존 연구가 가정한 정적·대칭적 구조와 달리, 실제 컨스텔레이션은 여러 궤도 껍질이 계속 배치·재구성되는 동적인 체계라고 밝힌다.",
+   "개별 위성은 충돌 회피 기동, 고도 조정, 궤도면 내 재배치를 자주 수행한다.",
+   "궤도 변화를 CelesTrak SOCRATES 근접 보고서와 대조하여, 최대 충돌확률 3×10⁻⁷ 이상의 근접과 하루 안에 겹치는 이동을 충돌 회피로 분류했다.",
+   "이 문턱값은 스페이스X가 밝힌 운용 기준에 맞춘 것이라고 설명한다(항공우주 잡지 기사 인용).",
+   "53.2°·484 km 껍질에서는 탐지된 이동의 79.4%가 충돌 회피였다.",
+   "주요 5개 껍질 전체에서 충돌 회피는 이동의 74.6%, 하루 평균 약 197회였다."
+  ],
+  "quotes": [
+   {
+    "orig": "Across all five major shells, collision avoidance accounts for 74.6% of movements, averaging ∼197 per day.",
+    "ko": "주요 5개 껍질 전체에서 충돌 회피는 이동의 74.6%를 차지하며, 하루 평균 약 197회이다.",
+    "loc": "Sec. 3.4.3"
+   }
+  ]
+ },
+ "unoosa2021": {
+  "short": "UNOOSA (2021) — 우주활동의 장기 지속가능성 가이드라인",
+  "cite": "United Nations Office for Outer Space Affairs. Guidelines for the Long-term Sustainability of Outer Space Activities of the Committee on the Peaceful Uses of Outer Space. Vienna: United Nations, June 2021 (adopted by COPUOS in 2019, A/74/20 annex II).",
+  "url": "https://www.unoosa.org/documents/pdf/PromotingSpaceSustainability/Publication_Final_English_June2021.pdf",
+  "summary": [
+   "2019년 COPUOS가 채택한 장기 지속가능성(LTS) 가이드라인 21개를 유엔 우주국이 엮은 간행물로, 이 장에서는 컨정션 평가에 관한 국제 권고의 근거로 인용했다.",
+   "이 장과 직접 관련된 항목은 '우주 운용의 안전' 부분(B군)에 모여 있다.",
+   "B.3은 우주 쓰레기 감시 정보의 수집·공유·보급을 촉진하도록 권고한다.",
+   "B.4는 궤도를 조정할 수 있는 모든 우주선에 대해 통제 비행의 모든 궤도 단계에서 컨정션 평가를 수행하도록 권고한다.",
+   "B.4는 국가와 국제기구가 자국 관할 운용자와 컨정션 평가 서비스 제공자에게 평가 수행을 장려하도록 하며, 1967년 우주조약 제6조를 언급한다.",
+   "B.5는 발사 전 컨정션 평가를 위한 실용적 접근법을 개발하도록 권고한다.",
+   "궤도 정보 공유, 연락처 등록, 기동 계획의 조정 등이 충돌 회피의 국제 협력 기반으로 제시된다.",
+   "가이드라인은 법적 구속력이 없는 자발적 조치이다(제10장 참조)."
+  ],
+  "quotes": [
+   {
+    "orig": "Conjunction assessment should be performed for all spacecraft capable of adjusting trajectories during orbital phases of controlled flight for current and planned spacecraft trajectories.",
+    "ko": "궤도를 조정할 수 있는 모든 우주선에 대해, 통제 비행의 궤도 단계 동안 현재 및 계획된 궤적에 대한 컨정션 평가를 수행해야 한다.",
+    "loc": "Guideline B.4, para. 1"
+   }
+  ]
+ },
+ "odqn2026macs": {
+  "short": "NASA·JAXA MACS 팀 (2026) — MACS HTV-X3 기술 실증 준비",
+  "cite": "NASA and JAXA MACS Team. MACS HTV-X3 Technology Demonstration Mission Preparation. Orbital Debris Quarterly News, 30 (1&2), pp. 1–3, NASA ODPO, July 2026.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i1.pdf",
+  "summary": [
+   "ODQN 2026년 7월호에 실린 NASA·JAXA 공동 측정 장치 MACS의 궤도 실증 준비 보고로, 이 장에서는 실드로 막아야 할 밀리미터급 입자를 직접 재려는 노력의 사례로 인용했다.",
+   "여러 NASA 임무의 위험 평가가 밀리미터급 궤도 쓰레기를 임무 종료형 관통의 가장 큰 원인으로 지목했다는 문제의식에서 출발한다.",
+   "고도 600~1,000 km의 밀리미터급 입자는 지상 레이더·망원경으로 보이지 않아 현장 측정이 유일한 수단이라고 설명한다.",
+   "MACS는 JAXA의 전도성 격자 박막 센서(SDM), 폴리이미드 필름 두 겹, 저밀도 폼 패널과 음향 센서를 겹친 4층 구조이다.",
+   "각 층을 뚫는 시각·위치와 남은 운동에너지로부터 입자의 크기, 속도, 방향, 질량, 밀도를 역산하도록 설계되었다.",
+   "2021~2023년 화이트샌즈 시험시설에서 14주에 걸쳐 168회의 초고속 충돌 시험으로 검출 성능을 확인했다.",
+   "일본 화물선 HTV-X3가 ISS를 떠난 뒤 고도 450 km 이하에서 최대 6개월 동안 실증할 계획이다.",
+   "측정 자료는 ORDEM 같은 환경 모델의 밀리미터급 구간을 보정하는 데 쓰일 것으로 기대된다."
+  ],
+  "quotes": [
+   {
+    "orig": "Millimeter-sized orbital debris (OD) represents the highest mission-ending penetration risk to spacecraft operating in low Earth orbit (LEO).",
+    "ko": "밀리미터 크기의 궤도 쓰레기는 저궤도에서 운용되는 우주선에 임무를 끝낼 수 있는 가장 큰 관통 위험이다.",
+    "loc": "p. 1"
+   }
+  ]
+ },
+ "odqn1997": {
+  "short": "Bernhard & Christiansen (1997) — 노출 우주선에서 검출된 궤도 쓰레기",
+  "cite": "Bernhard, R. P., Christiansen, E. L. Orbital Debris as Detected on Exposed Spacecraft. Orbital Debris Quarterly News, 2 (4), pp. 3–4, 9, NASA Johnson Space Center, October–December 1997.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv2i4.pdf",
+  "summary": [
+   "1980~1990년대 우주에서 회수한 표면과 우주왕복선 궤도선에서 확인된 궤도 쓰레기 충돌 흔적을 정리한 NASA 존슨우주센터의 기사이다.",
+   "1984년 STS-41C가 4.15년 노출된 솔라맥스 위성 부품 약 3 m²를 회수했고, 1,600개가 넘는 충돌 자료가 저궤도 궤도 쓰레기의 존재를 확인해 주었다.",
+   "1984년 11월 STS-51A가 9개월 동안 우주에 있었던 팔라파-B2 위성을 회수해 표면 약 1 m²를 검사했다.",
+   "1990년 회수된 LDEF는 그해 2~4월 노출 실험 표면 130 m²를 검사하여 0.5 mm 이상의 충돌 흔적 3만 5,000개 이상을 기록했다.",
+   "LDEF 후면(진행 방향 반대쪽) 충돌의 상당 부분도 주로 알루미늄으로 된 궤도 쓰레기에 의한 것으로 밝혀졌다.",
+   "1983년 6월 STS-7에서는 페인트 입자가 궤도선 창문을 크게 손상시켰으며, 이후 창문 충돌 200건 이상을 광학 검사하여 50장 이상의 창문을 떼어냈다.",
+   "STS-79(1996)에서는 창문 충돌 흔적 13개가 발견되어 창문 6장이 교체되었고, 창문 7과 8의 흔적은 각각 2.3 mm, 4.3 mm였다.",
+   "STS-80에서는 창문 6장에 31개의 충돌이 있었고 창문 2장이 교체되었으며, 잔류물 분석에서 알루미늄, 스테인리스강, 구리·은 같은 전자부품 성분, 페인트가 검출되었다."
+  ],
+  "quotes": [
+   {
+    "orig": "Window inspections detected 13 impact pits and 6 windows were replaced: 4 due to impacts during STS-79, 1 due to previous impact damage (STS-74 & 76) that grew, and 1 replacement due to haze.",
+    "ko": "창문 검사에서 충돌 흔적 13개가 발견되어 창문 6장이 교체되었다. 4장은 STS-79 중의 충돌 때문이었고, 1장은 이전(STS-74·76) 충돌 손상이 커졌기 때문이며, 1장은 뿌옇게 흐려져서 교체했다.",
+    "loc": "p. 4"
+   }
+  ]
+ }
+}

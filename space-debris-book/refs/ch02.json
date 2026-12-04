@@ -1,0 +1,440 @@
+{
+  "portree1999": {
+    "short": "Portree & Loftus (1999)",
+    "cite": "Portree, D. S. F., and Loftus, J. P., Jr. Orbital Debris: A Chronology. NASA/TP-1999-208856. Houston: NASA Lyndon B. Johnson Space Center, January 1999.",
+    "url": "https://ntrs.nasa.gov/citations/19990041784",
+    "summary": [
+      "1961년부터 1998년 2월 1일까지 궤도 잔해 문제의 인식·연구·관리 과정을 날짜별 항목으로 정리한 NASA 기술보고서로, 1993년판(NASA RP-1320)을 개정한 것이다.",
+      "공저자 포트리는 케슬러, 존슨, 포터 등 핵심 인물을 약 45시간 인터뷰하여 공식 문서에 드러나지 않은 경위까지 기록하였다.",
+      "1983년 STS-7 임무에서 챌린저호 창문이 지름 0.2 mm의 티타늄 성분 페인트 조각과 충돌해 지름 4 mm의 패임이 생겼고 교체 비용이 5만 달러를 넘었다고 적는다.",
+      "1978년 1월 24일 소련 원자로 위성 코스모스 954가 캐나다에 추락한 일과 1979년 7월 11일 스카이랩이 호주 서부에 잔해를 뿌리며 재진입한 일을 자세히 다룬다.",
+      "두 재진입이 '우주 활동의 산물은 쓸모가 다해도 사라지지 않는다'는 인식을 넓혀 궤도 잔해 연구가 자랄 토양을 만들었다고 평가한다.",
+      "1978년 6월 케슬러와 쿠르-팔레의 JGR 논문이 충돌 파쇄가 '2000년 이전에' 새 잔해원이 될 수 있다고 예측한 획기적 연구였다고 소개한다.",
+      "1979년 3월 존슨우주센터 소장 크래프트가 궤도 잔해 연구의 계속을 지시한 경위, 같은 해 페렉이 우주법 회의에서 잔해 문제를 제기한 일을 기록한다.",
+      "1985년 솔윈드 위성요격 시험(목록화 파편 285개), 1986년 11월 13일 SPOT 1을 발사한 아리안 V16 3단 폭발, 1988년 7월 13일 미 하원 청문회를 서술한다.",
+      "1993년 4월 다름슈타트에서 ESA·NASDA·RKA·NASA가 모여 IADC 틀에서 기술 정보를 교환하기로 한 일과, 같은 달 NASA 관리지침 NMI 1700.8 공포를 기록한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Together, the Cosmos 954 and Skylab reentries increased awareness that orbiting objects could pose hazards, that the products of human space activities did not vanish into infinite blackness when their usefulness ended.",
+        "ko": "코스모스 954와 스카이랩의 재진입은 함께, 궤도 위 물체가 위험을 낳을 수 있으며 인간 우주 활동의 산물이 쓸모를 다했다고 해서 무한한 어둠 속으로 사라지지 않는다는 인식을 넓혔다.",
+        "loc": "p. 25 (1978년 항목)"
+      }
+    ]
+  },
+  "kessler1978": {
+    "short": "Kessler & Cour-Palais (1978)",
+    "cite": "Kessler, D. J., and Cour-Palais, B. G. Collision Frequency of Artificial Satellites: The Creation of a Debris Belt. Journal of Geophysical Research, Vol. 83, No. A6, pp. 2637-2646, 1 June 1978. doi:10.1029/JA083iA06p02637",
+    "url": "https://doi.org/10.1029/JA083iA06p02637",
+    "summary": [
+      "NASA 존슨우주센터의 케슬러와 쿠르-팔레가 인공위성 수 증가에 따른 위성 간 충돌 빈도를 수학적으로 모형화한 논문이다.",
+      "위성 수가 늘면 충돌 확률이 커지고, 충돌로 생긴 파편 하나하나가 다시 충돌 확률을 높여 지구 둘레에 '잔해 벨트'가 자라날 수 있다고 주장하였다.",
+      "이 과정은 소행성대의 형성에 관한 이론과 닮았다고 보았으며, 케슬러가 앞서 수행한 소행성대 입자 밀도 연구가 바탕이 되었다.",
+      "잔해 벨트의 플럭스가 자연 유성체 플럭스를 넘어설 수 있고, 그러면 미래 우주선 설계가 달라져야 한다고 지적하였다.",
+      "모형 계산 결과 특정 조건에서 잔해 벨트는 20세기 안에 형성되기 시작해 21세기에 심각한 문제가 될 수 있다고 예측하였다.",
+      "우주선 폭발로 생긴, 관측되지 않은 파편이 이미 많다면 그 시점은 더 앞당겨질 것이라고 경고하였다.",
+      "반면 발사 제한과 운용 절차를 일찍 도입하면 벨트 형성을 상당히 늦출 수 있다고 하여, 경감 정책의 이론적 근거를 제공하였다.",
+      "이 논문은 훗날 '케슬러 증후군'으로 불리는 연쇄 충돌 개념의 출발점이며, NASA가 1979년 궤도 잔해 연구에 별도 예산을 배정하는 계기가 되었다.",
+      "공간 밀도·상대 속도·플럭스를 이용해 충돌 빈도를 계산하는 틀은 오늘날 NASA ODPO를 비롯한 전 세계 잔해 모형의 기초가 되었다."
+    ],
+    "quotes": [
+      {
+        "orig": "As the number of artificial satellites in earth orbit increases, the probability of collisions between satellites also increases.",
+        "ko": "지구 궤도의 인공위성 수가 늘어남에 따라 위성 사이의 충돌 확률도 커진다.",
+        "loc": "Abstract"
+      },
+      {
+        "orig": "Under certain conditions the belt could begin to form within this century and could be a significant problem during the next century.",
+        "ko": "특정 조건에서는 이 (잔해) 벨트가 금세기 안에 형성되기 시작해 다음 세기에는 심각한 문제가 될 수 있다.",
+        "loc": "Abstract"
+      }
+    ]
+  },
+  "hoosf16": {
+    "short": "Anz-Meador, Opiela & Liou (2022)",
+    "cite": "Anz-Meador, P., Opiela, J., and Liou, J.-C. History of On-orbit Satellite Fragmentations, 16th Edition. NASA/TP-20220019160. Houston: NASA Johnson Space Center, Orbital Debris Program Office, December 2022.",
+    "url": "https://ntrs.nasa.gov/citations/20220019160",
+    "summary": [
+      "NASA ODPO가 1984년 초판 이후 발간해 온 궤도상 위성 파쇄 사건 총람의 제16판으로, 정보 마감일은 2022년 5월 1일이다.",
+      "마감일 기준 누적 268건의 파쇄(fragmentation)와 87건의 이상(anomalous) 사건을 사건별 두 쪽 형식으로 기록하였다.",
+      "1961년 6월 29일 트랜싯 4A를 올린 에이블스타 상단이 궤도 진입 약 77분 뒤 폭발한 것을 '최초로 알려진 위성 파쇄'로 기록하고, 남은 추진제 약 100 kg과 배기 미실시를 원인으로 든다.",
+      "1978년 6월 에크란 2의 배터리 폭발을 정지궤도 최초의 파쇄로, 1996년 7월 24일 세리즈 위성과 아리안 파편의 충돌을 목록 물체 간 첫 우발 충돌로 기록한다.",
+      "1986년 11월 SPOT 1을 발사한 아리안 상단이 약 500개의 추적 파편으로 부서졌고, 그중 하나가 10년 뒤 세리즈와 충돌했다고 설명한다.",
+      "2007년 펑윈-1C 요격, 2009년 이리듐 33–코스모스 2251 충돌, 2019년 미션 샥티, 2021년 코스모스 1408 요격이 환경에 미친 영향을 정리한다.",
+      "파쇄 파편이 궤도상 목록 물체의 47%를 차지한다고 밝히며, 원인별로는 추진계 폭발이 가장 많다.",
+      "연도별 파쇄 건수와 누적 곡선을 제시하고, 1980년대 말 경감 조치가 확산된 뒤 러시아 SOZ 모터를 뺀 파쇄 증가율이 뚜렷이 둔화했음을 보인다.",
+      "저고도 파편은 목록화 전에 재진입하는 등 목록 관행이 시대마다 달라 파편 수의 단순 비교에는 주의가 필요하다고 경고한다."
+    ],
+    "quotes": [
+      {
+        "orig": "This is the first known satellite fragmentation.",
+        "ko": "이것이 최초로 알려진 위성 파쇄이다.",
+        "loc": "p. 50 (Transit 4A R/B)"
+      },
+      {
+        "orig": "The incident marked the first time that two objects in the U.S. satellite catalog are known to have accidentally run into one another.",
+        "ko": "이 사건은 미국 위성 목록에 오른 두 물체가 우발적으로 서로 부딪힌 것으로 알려진 첫 사례였다.",
+        "loc": "p. 430 (CERISE)"
+      }
+    ]
+  },
+  "rootcause2019": {
+    "short": "Anz-Meador (2019)",
+    "cite": "Anz-Meador, P. Root Cause Classification of Breakup Events 1961-2018. First International Orbital Debris Conference (IOC), Sugar Land, Texas, 9-12 December 2019. NASA NTRS 20190033947.",
+    "url": "https://ntrs.nasa.gov/citations/20190033947",
+    "summary": [
+      "HOOSF 제15판 자료를 이용해 1961~2018년 파쇄 사건의 근본 원인을 분류하고 시대별 변화를 분석한 학회 논문이다.",
+      "우주 시대 62년 동안 추적 가능한(약 10 cm 이상) 잔해의 주된 발생원은 로켓 상단과 위성의 폭발이었다고 정리한다.",
+      "추진계, 압력 계통, 전력 계통, 반작용 휠, 자폭용 화약 등 위성에 남은 에너지원이 모두 폭발 원인이 될 수 있다고 지적한다.",
+      "2018년 7월 4일 기준 246건의 파쇄를 분석했으며, 추진계 관련 폭발이 가장 큰 범주이나 그 절반 가까이가 러시아 프로톤 4단의 SOZ 얼리지 모터였다.",
+      "의도적 파쇄의 대부분은 1990년대 이전 소련 군사위성의 자폭으로, 회수가 불확실한 위성을 궤도에서 파괴한 사례였다.",
+      "SOZ를 제외한 누적 파쇄 곡선은 1980년대 말 기울기가 뚜렷이 꺾이며, 이는 NASA 등이 주도한 경감 교육·조치의 확산과 일치한다.",
+      "원인을 끝내 밝히지 못한 파쇄가 여전히 상당한 비율을 차지한다고 밝힌다.",
+      "우발적 충돌과 달리 우발적 폭발은 경감 표준관행을 이행하면 줄일 수 있다는 점을 강조한다.",
+      "특정 위성 계열의 잔존 재고를 제시하며, 일부에는 능동 제거를 검토할 것을 권고한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Unlike accidental collisions, accidental explosions may be minimized by the implementation of debris mitigation standard practices.",
+        "ko": "우발적 충돌과 달리, 우발적 폭발은 잔해 경감 표준관행을 이행함으로써 최소화할 수 있다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "odqn17_4": {
+    "short": "NASA ODPO, ODQN 17-4 (2013)",
+    "cite": "NASA Orbital Debris Program Office. West Ford Needles: Where are They Now? Orbital Debris Quarterly News, Vol. 17, Issue 4, pp. 3-4, October 2013.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv17i4.pdf",
+    "summary": [
+      "미국이 1960년대 초 수동 통신 실험을 위해 수억 개의 가는 구리선(바늘)을 궤도에 띠처럼 뿌린 웨스트포드 계획의 결과를 50년 만에 정리한 기사이다.",
+      "두 차례 발사는 아틀라스 아제나 로켓으로 1961년 10월 21일과 1963년 5월 9일에 이루어졌으며, X 밴드 전파를 반사하는 쌍극자를 담은 용기를 실었다.",
+      "1차 임무(1961-28)는 약 3,500×3,750 km, 경사각 95.9°의 궤도에 올랐으나 쌍극자가 낱개로 흩어지지 않았고, 관련 소형 잔해 7개가 목록화되었다.",
+      "2차 임무(1963-14)는 길이 1.8 cm, 지름 0.00178 cm의 구리선 약 1억 2천만~2억 1,500만 개를 3,600×3,680 km 궤도에 방출하여 부분적으로 성공하였다.",
+      "낱개 바늘은 태양복사압 덕분에 수년 안에 재진입한 것으로 보이며, 미 감시망으로는 탐지·추적할 수 없었다.",
+      "사후 조사에서 계획된 4억 8천만 개 중 25~45%만 제대로 퍼졌고 나머지는 덩어리로 남았던 것으로 결론지었다.",
+      "1966년 이후 감시망은 2차 실험과 관련된 작은 물체 144개를 목록화했으며, 기사 시점에 46개의 덩어리가 궤도에 남아 있었다.",
+      "가장 잘 추적된 덩어리(목록번호 02360)는 태양복사압으로 이심률이 크게 요동하다 2007년에 재진입하였다.",
+      "임무 목적상 의도적으로 대량의 물체를 궤도에 뿌린 사례로, 우주 쓰레기 역사의 초기 논쟁을 상징한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Fifty years ago, the U.S. attempted to create a short-lived band of hundreds of millions of tiny wires about the Earth to test passive communications techniques.",
+        "ko": "50년 전 미국은 수동 통신 기법을 시험하기 위해 지구 둘레에 수억 개의 아주 작은 선으로 이루어진 단명(短命)의 띠를 만들려 했다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "odqn13_4": {
+    "short": "NASA ODPO, ODQN 13-4 (2009)",
+    "cite": "NASA Orbital Debris Program Office. Thirtieth Anniversary of the NASA Orbital Debris Program Office. Orbital Debris Quarterly News, Vol. 13, Issue 4, pp. 1-2, October 2009.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv13i4.pdf",
+    "summary": [
+      "NASA 궤도잔해 프로그램 사무국(ODPO) 창설 30주년을 기념하여 그 기원과 성과를 정리한 기사이다.",
+      "NASA는 1960년대부터 궤도 잔해를 연구했지만, ODPO는 1979년 10월 본부 예산이 존슨우주센터에 배정된 시점을 출범으로 본다고 밝힌다.",
+      "1967년 유인우주선센터 비행분석과가 아폴로 우주선과 잔해의 충돌 위험을 평가했고, 3년 뒤 같은 부서가 스카이랩의 충돌 위험을 계산했다.",
+      "1976년경 포터, 쿠르-팔레, 케슬러 등 핵심 인력이 존슨우주센터 환경영향실에서 태양발전위성(SPS) 같은 대형 구조물에 대한 잔해 위협을 검토하고 있었다.",
+      "당시 센터장 크래프트는 처음에는 잔해 위협을 대수롭지 않게 보았으나, 1978년 말 케슬러·쿠르-팔레 논문과 소형 잔해 특별 레이더 관측 결과를 보고 연구를 지지하게 되었다.",
+      "크래프트가 본부 우주수송시스템 담당 부국장 야들리에게 문제를 제기한 것이 본부 예산 배정으로 이어졌다.",
+      "ODPO의 성과로 최초의 잔해 공학 모형, 최초의 상세 진화 모형, 주요 발생원 규명, 최초의 상세 경감 지침, 재진입 생존성 평가 등을 꼽는다.",
+      "국방부와 함께 미국 정부 궤도 잔해 경감 표준관행(ODMSP)을 개발했으며, 이는 2006년 국가우주정책에 인용되었다.",
+      "오늘날 ODPO는 NASA 모든 사업을 지원하고 IADC와 UN에서 미국을 대표한다고 소개한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Although NASA has conducted research on orbital debris since the 1960s, the NASA Orbital Debris Program Office is now considered to have been established in October 1979, following the recognition by senior NASA officials of orbital debris as a space environmental issue and the allocation by NASA Headquarters’ Advanced Programs Office to the Lyndon B. Johnson Space Center (JSC) of funds specifically dedicated for orbital debris investigations.",
+        "ko": "NASA는 1960년대부터 궤도 잔해를 연구해 왔지만, NASA 궤도잔해 프로그램 사무국은 1979년 10월에 설립된 것으로 본다. 그때 NASA 고위 관리들이 궤도 잔해를 우주 환경 문제로 인정했고, NASA 본부 첨단사업실이 궤도 잔해 연구에 전용되는 예산을 린든 B. 존슨 우주센터(JSC)에 배정했다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "odqn15_4": {
+    "short": "NASA ODPO, ODQN 15-4 (2011)",
+    "cite": "NASA Orbital Debris Program Office. AIAA Position Paper on Space Debris: 30 Years On. Orbital Debris Quarterly News, Vol. 15, Issue 4, pp. 2-3, October 2011.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv15i4.pdf",
+    "summary": [
+      "1981년 미국항공우주학회(AIAA)가 발표한 '우주 잔해 입장문' 30주년을 맞아 그 내용과 의의를 되돌아본 기사이다.",
+      "1980년 5월 AIAA 국제회의에서 케슬러가 잔해의 발생원과 미래 환경을 발표한 뒤 AIAA 우주시스템 기술위원회가 검토에 착수하여, 1년 뒤 7쪽 분량의 입장문을 냈다.",
+      "당시 미 우주감시망은 약 5,000개의 물체를 추적했고, 2011년에는 22,000개 이상으로 늘었다고 비교한다.",
+      "입장문은 이미 60회 이상의 위성 폭발이 확인되었고, 같은 크기에서 인공 잔해의 충돌 피해 확률이 자연 유성체보다 훨씬 크다고 보았다.",
+      "1979년 존슨우주센터에 연구 예산이 배정되면서 NASA가 정부 전문가 그룹을 이끌어 잔해 환경을 규명하기 시작했다고 기록하였다.",
+      "정지궤도 위성의 수명 말 상승 의무화, 장수명 궤도 물체 규제, 충돌 회피, 방호막, 위성요격 시험의 함의 등 다섯 가지 정책 질문을 제기하였다.",
+      "충돌 위험은 실재하지만 아직 심각하지 않으며, 모든 우주 이용자가 함께 대응하고, 방호·회피보다 잔해 발생 억제가 더 중요하다고 정리하였다.",
+      "국제 대화를 시작해 연구를 조정하고 정책을 권고할 책임 있는 단체를 만들 것을 촉구했는데, 이는 훗날 IADC와 UN 논의로 이어졌다.",
+      "AIAA가 궤도 잔해에 관한 포괄적 기술·정책 평가를 처음 발표한 기관이라는 점을 강조한다."
+    ],
+    "quotes": [
+      {
+        "orig": "The American Institute of Aeronautics and Astronautics (AIAA) was the first body to publish a comprehensive technical and policy assessment of orbital debris issues.",
+        "ko": "미국항공우주학회(AIAA)는 궤도 잔해 문제에 관한 포괄적인 기술·정책 평가를 처음으로 발표한 단체였다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "odqn23_3": {
+    "short": "NASA ODPO, ODQN 23-3 (2019)",
+    "cite": "NASA Orbital Debris Program Office. Orbital Debris Analyst, Second in an Occasional Series [Delta and Delta II second stage passivation]. Orbital Debris Quarterly News, Vol. 23, Issue 3, p. 12, August 2019.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv23i3.pdf",
+    "summary": [
+      "델타·델타 II 2단 로켓의 마지막 파쇄(2014년 4월 28일) 5주년을 맞아, 상단 부동화(passivation)가 잔해 경감에 얼마나 효과적이었는지 분석한 기사이다.",
+      "델타 2단 파쇄의 가장 유력한 원인은 연료와 산화제 탱크를 나누는 공통 격벽이 손상되어 자연발화성 추진제가 섞인 것이었다.",
+      "1981년 8월 델타 155호부터 범위안전 폭약을 해제하고 남은 추진제·가압제를 연소·배출하는 조치가 표준 관행으로 도입되었다.",
+      "조치 이전의 델타 34~154호에서는 10건의 파쇄가 알려졌으나, 이후의 155~381호에서는 2건에 그쳤다.",
+      "목록에 오른 파편 수로 보면 조치 이전 비행이 1,786개, 이후 비행이 34개를 만들어 차이가 훨씬 컸다.",
+      "공통 격벽 구조의 조치 이전 2단 116회 비행 결과를 범주별로 정리하였다.",
+      "아직 궤도에 남은 조치 이전 상단에서 새 파쇄가 일어나거나 과거 사건이 뒤늦게 확인될 가능성도 언급한다.",
+      "부동화가 단일 기종에서 잔해 생성률을 극적으로 줄인 대표적 성공 사례임을 수치로 보여 준다."
+    ],
+    "quotes": [
+      {
+        "orig": "These practices consist of disabling the range safety ordnance and burning and/or venting remaining propellants and pressurants to depletion.",
+        "ko": "이 관행은 범위안전 폭약을 해제하고, 남은 추진제와 가압제를 연소하거나 배출해 모두 소진하는 것으로 이루어진다.",
+        "loc": "p. 12"
+      }
+    ]
+  },
+  "odqn13_2": {
+    "short": "NASA ODPO, ODQN 13-2 (2009)",
+    "cite": "NASA Orbital Debris Program Office. Satellite Collision Leaves Significant Debris Clouds; Herrin, J., Hyde, J., Christiansen, E., and Lear, D. STS-126 Shuttle Endeavour Window Impact Damage. Orbital Debris Quarterly News, Vol. 13, Issue 2, pp. 1-3, April 2009.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv13i2.pdf",
+    "summary": [
+      "2009년 2월 10일 발생한 이리듐 33과 코스모스 2251의 충돌을 처음 보고한 호로, 온전한 두 위성이 우발적으로 초고속 충돌한 첫 사례라고 밝힌다.",
+      "충돌 직후 한쪽 위성의 신호가 끊겼고, 곧이어 미 우주감시망이 두 위성의 궤도를 따라 새 물체를 다수 탐지하였다.",
+      "3월 말까지 큰 파편 823개가 식별·목록화되었으며, 지상 관측으로 훨씬 많은 소형 파편이 생겼음이 확인되었다.",
+      "두 파편 구름은 저궤도의 넓은 범위로 퍼져 나갔다.",
+      "같은 호의 다른 기사는 2008년 11월 STS-126 임무에서 엔데버호 오른쪽 조종석 창문(6번)의 바깥 열차폐 유리가 유성체 또는 궤도 잔해에 맞은 손상을 분석한다.",
+      "충돌 입자의 지름은 약 0.22 mm로 추정되었고, 이는 승무원실 창문에 기록된 충돌 중 가장 큰 축에 속해 창문을 교체하였다.",
+      "존슨우주센터 MMOD 검사팀은 측정, 디지털 현미경 촬영, 치과용 인상재 본뜨기로 손상 형상을 기록하고 잔류물 성분을 분석하였다.",
+      "같은 호에는 국제우주정거장 승무원이 잔해 근접 통과에 대비해 소유스로 대피한 일도 실려 있어, 2009년 무렵 잔해 위험이 일상화되었음을 보여 준다."
+    ],
+    "quotes": [
+      {
+        "orig": "The first accidental hypervelocity collision of two intact spacecraft occurred on 10 February, leaving two distinct debris clouds extending through much of low Earth orbit (LEO).",
+        "ko": "온전한 두 우주선 사이의 첫 우발적 초고속 충돌이 2월 10일에 일어나, 저궤도(LEO)의 상당 부분에 걸쳐 뚜렷이 구별되는 두 개의 파편 구름을 남겼다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "odqn11_2": {
+    "short": "NASA ODPO, ODQN 11-2 (2007)",
+    "cite": "NASA Orbital Debris Program Office. United Nations Adopts Space Debris Mitigation Guidelines; Chinese Anti-satellite Test Creates Most Severe Orbital Debris Cloud in History. Orbital Debris Quarterly News, Vol. 11, Issue 2, pp. 1-3, April 2007.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv11i2.pdf",
+    "summary": [
+      "2007년 2월 UN 우주평화이용위원회(COPUOS) 과학기술소위원회가 우주 잔해 경감 가이드라인을 만장일치로 채택한 소식을 전한 호이다.",
+      "우주 잔해는 1994년부터 과학기술소위원회의 의제였으며, 1999년 '우주 잔해 기술보고서(A/AC.105/720)'가 완성되었다.",
+      "2003~2004년 IADC 가이드라인을 검토한 뒤 소위원회가 자체 가이드라인 작성에 나서 2006년 2월 초안을 완성하였다.",
+      "2007년 2월 19~21일 최종 논의를 거쳐 21일 소위원회 전체가 경미한 수정 한 곳만으로 승인하였다.",
+      "가이드라인은 정상 운용 중 잔해 방출 제한, 운용 중 파쇄 가능성 최소화, 우발 충돌 확률 제한, 의도적 파괴 회피, 임무 후 저장 에너지 제거, 저궤도 장기 체류 제한, 정지궤도 장기 간섭 제한의 7개 항목으로 구성된다.",
+      "회원국은 국내 메커니즘을 통해 '자발적으로' 이를 이행하도록 권고되며, 같은 해 6월 COPUOS 본회의 승인이 예정되어 있었다.",
+      "같은 호는 2007년 1월 중국의 펑윈-1C 위성요격 시험이 역사상 가장 심각한 궤도 잔해 구름을 만들었다고 보도하였다.",
+      "국제 규범의 탄생과 최악의 파편 사건이 같은 시기에 겹친 2007년의 역설을 보여 주는 자료이다."
+    ],
+    "quotes": [
+      {
+        "orig": "Space debris has been a topic on the agenda of the STSC since 1994.",
+        "ko": "우주 잔해는 1994년부터 과학기술소위원회(STSC)의 의제였다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "un2010": {
+    "short": "UNOOSA (2010)",
+    "cite": "United Nations Office for Outer Space Affairs. Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space. Vienna: United Nations, 2010.",
+    "url": "https://www.unoosa.org/pdf/publications/st_space_49E.pdf",
+    "summary": [
+      "UNOOSA가 COPUOS의 우주 잔해 경감 가이드라인을 단행본으로 펴낸 문서로, 이 장에서는 주로 UN 안에서 의제가 자리 잡아 간 연대를 확인하는 데 썼다.",
+      "서문에 따르면 과학기술소위원회는 1994년 제31차 회기에서 처음으로 우주 잔해를 우선 의제에 올렸다.",
+      "소위원회는 1996~1998년 다년간 작업계획에 따라 측정, 모형화, 환경 특성, 경감 조치를 차례로 검토했다.",
+      "그 성과로 1999년 「우주 잔해 기술보고서(A/AC.105/720)」를 채택했다.",
+      "2001년에는 자발적 경감 조치의 국제적 채택을 앞당기기 위한 2002~2005년 작업계획을 세웠다.",
+      "2003년 IADC가 회원 기관의 합의로 만든 경감 가이드라인을 소위원회에 제출했고, 2004년 이를 바탕으로 한 실무 검토가 시작되었다.",
+      "2007년 제44차 소위원회 채택과 제50차 COPUOS 승인을 거쳐, UN 총회가 같은 해 12월 22일 결의 62/217로 이를 받아들였다.",
+      "총회는 회원국에 국내 메커니즘을 통해 가이드라인을 이행하라고 요청했으나, 문서 자체는 법적 구속력이 없는 자발적 조치로 남았다.",
+      "기술적 세부는 최신 IADC 가이드라인을 따르도록 하여, UN 문서와 IADC 문서가 짝을 이루는 구조를 만들었다."
+    ]
+  },
+  "odqn19_2": {
+    "short": "NASA ODPO, ODQN 19-2 (2015)",
+    "cite": "NASA Orbital Debris Program Office. 33rd IADC Meeting [report]. Orbital Debris Quarterly News, Vol. 19, Issue 2, pp. 2-3, April 2015.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv19i2.pdf",
+    "summary": [
+      "2015년 3월 30일~4월 2일 미국 휴스턴에서 NASA 대표단이 주최한 IADC 회의를 보고한 기사이다.",
+      "IADC는 이탈리아(ASI), 프랑스(CNES), 중국(CNSA), 캐나다(CSA), 독일(DLR), ESA, 인도(ISRO), 일본(JAXA), 한국항공우주연구원(KARI), NASA, 러시아(로스코스모스), 우크라이나(SSAU), 영국(UKSA) 대표로 구성되었다.",
+      "한국항공우주연구원이 IADC 회원 기관으로 명시되어 있다.",
+      "IADC가 1993년 궤도 잔해 기술 정보의 다자간 교환과 우주비행체 설계·운용에서의 경감 전략 촉진을 목적으로 설립되었다고 밝힌다.",
+      "IADC가 각국 우주기관의 기술적 합의를 만들어 내는 상설 협의체로 기능해 왔음을 보여 준다."
+    ],
+    "quotes": [
+      {
+        "orig": "The IADC was established in 1993 to promote the multi-lateral exchange of technical information on orbital debris and to foster debris mitigation strategies and techniques in the design and operation of space vehicles.",
+        "ko": "IADC는 궤도 잔해에 관한 기술 정보의 다자간 교환을 촉진하고, 우주비행체의 설계와 운용에서 잔해 경감 전략과 기법을 장려하기 위해 1993년 설립되었다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "odqn8_3": {
+    "short": "NASA ODPO, ODQN 8-3 (2004)",
+    "cite": "NASA Orbital Debris Program Office. FCC Issues New Orbital Debris Mitigation Regulations. Orbital Debris Quarterly News, Vol. 8, Issue 3, p. 2, July 2004.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv8i3.pdf",
+    "summary": [
+      "미국 연방통신위원회(FCC)가 2004년 6월 9일 궤도 잔해 경감에 관한 광범위한 새 규칙을 채택했다고 보도한 기사이다.",
+      "FCC는 2002년 규칙 제정 예고를 내고 업계 의견을 받은 뒤, FCC 면허 대상 우주선의 설계·운용·폐기를 다루는 규칙을 확정하였다.",
+      "새 규칙은 1997년 개발되어 2001년 채택된 미국 정부 궤도 잔해 경감 표준관행(ODMSP)을 충실히 따른다.",
+      "신청자는 잔해 경감 계획을 평가·작성할 때 NASA 안전표준 NSS 1740.14를 사용하도록 권장되지만 의무는 아니다.",
+      "정부 지침이던 잔해 경감이 상업 위성 면허라는 규제 수단과 처음 결합된 사례로 의미가 있다.",
+      "FCC의 역할은 이후 2022년 저궤도 위성의 임무 후 폐기 기한 단축 논의 등으로 확대되었다(제10장 참조)."
+    ],
+    "quotes": [
+      {
+        "orig": "The new rules closely follow the US Government Orbital Debris Mitigation Standard Practices, which were developed in 1997 and adopted in 2001.",
+        "ko": "새 규칙은 1997년에 개발되어 2001년에 채택된 미국 정부 궤도 잔해 경감 표준관행을 충실히 따른다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "odqn24_2": {
+    "short": "NASA ODPO, ODQN 24-2 (2020)",
+    "cite": "NASA Orbital Debris Program Office. [Report on the 57th session of the UN COPUOS Scientific and Technical Subcommittee]. Orbital Debris Quarterly News, Vol. 24, Issue 2, April 2020.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv24i2.pdf",
+    "summary": [
+      "2020년 2월 UN COPUOS 제57차 과학기술소위원회 회의 결과를 보고한 기사이다.",
+      "많은 회원국이 악화되는 궤도 잔해 문제와 미래 근지구 우주 활동의 안전에 우려를 표명하였다.",
+      "미국은 우주정책지침 3호에 따른 2019년 ODMSP 개정을 소개했고, 2019~2020년 IADC 의장국 프랑스는 IADC의 연간 활동을 보고하였다.",
+      "ESA는 전 세계 임무의 임무 후 폐기 준수율을 평가하여, 자연적으로 준수되는 물체를 빼면 저궤도 상단·위성의 25년 규칙 준수율이 2000년 이후 평균 30% 미만이라고 발표하였다.",
+      "이러한 낮은 준수율이 국제사회의 궤도 잔해 관리에 심각한 도전이라고 지적한다.",
+      "COPUOS가 2019년 우주 활동의 장기 지속가능성(LTS) 서문과 21개 지침을 채택한 뒤, 5년 작업계획의 새 실무그룹(LTS 2.0) 구성을 논의했다고 전한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Such a low level of compliance presents a serious challenge to the global community to manage the orbital debris problem.",
+        "ko": "이처럼 낮은 준수 수준은 궤도 잔해 문제를 관리해야 하는 국제사회에 심각한 도전이 된다.",
+        "loc": "p. 8"
+      }
+    ]
+  },
+  "odqn26_4": {
+    "short": "Anz-Meador, ODQN 26-4 (2022)",
+    "cite": "Anz-Meador, P. The Influence of Fragmentations and Mission-related Objects on the Space Environment. Orbital Debris Quarterly News, Vol. 26, Issue 4, pp. 5-7, December 2022.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv26i4.pdf",
+    "summary": [
+      "NASA ODPO가 정의하는 파쇄 잔해(파쇄 사건 잔해와 이상 사건 잔해)와 임무 관련 물체가 우주 환경 성장에 기여한 바를 정량적으로 정리한 기사이다.",
+      "기준 시점은 2022년 5월 1일이며, 목록화된 파쇄 잔해의 과반은 이미 재진입했고 알려진 268건의 파쇄 중 38%는 파편 구름이 완전히 소멸했다.",
+      "1957년 이후 5,820회의 우주 임무 가운데 단 10회가 현재 궤도에 있는 목록 물체의 약 28%를 차지한다고 밝힌다.",
+      "펑윈-1C·코스모스 1408 위성요격 시험과 이리듐 33–코스모스 2251 충돌에 관련된 네 위성의 파편이 궤도상 목록 물체의 약 21%를 차지한다.",
+      "파쇄 사건 '상위 10건'을 누적 목록화 파편 수 기준과 현재 궤도 잔존 수 기준으로 나누어 제시한다.",
+      "코스모스 1275의 배터리 파쇄, 유사한 버스를 쓴 USA 109와 NOAA 16의 파쇄 등은 현대적 설계와 경감 관행으로 막을 수 있었을 사건이라고 본다.",
+      "웨스트포드 바늘처럼 임무 관련 잔해 범주에 넣기 어려운 임무 관련 물체(MRO)의 분류 문제도 다룬다.",
+      "소수의 대형 사건이 궤도 환경의 장기적 짐을 대부분 만든다는 역사적 교훈을 수치로 보여 준다."
+    ],
+    "quotes": [
+      {
+        "orig": "Moreover, just 10 of the 5820 space missions flown since 1957 are responsible for approximately 28% of all cataloged RSOs presently in orbit.",
+        "ko": "게다가 1957년 이후 수행된 5,820회의 우주 임무 가운데 단 10회가 현재 궤도에 있는 목록 상주 우주물체(RSO) 전체의 약 28%를 차지한다.",
+        "loc": "p. 5"
+      }
+    ]
+  },
+  "odqn27_1": {
+    "short": "NASA ODPO, ODQN 27-1 (2023)",
+    "cite": "NASA Orbital Debris Program Office. More 2022 Fragmentations [Long March 6A upper stage breakup]. Orbital Debris Quarterly News, Vol. 27, Issue 1, pp. 1-2, March 2023.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv27i1.pdf",
+    "summary": [
+      "2022년 마지막 분기에 미 우주군 제18우주방위대대가 탐지한 두 건의 궤도상 파쇄를 보고한 기사이다.",
+      "가장 큰 사건은 중국 기상위성 윈하이-3을 발사한 창정 6A 상단(2022-151B, 건조질량 약 5,800 kg)의 파쇄였다.",
+      "파쇄는 2022년 11월 12일 05:24~05:29 GMT 사이, 원지점 약 847 km·근지점 약 813 km·경사각 98.8°의 궤도에서 일어났다.",
+      "2023년 1월 말까지 533개의 파편이 목록화되었고, 파편은 주로 고도 600~1,000 km에 분포하였다.",
+      "1 mm 크기의 파편은 수십만 개 생겼을 것으로 보이며, 높은 고도 때문에 약 1,100 km 이하에서 운용되는 임무에 장기적 악영향을 줄 것으로 평가하였다.",
+      "목록화 파편 수 기준 역대 최악의 파쇄 10건 표에서 이 사건을 상위권에 올려, 상단의 우발 폭발을 줄이는 것이 중요함을 강조하였다."
+    ],
+    "quotes": [
+      {
+        "orig": "The total of 533 fragments places the breakup of the 2022-151B CZ-6A upper stage among the worst in history.",
+        "ko": "모두 533개의 파편으로, 2022-151B 창정 6A 상단의 파쇄는 역사상 최악의 사건들 가운데 하나로 꼽힌다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "odqn30_3": {
+    "short": "NASA ODPO, ODQN 30-3 (2026)",
+    "cite": "NASA Orbital Debris Program Office. Don Kessler Recognized with Honorary Doctorate. Orbital Debris Quarterly News, Vol. 30, Issue 3, pp. 1-2, September 2026.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv30i3.pdf",
+    "summary": [
+      "ODQN 2026년 9월호 첫머리 기사로, 도널드 케슬러가 모교에서 명예 학위를 받은 일을 계기로 그의 경력을 돌아본다. 이 장에서는 케슬러가 인공 잔해 연구로 옮겨 간 경위를 재구성하는 데 썼다.",
+      "학위는 2026년 5월 14일 휴스턴대학교 컬런 공과대학이 수여한 명예 인문학 박사이다.",
+      "케슬러는 미 육군 방공사령부 복무를 마친 뒤 NASA 유인우주선센터의 산학협동 학생으로 일을 시작했고, 1965년 휴스턴대학교 물리학과를 졸업했다.",
+      "초기 연구는 유성체 위험이었으며, 1971년 NASA SP-267의 소행성대 논문에서 공간 밀도, 상대 속도, 플럭스 개념을 정식화했다.",
+      "기사는 그가 델타 발사 때마다 목록에 오르던 '동반 물체'가 사실은 상단 폭발의 파편임을 알아챈 것이 전환점이었다고 전한다.",
+      "이후 1978년 위성 충돌 빈도 논문과 1981년의 충돌 확률 유도 논문으로 현대 잔해 분석의 토대를 놓았다고 평가한다.",
+      "1979년 ODPO를 세워 NASA 최초의 궤도 잔해 수석과학자가 되었고, 측정·모형화·경감 활동을 이끌었다.",
+      "국내 기관들과 해외 우주기관을 상대로 한 협력이 1993년 IADC 설립으로 이어졌으며, 1995년 은퇴 뒤에도 자문을 계속했다고 소개한다."
+    ],
+    "quotes": [
+      {
+        "orig": "As founder of the ODPO in 1979 and the first NASA Chief Scientist for Orbital Debris, Kessler developed, nurtured, and led NASA efforts to measure, model, and mitigate the risk posed on-orbit to crewed and robotic spacecraft and to the Earth’s population by reentry.",
+        "ko": "1979년 ODPO의 창설자이자 NASA 최초의 궤도 잔해 수석과학자로서, 케슬러는 궤도에서 유인·무인 우주선이 받는 위험과 재진입으로 지구 주민이 받는 위험을 측정하고 모형화하고 경감하려는 NASA의 노력을 개척하고 키우고 이끌었다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "esa2025": {
+    "short": "ESA (2025)",
+    "cite": "European Space Agency. ESA Space Environment Report 2025 [web summary]. ESA Space Safety, 2025.",
+    "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025",
+    "summary": [
+      "ESA 우주잔해국의 연례 우주 환경 보고서 2025년판(2024년 자료)을 소개한 ESA의 웹 요약으로, 이 장에서는 재진입 빈도와 2024년 파쇄, 경감 규범의 최근 흐름을 확인하는 데 썼다.",
+      "보고서는 온전한 위성이나 로켓 상단이 이제 하루 평균 세 번 넘게 대기권으로 돌아온다고 밝힌다.",
+      "2024년에는 처음으로 통제 재진입한 로켓 상단이 비통제 재진입보다 많아졌다고 덧붙인다.",
+      "같은 해 여러 건의 대형 파쇄가 겹쳐 추적 물체가 한 해에만 적어도 3,000개 불어났다고 보고한다.",
+      "규범 측면에서는 ESA가 2023년 자체 임무에 5년 안에 궤도를 비우는 기준을 도입했다고 소개한다.",
+      "저궤도 로켓 상단 가운데 약 90%가 옛 25년 기준을, 약 80%가 새 5년 기준을 충족한다는 준수 현황도 제시한다.",
+      "ESA가 마련을 도운 제로 데브리 헌장에는 19개국과 150개 이상의 기관이 서명했다고 전한다.",
+      "추적 물체 약 40,000개, 1 cm 이상 잔해 120만 개 이상 등의 현황 수치도 담고 있다(제1장 참조).",
+      "새 발사가 없어도 파쇄가 자연 재진입을 앞질러 잔해가 계속 늘 것이라며 능동 제거의 필요성을 강조한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Intact satellites or rocket bodies are now re-entering the Earth atmosphere on average more than three times a day.",
+        "ko": "이제 온전한 위성이나 로켓 상단이 평균 하루 세 번 이상 지구 대기권에 재진입하고 있다.",
+        "loc": "웹 요약"
+      }
+    ]
+  },
+  "esa2026": {
+    "short": "ESA (2026)",
+    "cite": "European Space Agency. ESA Space Environment Report 2026 [web summary, data until end of 2025]. ESA Space Safety, 2026.",
+    "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2026",
+    "summary": [
+      "2025년 말까지의 자료를 담은 ESA 우주 환경 보고서 2026년판의 웹 요약으로, 이 장에서는 70년 역사의 '현재 지점'을 보여 주는 장기 전망과 지수를 인용했다.",
+      "가장 눈에 띄는 결과는 우주 환경 건강지수가 1년 사이 약 4에서 50으로 뛰어, 현재 활동의 장기 부담이 한 자릿수 넘게 커졌다는 것이다.",
+      "저궤도 장기 전망의 기간을 200년에서 100년으로 줄였는데도 예상 물체 수와 충돌 수가 폭주하듯 치솟는 결과가 나왔다고 밝힌다.",
+      "그 배경으로 대형 위성군과 승차 공유 발사의 확대, 발사 1회당 배치 위성 수의 증가를 든다.",
+      "위성군 위성이 해마다 고도를 크게 바꾸는 새 운용 경향도 지적한다.",
+      "탐지는 되지만 출처를 특정하지 못한 물체가 늘어 탐지와 목록화 사이의 간극이 커지고 있다고 경고한다.",
+      "로켓 상단의 통제 재진입이 2년 연속 비통제 재진입보다 많았다는 긍정적 변화도 보고한다.",
+      "재진입 낙하물에 의한 지상 인명 위험을 새 지표로 추가했고, 그 위험이 최근 커졌다고 평가한다.",
+      "결론적으로 경감 규범의 준수만으로는 부족하며 능동 제거를 서둘러야 한다고 주문한다."
+    ],
+    "quotes": [
+      {
+        "orig": "The expected number of objects and collisions in low-Earth orbit are skyrocketing in a runaway effect, despite the time horizon being shortened from 200 to 100 years.",
+        "ko": "전망 기간을 200년에서 100년으로 줄였는데도, 저궤도의 예상 물체 수와 충돌 수는 폭주 효과처럼 치솟고 있다.",
+        "loc": "웹 요약"
+      }
+    ]
+  },
+  "celestrak2026": {
+    "short": "CelesTrak SATCAT (2026)",
+    "cite": "Kelso, T. S. CelesTrak Satellite Catalog (SATCAT), data retrieved 2 December 2026 (71,514 records).",
+    "url": "https://celestrak.org/satcat/",
+    "summary": [
+      "CelesTrak이 미국 우주감시망 공개 목록을 바탕으로 제공하는 위성 목록(SATCAT) 전체를 2026년 12월 2일 기준으로 내려받은 자료이다.",
+      "각 물체의 이름, 국제 식별번호, NORAD 목록번호, 유형(탑재체·로켓 상단·파편·미분류), 소유국, 발사일, 재진입일, 궤도 요소 요약이 들어 있다.",
+      "이 장에서는 지구 궤도 물체(ORBIT_CENTER = EA) 71,084개를 대상으로 연도별 신규 목록 물체, 연말 궤도상 물체 수, 연도별 재진입 수를 계산하였다.",
+      "파편의 LAUNCH_DATE는 모체의 발사일이므로, 파편의 목록 편입 시점은 NORAD 번호 순서를 이용해 근사하였다.",
+      "따라서 오래된 사건의 파편이 뒤늦게 목록화된 경우 실제 발생 시점보다 늦게 집계되며, 목록화 전에 재진입한 파편은 빠진다.",
+      "2026년 12월 2일 기준 재진입일이 없는 지구 궤도 물체는 35,317개로, 탑재체 20,466기, 로켓 상단 2,308개, 파편 12,535개였다.",
+      "가장 오래된 잔존 물체는 1958년 3월 17일 발사된 뱅가드 1호(목록번호 5)와 그 로켓 상단이다.",
+      "공식 목록에 오르지 않은 물체(약 10 cm 미만 등)는 포함되지 않으므로 실제 잔해 개체군의 일부만을 나타낸다."
+    ],
+    "quotes": []
+  }
+}

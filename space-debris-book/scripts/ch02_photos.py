@@ -64,9 +64,7 @@ COMMONS = "https://upload.wikimedia.org/wikipedia/commons/"
 
 # --- NASA 사진 (퍼블릭 도메인) ---
 for nid, size, name in [
-    ("S32-85-029", "large", "ldef_namib.jpg"),          # LDEF 회수(1990)
-    ("41c-02-0067", "large", "ldef_deploy.jpg"),        # 1984 LDEF 배치
-    ("sl4-143-4707", "large", "skylab.jpg"),            # 스카이랩(1974)
+    ("41c-02-0067", "large", "ldef_deploy.jpg"),        # 1984 LDEF 배치(오프너용)
 ]:
     save(Image.open(fetch(NASA.format(nid, size), nid + ".jpg")), name)
 
@@ -82,10 +80,12 @@ v = Image.open(OUT / "vanguard1.jpg")
 w, h = v.size
 save(v.crop((int(0.22 * w), int(0.08 * h), int(0.80 * w), int(0.80 * h))), "vanguard1.jpg")
 
-# 오프너: 스카이랩 사진을 가로로 긴 비율로 자르기
-sk = Image.open(OUT / "skylab.jpg")
-w, h = sk.size
-save(sk.crop((0, int(0.02 * h), w, int(0.02 * h + w * 0.56))), "opener_skylab.jpg")
+# 오프너: LDEF 배치 사진(세로)의 윗부분을 가로로 긴 비율로 자르기
+# (스카이랩 사진은 제9장 오프너와 겹쳐 쓰지 않음)
+ld = Image.open(OUT / "ldef_deploy.jpg")
+w, h = ld.size
+save(ld.crop((0, 0, w, int(w * 0.56))), "opener_ldef.jpg")
+(OUT / "ldef_deploy.jpg").unlink()
 
 # --- NASA ODPO 보고서 그림 (퍼블릭 도메인) ---
 ODQN = "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/"
@@ -97,7 +97,6 @@ save(crop_frac(pdfpage(hoosf, 67, 200), 0.14, 0.085, 0.85, 0.795), "transit4a_ga
 
 v17 = fetch(ODQN + "odqnv17i4.pdf", "odqnv17i4.pdf")
 pg = pdfpage(v17, 3, 300)
-save(crop_frac(pg, 0.522, 0.296, 0.943, 0.517), "westford_needles_stamp.jpg")
 save(crop_frac(pg, 0.522, 0.587, 0.943, 0.835), "westford_orbit.jpg")
 
 v13 = fetch(ODQN + "odqnv13i2.pdf", "odqnv13i2.pdf")

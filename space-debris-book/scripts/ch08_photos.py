@@ -12,10 +12,8 @@ PHOTOS = {  # nasa_id: (출력 파일, 잘라낼 비율 박스 또는 None)
     "sts080-326-010": ("sts80_window.jpg", None),
     "sts070-309-026": ("sts70_window.jpg", None),
     "wstf0507e04048": ("wstf_hvi_test.jpg", None),
-    "jsc2010e054445": ("wfpc2_inspection.jpg", None),
     "S32-85-029": ("ldef_retrieval.jpg", None),
     "s32-77-058": ("ldef_trays.jpg", None),
-    "iss015e10854": ("zarya_mli.jpg", None),
 }
 
 

@@ -194,28 +194,6 @@
       }
     ]
   },
-  "odqn14_2": {
-    "short": "NASA ODPO, ODQN 14-2 (2010)",
-    "cite": "NASA Orbital Debris Program Office. Orbital Debris Success Story – A Decade in the Making. Orbital Debris Quarterly News, Vol. 14, Issue 2, pp. 1-2, April 2010.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv14i2.pdf",
-    "summary": [
-      "2009년 STS-128 비행 후 점검에서 발견된 방열판 충돌 흔적을 계기로, 우주왕복선을 궤도 잔해에 대비해 '강화'한 10년간의 노력을 돌아본 기사이다.",
-      "점검에서는 승무원실 창문 14곳, 날개 앞전·노즈캡 최대 16곳, 화물칸 방열판 21곳의 충돌 흔적이 발견되었다.",
-      "가장 중요한 흔적은 프레온 냉각관 바로 위에 생긴 충돌구였는데, 1990년대의 보강 조치가 없었다면 냉각 회로가 뚫려 임무를 조기 종료해야 했을 것이라고 분석한다.",
-      "우주왕복선은 인공 잔해의 위험이 널리 인식되기 전인 1970년대에 설계되어, 원래 유성체에 대한 방호 요구만 있었다고 지적한다.",
-      "첫 번째 중대한 충돌은 1983년 STS-7 임무에서 0.2 mm 크기의 페인트 조각이 창문을 손상시켜 재비행 전 교체가 필요했던 일이었다.",
-      "1990년대 초 NASA는 BUMPER 코드로 비행 자세에 따른 손상 위험을 계산했고, 방열판 냉각관 관통이 임무 손실의 가장 큰 원인임을 밝혔다.",
-      "STS-50 이후 화물칸을 지구 쪽으로 향하는 비행 규칙이 도입되었고, 1997년에는 방열판 냉각관 위 0.5 mm 알루미늄 보강판과 냉각 회로 자동 차단 밸브 등 개조가 승인되었다.",
-      "잔해 환경 연구가 실제 유인 우주선의 설계·운용 변화로 이어진 대표적 사례이다."
-    ],
-    "quotes": [
-      {
-        "orig": "The first significant impact was a 0.2-mm paint chip that damaged a window during the 1983 STS-7 mission and required the window to be replaced prior to re-flight.",
-        "ko": "첫 번째 중대한 충돌은 1983년 STS-7 임무 중 0.2 mm 크기의 페인트 조각이 창문을 손상시킨 일로, 재비행 전에 창문을 교체해야 했다.",
-        "loc": "p. 1"
-      }
-    ]
-  },
   "odqn13_2": {
     "short": "NASA ODPO, ODQN 13-2 (2009)",
     "cite": "NASA Orbital Debris Program Office. Satellite Collision Leaves Significant Debris Clouds; Herrin, J., Hyde, J., Christiansen, E., and Lear, D. STS-126 Shuttle Endeavour Window Impact Damage. Orbital Debris Quarterly News, Vol. 13, Issue 2, pp. 1-3, April 2009.",
@@ -301,26 +279,6 @@
       }
     ]
   },
-  "odqn8_2": {
-    "short": "NASA ODPO, ODQN 8-2 (2004)",
-    "cite": "NASA Orbital Debris Program Office. [Report on the 41st session of the UN COPUOS Scientific and Technical Subcommittee]. Orbital Debris Quarterly News, Vol. 8, Issue 2, April 2004.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv8i2.pdf",
-    "summary": [
-      "2004년 UN COPUOS 과학기술소위원회 회의에서 IADC 우주 잔해 경감 가이드라인을 다룬 경과를 보고한 기사이다.",
-      "회의의 주된 목표는 IADC 가이드라인을 지지하고 6월의 COPUOS 본회의에 넘기는 것이었다.",
-      "IADC 대표가 가이드라인의 기본 원칙을 설명하고, IADC가 이를 뒷받침하는 지원 문서를 준비 중이라고 보고하였다.",
-      "IADC는 2002년 10월 가이드라인을 만장일치로 승인했고, 2003년 2월 과학기술소위원회에 처음 제출하였다.",
-      "러시아, 인도, 체코, 이탈리아, 대한민국 등 여러 회원국이 IADC 가이드라인에 크고 작은 수정을 제안하였다.",
-      "이 논의가 2007년 UN 자체 가이드라인 채택으로 이어지는 과정의 한 단계였음을 보여 준다."
-    ],
-    "quotes": [
-      {
-        "orig": "The IADC approved the guidelines by consensus in October, 2002, and first presented them to the STSC in February, 2003.",
-        "ko": "IADC는 2002년 10월 가이드라인을 만장일치로 승인했고, 2003년 2월 과학기술소위원회(STSC)에 처음 제출하였다.",
-        "loc": "p. 8"
-      }
-    ]
-  },
   "odqn8_3": {
     "short": "NASA ODPO, ODQN 8-3 (2004)",
     "cite": "NASA Orbital Debris Program Office. FCC Issues New Orbital Debris Mitigation Regulations. Orbital Debris Quarterly News, Vol. 8, Issue 3, p. 2, July 2004.",
@@ -338,47 +296,6 @@
         "orig": "The new rules closely follow the US Government Orbital Debris Mitigation Standard Practices, which were developed in 1997 and adopted in 2001.",
         "ko": "새 규칙은 1997년에 개발되어 2001년에 채택된 미국 정부 궤도 잔해 경감 표준관행을 충실히 따른다.",
         "loc": "p. 2"
-      }
-    ]
-  },
-  "iar1995": {
-    "short": "NSTC (1995)",
-    "cite": "National Science and Technology Council, Committee on Transportation Research and Development. Interagency Report on Orbital Debris, 1995. Washington, DC: Office of Science and Technology Policy, November 1995.",
-    "url": "https://ntrs.nasa.gov/citations/20000011871",
-    "summary": [
-      "미국 국가과학기술위원회(NSTC)가 1989년 정부 부처 합동 궤도 잔해 보고서를 개정해 1995년 11월 발간한 보고서이다.",
-      "1989년 보고서의 발견과 권고를 갱신하고, 측정·모형화·경감 노력의 최신 현황을 정리하였다.",
-      "제1부는 현재의 잔해 환경과 추세·함의를, 제2부는 기존 정책, 환경 감시, 데이터 관리, 잔해 발생 최소화 등을 다룬다.",
-      "1989년 이후 레이더 관측 등으로 소형 잔해에 대한 이해가 크게 늘었고, 일부 추정치는 1989년 예측과 달라졌음을 밝힌다.",
-      "1989년 이후에도 파쇄 사건이 이어졌으며, 대형 우주선이 오래 궤도에 머물수록 충돌 위험이 커진다고 지적한다.",
-      "국내외에서 궤도 잔해의 잠재적 위험을 줄이기 위한 구체적 권고를 제시하였다.",
-      "미국 정부가 궤도 잔해를 범정부 과제로 다루기 시작했음을 보여 주며, 2001년 ODMSP로 이어지는 정책 흐름의 중간 단계이다."
-    ],
-    "quotes": [
-      {
-        "orig": "This 1995 report updates the findings and recommendations of the 1989 report and reflects our progress in understanding and managing the orbital debris environment.",
-        "ko": "이 1995년 보고서는 1989년 보고서의 발견과 권고를 갱신하며, 궤도 잔해 환경을 이해하고 관리하는 데 우리가 이룬 진전을 반영한다.",
-        "loc": "서문"
-      }
-    ]
-  },
-  "odqn24_1": {
-    "short": "NASA ODPO, ODQN 24-1 (2020)",
-    "cite": "NASA Orbital Debris Program Office. The 2019 U.S. Government Orbital Debris Mitigation Standard Practices; The Inaugural International Orbital Debris Conference. Orbital Debris Quarterly News, Vol. 24, Issue 1, pp. 1-2, February 2020.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv24i1.pdf",
-    "summary": [
-      "미국 국가우주위원회가 2019년 12월 미국 정부 궤도 잔해 경감 표준관행(ODMSP)의 개정을 발표했다고 전한 호이다.",
-      "ODMSP는 2001년 처음 발간되었고, 2019년 개정은 우주정책지침 3호(SPD-3)에 따른 것이다.",
-      "개정판은 기존 목표를 개선하고, 특정 유형의 우주 활동에 대한 표준관행을 명확히 하거나 추가하였다.",
-      "2019년 12월 9~12일 텍사스 슈거랜드에서 열린 제1회 국제 궤도 잔해 회의(IOC)에서 공식 발표되었으며, 21개국 288명이 등록하였다.",
-      "이 회의는 1979년 존슨우주센터에 NASA 궤도잔해 프로그램 사무국이 설립된 지 40주년을 기념하는 행사이기도 했다.",
-      "국가 정책 차원의 경감 기준이 대규모 컨스텔레이션 시대에 맞추어 갱신되기 시작했음을 보여 준다."
-    ],
-    "quotes": [
-      {
-        "orig": "Originally published in 2001, this 2019 update to the ODMSP, as mandated by the Space Policy Directive-3, includes improvements to the original objectives as well as clarification and additional standard practices for certain classes of space operations.",
-        "ko": "2001년 처음 발간된 ODMSP의 이번 2019년 개정은 우주정책지침 3호에 따른 것으로, 원래 목표를 개선하고 특정 유형의 우주 활동에 대한 표준관행을 명확히 하고 추가하였다.",
-        "loc": "p. 1"
       }
     ]
   },
@@ -522,26 +439,6 @@
       }
     ]
   },
-  "odqn13_1": {
-    "short": "NASA ODPO, ODQN 13-1 (2009)",
-    "cite": "NASA Orbital Debris Program Office. Don Kessler wins the Jerome Lederer – Space Safety Pioneer Award. Orbital Debris Quarterly News, Vol. 13, Issue 1, p. 8, January 2009.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv13i1.pdf",
-    "summary": [
-      "국제우주안전증진협회(IAASS)가 2008년 10월 21~23일 로마에서 열린 제3차 회의에서 케슬러에게 '제롬 레더러 우주안전 개척자상'을 수여한 소식을 전한다.",
-      "케슬러는 많은 이에게 궤도 잔해 연구의 아버지로 여겨진다고 소개한다.",
-      "그는 NASA 궤도 잔해 프로그램의 시작부터 은퇴할 때까지 선임과학자로 일하였다.",
-      "목록에 오르지 않은 궤도 잔해가 유성체보다 큰 위험이 될 만큼 많다고 처음 예측한 사람이 케슬러였다.",
-      "그는 최초의 국내·국제 궤도 잔해 워크숍을 조직했고, 충돌로 인해 일부 고도에서 잔해가 끝없이 늘어나는 현상(오늘날 흔히 '케슬러 증후군'으로 불림)을 처음 모형화하였다.",
-      "은퇴 후에는 학술지 Space Debris의 창간 편집인을 맡는 등 활동을 이어 갔다."
-    ],
-    "quotes": [
-      {
-        "orig": "Don is considered by many to be the father of orbital debris research.",
-        "ko": "돈(도널드) 케슬러는 많은 이에게 궤도 잔해 연구의 아버지로 여겨진다.",
-        "loc": "p. 8"
-      }
-    ]
-  },
   "esa2025": {
     "short": "ESA (2025)",
     "cite": "European Space Agency. ESA Space Environment Report 2025 [web summary]. ESA Space Safety, 2025.",
@@ -590,28 +487,6 @@
         "orig": "The expected number of objects and collisions in low-Earth orbit are skyrocketing in a runaway effect, despite the time horizon being shortened from 200 to 100 years.",
         "ko": "전망 기간을 200년에서 100년으로 줄였는데도, 저궤도의 예상 물체 수와 충돌 수는 폭주 효과처럼 치솟고 있다.",
         "loc": "웹 요약"
-      }
-    ]
-  },
-  "mcdowell2020": {
-    "short": "McDowell (2020)",
-    "cite": "McDowell, J. C. The Low Earth Orbit Satellite Population and Impacts of the SpaceX Starlink Constellation. The Astrophysical Journal Letters, Vol. 892, L36, 2020. doi:10.3847/2041-8213/ab8016 (arXiv:2003.07446).",
-    "url": "https://arxiv.org/abs/2003.07446",
-    "summary": [
-      "맥도웰이 2020년 당시 저궤도 인공위성 개체군을 정리하고 스페이스X 스타링크 컨스텔레이션의 영향을 분석한 논문이다.",
-      "계획된 약 12,000기의 스타링크 위성이 고도 600 km 이하 저궤도를 지배하게 될 것이라고 보였다.",
-      "대기 질량 2 미만의 하늘에서 위도에 따라 제곱도당 0.005~0.01개의 면적 수밀도가 예상된다고 계산하였다.",
-      "크고 낮은 궤도의 위성은 지상에서 밝게 보이며, 초기 스타링크 위성은 맨눈으로 보일 정도였다.",
-      "위도·계절·밤 시간에 따라 햇빛을 받는 위성 수를 모형화하여 지상 천문 관측에 미칠 영향을 정리하였다.",
-      "주요 천문대가 있는 저위도에서는 겨울 한밤중 약 6시간 동안 위성이 햇빛을 받지 않는다.",
-      "반면 위도 45~55°(유럽 대부분)의 박명 무렵 낮은 고도에서는 어두운 곳의 맨눈 관측자에게 수백 기가 동시에 보일 수 있다고 예측하였다.",
-      "메가 컨스텔레이션 시대 초기의 저궤도 개체군 변화를 기록한 기준 문헌으로 자주 인용된다(제12장 참조)."
-    ],
-    "quotes": [
-      {
-        "orig": "Such large, low altitude satellites appear visually bright to ground observers, and the initial Starlinks are naked eye objects.",
-        "ko": "이처럼 크고 낮은 고도의 위성은 지상 관측자에게 밝게 보이며, 초기 스타링크 위성들은 맨눈으로 보이는 천체이다.",
-        "loc": "Abstract"
       }
     ]
   },

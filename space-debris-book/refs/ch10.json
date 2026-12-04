@@ -1,22 +1,4 @@
 {
- "unoosa2017": {
-  "short": "UNOOSA (2017)",
-  "cite": "United Nations Office for Outer Space Affairs. International Space Law: United Nations Instruments. ST/SPACE/61/Rev.2. New York: United Nations, May 2017.",
-  "url": "https://www.unoosa.org/res/oosadoc/data/documents/2017/stspace/stspace61rev_2_0_html/V1605998-ENGLISH.pdf",
-  "summary": [
-   "UN 우주업무사무국(UNOOSA)이 펴낸 우주법 조약집으로, UN 총회가 채택한 5대 우주 조약과 주요 원칙·결의의 공식 영문 텍스트를 모았다.",
-   "수록 조약은 우주조약(1967), 구조협정(1968), 책임협약(1972), 등록협약(1975), 달 협정(1979)이다.",
-   "이어서 원격탐사 원칙, 원자력 전원 원칙, 국제협력 선언 등 총회 원칙과 '발사국' 개념 적용 결의, 등록 관행 강화 결의 등 후속 결의도 실려 있다.",
-   "서문은 1967년 우주조약의 발효를 국제 우주법의 기초가 된 이정표로 소개한다.",
-   "각 조약 텍스트에는 UN 조약집(UNTS) 권·번호가 각주로 달려 있어 원전 확인에 쓰인다(우주조약 610 UNTS 205 등).",
-   "책임협약 제1조는 '손해', '발사', '발사국', '우주물체'를 정의하며, 우주물체에 발사체와 그 부품이 포함된다고 규정한다.",
-   "등록협약은 국가 등록부 설치와 UN 사무총장에 대한 정보 제공 의무(제2조·제4조)를 규정한다.",
-   "UNOOSA가 1990년대부터 발간해 온 조약집 시리즈의 2017년 개정판이며, 역량 강화(capacity-building) 사업의 일환이다.",
-   "우주 잔해라는 용어는 조약 본문에 등장하지 않으며, 잔해 문제는 국가 책임·배상·등록·'타국 이익에 대한 적절한 고려' 조항을 통해 간접적으로 다루어진다.",
-   "이 장에서 인용한 조약 조문은 모두 이 조약집의 텍스트에서 그대로 옮겼다."
-  ],
-  "quotes": []
- },
  "ost1967": {
   "short": "Outer Space Treaty (1967)",
   "cite": "Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies. Adopted by UNGA resolution 2222 (XXI), 19 December 1966; opened for signature 27 January 1967; entered into force 10 October 1967. 610 UNTS 205. (Text: UNOOSA, ST/SPACE/61/Rev.2, 2017, pp. 3–9.)",
@@ -35,24 +17,9 @@
   ],
   "quotes": [
    {
-    "orig": "States Parties to the Treaty shall bear international responsibility for national activities in outer space, including the Moon and other celestial bodies, whether such activities are carried on by governmental agencies or by non-governmental entities, and for assuring that national activities are carried out in conformity with the provisions set forth in the present Treaty.",
-    "ko": "조약 당사국은 달과 기타 천체를 포함한 우주에서의 자국 활동에 대해, 그 활동이 정부기관에 의해 수행되든 비정부 주체에 의해 수행되든, 그리고 자국 활동이 이 조약의 규정에 합치하도록 보장하는 데 대해 국제적 책임을 진다.",
-    "loc": "Article VI"
-   },
-   {
     "orig": "The activities of non-governmental entities in outer space, including the Moon and other celestial bodies, shall require authorization and continuing supervision by the appropriate State Party to the Treaty.",
     "ko": "달과 기타 천체를 포함한 우주에서 비정부 주체가 하는 활동은 해당 조약 당사국의 허가와 지속적 감독을 받아야 한다.",
     "loc": "Article VI"
-   },
-   {
-    "orig": "Each State Party to the Treaty that launches or procures the launching of an object into outer space, including the Moon and other celestial bodies, and each State Party from whose territory or facility an object is launched, is internationally liable for damage to another State Party to the Treaty or to its natural or juridical persons by such object or its component parts on the Earth, in air space or in outer space, including the Moon and other celestial bodies.",
-    "ko": "달과 기타 천체를 포함한 우주로 물체를 발사하거나 발사를 의뢰하는 각 당사국과, 그 영역 또는 시설에서 물체가 발사되는 각 당사국은, 그 물체나 구성 부품이 지구상, 공역 또는 달과 기타 천체를 포함한 우주에서 다른 당사국이나 그 자연인·법인에게 끼친 손해에 대해 국제적으로 배상 책임을 진다.",
-    "loc": "Article VII"
-   },
-   {
-    "orig": "A State Party to the Treaty on whose registry an object launched into outer space is carried shall retain jurisdiction and control over such object, and over any personnel thereof, while in outer space or on a celestial body.",
-    "ko": "우주로 발사된 물체가 그 등록부에 기재된 조약 당사국은, 그 물체가 우주나 천체에 있는 동안 그 물체와 승무원에 대한 관할권과 통제권을 보유한다.",
-    "loc": "Article VIII"
    },
    {
     "orig": "In the exploration and use of outer space, including the Moon and other celestial bodies, States Parties to the Treaty shall be guided by the principle of cooperation and mutual assistance and shall conduct all their activities in outer space, including the Moon and other celestial bodies, with due regard to the corresponding interests of all other States Parties to the Treaty.",
@@ -82,16 +49,6 @@
     "orig": "A launching State shall be absolutely liable to pay compensation for damage caused by its space object on the surface of the Earth or to aircraft in flight.",
     "ko": "발사국은 자국 우주물체가 지구 표면 또는 비행 중인 항공기에 끼친 손해에 대해 배상할 절대적 책임을 진다.",
     "loc": "Article II"
-   },
-   {
-    "orig": "In the event of damage being caused elsewhere than on the surface of the Earth to a space object of one launching State or to persons or property on board such a space object by a space object of another launching State, the latter shall be liable only if the damage is due to its fault or the fault of persons for whom it is responsible.",
-    "ko": "지구 표면 이외의 장소에서 한 발사국의 우주물체 또는 그 안의 사람이나 재산이 다른 발사국의 우주물체에 의해 손해를 입은 경우, 후자는 손해가 자국의 과실 또는 자국이 책임지는 사람의 과실에 기인한 경우에만 책임을 진다.",
-    "loc": "Article III"
-   },
-   {
-    "orig": "The term “space object” includes component parts of a space object as well as its launch vehicle and parts thereof.",
-    "ko": "'우주물체'라는 용어는 우주물체의 구성 부품과 그 발사체 및 발사체의 부품을 포함한다.",
-    "loc": "Article I (d)"
    }
   ]
  },
@@ -112,11 +69,6 @@
    "2026년 1월 1일 기준 비준·가입 77개국, 서명 3개국, 국제기구 수락 선언 4건이다."
   ],
   "quotes": [
-   {
-    "orig": "When a space object is launched into Earth orbit or beyond, the launching State shall register the space object by means of an entry in an appropriate registry which it shall maintain.",
-    "ko": "우주물체가 지구 궤도 또는 그 너머로 발사되면, 발사국은 자국이 유지하는 적절한 등록부에 기재함으로써 그 우주물체를 등록해야 한다.",
-    "loc": "Article II, para. 1"
-   },
    {
     "orig": "Each State of registry shall notify the Secretary-General of the United Nations, to the greatest extent feasible and as soon as practicable, of space objects concerning which it has previously transmitted information, and which have been but no longer are in Earth orbit.",
     "ko": "각 등록국은 이전에 정보를 제공한 우주물체 중 지구 궤도에 있었으나 더 이상 지구 궤도에 있지 않은 물체를 가능한 최대한, 그리고 실행 가능한 한 신속히 UN 사무총장에게 통보해야 한다.",
@@ -139,8 +91,7 @@
    "대한민국은 우주조약·구조협정·책임협약·등록협약 4개 조약을 비준(R)했고 달 협정에는 가입하지 않았다.",
    "같은 문서 시리즈의 이전 판(2016~2025년)과 비교하면 우주조약과 등록협약 당사국은 꾸준히 늘었고, 달 협정은 2024년 이후 17개국으로 줄었다.",
    "이 장의 조약 비준 추이 그래프와 조약 개관 표는 이 문서와 이전 판의 합계 행을 바탕으로 작성했다."
-  ],
-  "quotes": []
+  ]
  },
  "unoosastatus_series": {
   "short": "UNOOSA 조약 현황 문서(2016~2025)",
@@ -157,8 +108,7 @@
    "문서마다 회기 번호와 회의실 문서 번호가 달라(예: 2017년 CRP.7, 2021년 CRP.10) 인용할 때 주의가 필요하다.",
    "2020년과 2022년판은 이 장에서 확인하지 못해 그래프에서 제외했다.",
    "현황 문서는 국가가 기탁처에 통보한 정보를 정리한 것으로, 국내 이행 여부나 경감 조치 수준을 보여 주지는 않는다."
-  ],
-  "quotes": []
+  ]
  },
  "kosmos954": {
   "short": "Wikipedia, Kosmos 954",
@@ -175,8 +125,7 @@
    "이 사건은 책임협약이 실제 배상 청구에 원용된 대표적 사례로 우주법 교과서에서 자주 인용된다.",
    "다만 최종 합의는 협약상의 청구위원회가 아니라 외교 협상으로 이루어져, 협약의 절차적 실효성에 대한 시사점도 남겼다.",
    "재진입 사건 자체의 물리적·방사선학적 측면은 제9장에서 다룬다."
-  ],
-  "quotes": []
+  ]
  },
  "copuos2007": {
   "short": "UN COPUOS (2010) 경감 가이드라인",
@@ -196,11 +145,6 @@
   ],
   "quotes": [
    {
-    "orig": "For the purpose of this document, space debris is defined as all man-made objects, including fragments and elements thereof, in Earth orbit or re-entering the atmosphere, that are non-functional.",
-    "ko": "이 문서에서 우주 잔해는 지구 궤도에 있거나 대기권에 재진입하는, 기능을 잃은 모든 인공물체(그 파편과 구성 요소 포함)로 정의한다.",
-    "loc": "p. 1"
-   },
-   {
     "orig": "They are not legally binding under international law.",
     "ko": "이 가이드라인은 국제법상 법적 구속력이 없다.",
     "loc": "p. 2, Application"
@@ -209,11 +153,6 @@
     "orig": "Recognizing that an increased risk of collision could pose a threat to space operations, the intentional destruction of any on-orbit spacecraft and launch vehicle orbital stages or other harmful activities that generate long-lived debris should be avoided.",
     "ko": "충돌 위험의 증가가 우주 운용에 위협이 될 수 있음을 인식하여, 궤도상 우주선과 발사체 궤도 단의 의도적 파괴나 장수명 잔해를 만드는 기타 유해 활동은 피해야 한다.",
     "loc": "Guideline 4, p. 3"
-   },
-   {
-    "orig": "Spacecraft and launch vehicle orbital stages that have terminated their operational phases in orbits that pass through the LEO region should be removed from orbit in a controlled fashion. If this is not possible, they should be disposed of in orbits that avoid their long-term presence in the LEO region.",
-    "ko": "LEO 영역을 지나는 궤도에서 운용 단계를 마친 우주선과 발사체 궤도 단은 통제된 방식으로 궤도에서 제거되어야 한다. 그것이 불가능하면 LEO 영역에 장기간 머물지 않는 궤도로 폐기되어야 한다.",
-    "loc": "Guideline 6, p. 3"
    }
   ]
  },
@@ -238,11 +177,6 @@
     "orig": "The guidelines are voluntary and not legally binding under international law, but any action taken towards their implementation should be consistent with the applicable principles and norms of international law.",
     "ko": "이 가이드라인은 자발적이며 국제법상 법적 구속력이 없지만, 이를 이행하기 위한 모든 조치는 적용 가능한 국제법 원칙과 규범에 부합해야 한다.",
     "loc": "para. 15"
-   },
-   {
-    "orig": "States and international intergovernmental organizations should take measures at the national and international levels, including international cooperation and capacity-building, to increase compliance with the Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space.",
-    "ko": "국가와 국제 정부간 기구는 COPUOS 우주 잔해 경감 가이드라인의 준수를 높이기 위해 국제협력과 역량 강화를 포함한 국가적·국제적 차원의 조치를 취해야 한다.",
-    "loc": "Guideline D.2, para. 2"
    }
   ]
  },
@@ -263,21 +197,6 @@
    "가이드라인이 2007년 COPUOS 경감 가이드라인의 기초가 되었음을 명시한다."
   ],
   "quotes": [
-   {
-    "orig": "Spacecraft or orbital stages that are terminating their normal operations in orbits that pass through the LEO Protected Region, or have the potential to interfere with the LEO Protected Region, should be de-orbited, in order of preference, by",
-    "ko": "LEO 보호 영역을 지나거나 이를 간섭할 가능성이 있는 궤도에서 정상 운용을 마치는 우주선이나 궤도 단은 다음 우선순위에 따라 궤도에서 이탈시켜야 한다.",
-    "loc": "5.3.2, p. 14"
-   },
-   {
-    "orig": "where appropriate manoeuvre into a decay orbit with residual orbital lifetime limited to be as short as practicable and no more than a maximum of 25 years.",
-    "ko": "(직접 재진입이 어려운 경우) 적절하다면 잔존 궤도수명을 실행 가능한 한 짧게, 최대 25년 이하로 제한한 감쇠 궤도로 기동한다.",
-    "loc": "5.3.2 (2), p. 14"
-   },
-   {
-    "orig": "The probability of successful post-mission disposal should be at least 90% with a goal of 99% or better.",
-    "ko": "임무 후 폐기의 성공 확률은 최소 90%여야 하며 목표는 99% 이상이다.",
-    "loc": "5.3.2, p. 14"
-   },
    {
     "orig": "For large constellations, the shortest possible residual orbital lifetime and/or a higher probability of success may be necessary, with, for example, many constellation operators limiting residual orbital lifetimes to weeks or months.",
     "ko": "대형 컨스텔레이션의 경우 가능한 한 가장 짧은 잔존 궤도수명이나 더 높은 성공 확률이 필요할 수 있으며, 실제로 많은 컨스텔레이션 운용자가 잔존 궤도수명을 수 주나 수개월로 제한하고 있다.",
@@ -306,11 +225,6 @@
     "orig": "If the impossibility of meeting this requirement can be duly proven, it must be designed, produced and implemented so that it is no longer present in protected region A twenty-five years after the end of the operational phase.",
     "ko": "(통제 재진입) 요건을 충족할 수 없음이 정당하게 입증되면, 우주물체는 운용 단계 종료 후 25년이 지나면 보호 영역 A에 더 이상 존재하지 않도록 설계·제작·운용되어야 한다.",
     "loc": "France, Technical Regulation art. 40"
-   },
-   {
-    "orig": "OSA is a mandatory, statutory instrument applying to UK nationals (i.e. personal rather than territorial).",
-    "ko": "우주법(OSA)은 영국 국민에게 적용되는(즉 속지주의가 아닌 속인주의의) 의무적 성문법이다.",
-    "loc": "United Kingdom"
    }
   ]
  },
@@ -335,16 +249,6 @@
     "orig": "Leave the structure in an orbit in which, using conservative projections for solar activity, atmospheric drag will limit the lifetime to as short as practicable but no more than 25 years after completion of mission.",
     "ko": "보수적인 태양 활동 예측을 사용할 때 대기 항력이 수명을 실행 가능한 한 짧게, 그러나 임무 완료 후 25년을 넘지 않도록 제한하는 궤도에 구조물을 남긴다.",
     "loc": "4-1.b, p. 5"
-   },
-   {
-    "orig": "The probability of successful postmission disposal should be no less than 0.9 with a goal of 0.99 or better.",
-    "ko": "임무 후 폐기의 성공 확률은 0.9 이상이어야 하며 목표는 0.99 이상이다.",
-    "loc": "4-2, p. 6"
-   },
-   {
-    "orig": "A constellation consisting of 100 or more operational spacecraft cumulative is considered a large constellation.",
-    "ko": "누적 100기 이상의 운용 우주선으로 구성된 컨스텔레이션은 대형 컨스텔레이션으로 간주한다.",
-    "loc": "5-1"
    }
   ]
  },
@@ -363,8 +267,7 @@
    "NASA 궤도 잔해 프로그램 오피스(ODPO)가 발행하는 계간지로, 퍼블릭 도메인 자료다.",
    "개정 ODMSP 전문은 ODPO 웹사이트 자료실에서 내려받을 수 있다.",
    "이 장에서 미국 제도의 개정 경위를 확인하는 데 사용했다."
-  ],
-  "quotes": []
+  ]
  },
  "odqn27_3": {
   "short": "NASA ODPO (2023) ODQN 27-3, ISO Update",
@@ -411,11 +314,6 @@
     "orig": "With a 50% compliance of the 25-year rule, the population growth was reduced approximately by half.",
     "ko": "25년 규칙 준수율이 50%이면 물체 수 증가 폭이 약 절반으로 줄었다.",
     "loc": "p. 5"
-   },
-   {
-    "orig": "It is the first and the most cost-effective defense against future population growth.",
-    "ko": "그것(임무 후 폐기)은 미래의 물체 수 증가에 맞서는 첫 번째이자 가장 비용 효율적인 방어 수단이다.",
-    "loc": "p. 6"
    }
   ]
  },
@@ -458,8 +356,7 @@
    "결의의 배경에는 2021년 11월 러시아의 코스모스 1408 파괴 시험과 2022년 4월 미국의 일방적 시험 중단 선언이 있다.",
    "이 장에서는 결의 원문을 내려받아 확인하지 못했으므로, 표결 수와 핵심 요지만 UN 디지털 도서관 기록에 근거해 적었다.",
    "결의는 우주 잔해 경감 규범과 군축 규범이 교차하는 지점을 보여 준다."
-  ],
-  "quotes": []
+  ]
  },
  "asatpledges": {
   "short": "Arms Control Association (2022)",
@@ -476,8 +373,7 @@
    "한국은 2022년 10월 선언으로 초기 동참국에 포함되었다.",
    "이 장은 원문 기사를 직접 내려받지 못해 검색 결과로 확인한 사실만 요약했다.",
    "결의 77/41과 함께 ASAT 시험을 둘러싼 국제 규범 형성 과정을 보여 주는 자료다."
-  ],
-  "quotes": []
+  ]
  },
  "fcc2022": {
   "short": "FCC (2022) Second Report and Order",
@@ -494,8 +390,7 @@
    "5년 규칙은 ESA의 2023년 요건, 제로 데브리 헌장 등 다른 기관의 기준 강화와 같은 흐름에 있다.",
    "이 장에서는 FCC 원문을 직접 내려받지 못해 공식 공고와 보도로 확인되는 요지만 적었다.",
    "규칙의 적용 시점·유예 조건 등 세부 사항은 원문 확인이 필요하다."
-  ],
-  "quotes": []
+  ]
  },
  "esa2025": {
   "short": "ESA (2025) Space Environment Report 2025",
@@ -514,16 +409,6 @@
    "원 보고서 PDF는 ESA 우주 잔해국 사이트에 있으나 이 장에서는 접근하지 못해 웹 요약을 인용했다."
   ],
   "quotes": [
-   {
-    "orig": "About 90% of rocket bodies in low-Earth orbits are now leaving valuable orbits in compliance with the re-entry within 25 years standards from before 2023, with more than half re-entering in a controlled manner.",
-    "ko": "저궤도 로켓 동체의 약 90%가 이제 2023년 이전의 '25년 이내 재진입' 기준을 준수하며 중요한 궤도를 떠나고 있고, 그 절반 이상은 통제된 방식으로 재진입한다.",
-    "loc": "web article"
-   },
-   {
-    "orig": "About 80% is also compliant with the new, tightened standard of vacating orbits within 5 years that ESA has adopted for its own activities in 2023.",
-    "ko": "약 80%는 ESA가 2023년 자체 활동에 채택한, 5년 이내 궤도를 비우라는 새롭고 강화된 기준도 충족한다.",
-    "loc": "web article"
-   },
    {
     "orig": "Despite the improvement in mitigation efforts, a lack of compliance and remediation meant that 2024 saw a net growth of the space debris population.",
     "ko": "경감 노력이 개선되었음에도 준수 부족과 환경 복원의 부재로 2024년에는 우주 잔해 수가 순증가했다.",
@@ -548,11 +433,6 @@
    "능동 제거가 필요하며, 일부 지표는 경감 준수 개선을 보여 주지만 더 빠르고 일관된 이행이 필요하다고 결론짓는다."
   ],
   "quotes": [
-   {
-    "orig": "This reflects a positive shift towards shorter orbital lifetimes, encouraged by the transition from the 25-year to 5-year disposal target in low-Earth orbit.",
-    "ko": "이는 저궤도에서 25년에서 5년 폐기 목표로의 전환에 힘입어 더 짧은 궤도수명으로 옮겨 가는 긍정적 변화를 반영한다.",
-    "loc": "web article"
-   },
    {
     "orig": "The incredibly large jump of the Index from about 4 to 50 in just one year means that the already beyond sustainable effects of our space activities has worsened an entire order of magnitude within the space of just one year.",
     "ko": "지수가 단 1년 만에 약 4에서 50으로 엄청나게 뛰었다는 것은, 이미 지속 가능한 수준을 넘어선 우리 우주 활동의 영향이 불과 1년 사이에 한 자릿수(10배) 이상 악화되었음을 뜻한다.",
@@ -767,7 +647,6 @@
    "출범 배경에는 우주 개발의 민간 이전과 거버넌스 개편이 있다.",
    "항목은 한국어 언론 보도를 주요 출처로 삼고 있다.",
    "이 장에서는 우주항공청 출범일 등 기본 사실 확인에만 사용했다."
-  ],
-  "quotes": []
+  ]
  }
 }

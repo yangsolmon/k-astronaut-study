@@ -90,7 +90,7 @@ def fig_altitude(e):
     leo = e[(e.APOGEE <= 2000) & e.APOGEE.notna()].copy()
     leo["H"] = (leo.APOGEE + leo.PERIGEE) / 2
     bins = np.arange(150, 2025, 25)
-    fig, ax = plt.subplots(figsize=(7.5, 3.2), dpi=200)
+    fig, ax = plt.subplots(figsize=(7.5, 2.6), dpi=200)
     bottom = np.zeros(len(bins) - 1)
     for c, col in zip(CATS, COLS):
         h, _ = np.histogram(leo[leo.CAT == c].H, bins=bins)
@@ -131,7 +131,7 @@ def fig_owner(e):
     if "SKOR" not in top:
         top.append("SKOR")
     ct = pd.crosstab(e.OWNER, e.CAT).reindex(index=top, columns=CATS).fillna(0).astype(int)
-    fig, ax = plt.subplots(figsize=(7.5, 3.9), dpi=200)
+    fig, ax = plt.subplots(figsize=(7.5, 3.4), dpi=200)
     y = np.arange(len(top))[::-1]
     left = np.zeros(len(top))
     for c, col in zip(CATS, COLS):

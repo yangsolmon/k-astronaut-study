@@ -244,7 +244,6 @@ def chart_timeline():
         (1991.10, "살류트 7/코스모스 1686\n(아르헨티나)", "u", 1.9, 1991.10),
         (1997.06, "델타 II 2단\n(텍사스·오클라호마)", "u", -1.9, 1997.06),
         (2001.22, "미르 통제 폐기\n(남태평양)", "c", 1.0, 2001.22),
-        (2003.09, "컬럼비아호 사고\n(텍사스·루이지애나)", "x", -1.0, 2003.09),
         (2008.74, "ATV-1 통제 재진입", "c", 1.9, 2008.74),
         (2011.73, "UARS·ROSAT", "u", -1.9, 2011.73),
         (2018.25, "톈궁 1호\n(남태평양)", "u", 1.0, 2016.3),
@@ -267,9 +266,8 @@ def chart_timeline():
     ax.set_xticks(range(1975, 2036, 5))
     from matplotlib.lines import Line2D
     h = [Line2D([], [], marker="o", ls="", color=C2, label="비통제 재진입"),
-         Line2D([], [], marker="o", ls="", color=C3, label="통제 재진입"),
-         Line2D([], [], marker="o", ls="", color="#7a1f1f", label="유인 귀환 중 사고")]
-    ax.legend(handles=h, frameon=False, ncol=3, loc="lower center", bbox_to_anchor=(0.5, -0.28), fontsize=8.5)
+         Line2D([], [], marker="o", ls="", color=C3, label="통제 재진입")]
+    ax.legend(handles=h, frameon=False, ncol=2, loc="lower center", bbox_to_anchor=(0.5, -0.28), fontsize=8.5)
     save(fig, "timeline.png")
 
 

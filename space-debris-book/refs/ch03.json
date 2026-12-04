@@ -11,8 +11,7 @@
       "제1법칙: 행성 궤도는 타원이며 태양은 그 한 초점에 있다.",
       "제2법칙: 행성과 태양을 잇는 선분은 같은 시간에 같은 면적을 쓸고 지나가므로 행성은 근일점에서 가장 빠르고 원일점에서 가장 느리다.",
       "제3법칙: 공전 주기의 제곱은 궤도 장반경의 세제곱에 비례한다.",
-      "수성 88일, 지구 365일, 토성 10,759일의 공전 주기를 예로 들어 제3법칙의 의미를 보여 준다.",
-      "케플러는 중력을 알지 못한 채 법칙을 세웠지만, 이 법칙들이 뉴턴의 만유인력 이론의 토대가 되었다고 정리한다."
+      "수성 88일, 지구 365일, 토성 10,759일의 공전 주기를 예로 들어 제3법칙의 의미를 보여 준다."
     ],
     "quotes": [
       {
@@ -34,15 +33,9 @@
       "정지궤도에 가려면 원지점 약 37,000 km 부근의 타원 궤도(GTO)에 먼저 올린 뒤 원지점에서 원궤도화한다고 설명한다.",
       "극궤도는 행성이 그 아래에서 자전하므로 거의 모든 지표를 관측할 수 있으나 발사에 더 많은 에너지가 든다고 지적한다.",
       "행성이 완전한 구가 아니고 질량 분포가 고르지 않아 궤도면이 세차하는 '걷는 궤도(walking orbit)'를 소개한다.",
-      "궤도면의 세차 주기를 행성의 공전 주기와 같게 맞춘 궤도를 태양동기궤도라 정의한다.",
-      "태양동기궤도에서는 위성이 매번 거의 같은 지방시에 근지점을 지난다고 설명한다."
+      "궤도면의 세차 주기를 행성의 공전 주기와 같게 맞춘 궤도를 태양동기궤도라 정의한다."
     ],
     "quotes": [
-      {
-        "orig": "Planets are not perfectly spherical, and they do not have evenly distributed surface mass.",
-        "ko": "행성은 완전한 구가 아니며 표면 질량도 고르게 분포하지 않는다.",
-        "loc": "Walking Orbits 항목"
-      },
       {
         "orig": "A walking orbit whose parameters are chosen such that the orbital plane precesses with nearly the same period as the planet's solar orbit period is called a Sun synchronous orbit.",
         "ko": "궤도면이 행성의 공전 주기와 거의 같은 주기로 세차하도록 요소를 고른 걷는 궤도를 태양동기궤도라 한다.",
@@ -90,11 +83,6 @@
         "orig": "We ran out of 5-digit catalog numbers on 2026-07-11.",
         "ko": "2026년 7월 11일 5자리 카탈로그 번호가 소진되었다.",
         "loc": "문서 머리 공지"
-      },
-      {
-        "orig": "The legacy text format is not able to support catalog numbers above 99999, Unicode characters, increased precision in numerical fields, or launch/decay dates including time, due to the fixed-column format.",
-        "ko": "기존 텍스트 형식은 고정 열 구조 때문에 99999를 넘는 카탈로그 번호, 유니코드 문자, 더 높은 수치 정밀도, 시각을 포함한 발사·소멸 일자를 담을 수 없다.",
-        "loc": "SATCAT Format Documentation"
       }
     ]
   },
@@ -110,19 +98,13 @@
       "태양동기궤도(SSO)는 극궤도의 일종으로 매일 같은 지방시에 같은 지점을 지나며, 보통 고도 600~800 km를 난다고 설명한다.",
       "중궤도(MEO)는 LEO와 GEO 사이의 넓은 영역이며 갈릴레오 같은 위성항법 시스템이 주로 사용한다.",
       "정지천이궤도(GTO)는 원지점 35,786 km에서 원궤도화하는 '지름길'이며, 적도에서 먼 발사장은 원지점을 더 높인 초동기 천이궤도를 쓰기도 한다고 설명한다.",
-      "고타원궤도(HEO)는 이심률이 큰 궤도로 지구 원거리 관측이나 천이 궤도로 쓰인다.",
-      "라그랑주점(L1·L2, 약 150만 km)의 헤일로·리사주 궤도도 소개한다."
+      "고타원궤도(HEO)는 이심률이 큰 궤도로 지구 원거리 관측이나 천이 궤도로 쓰인다."
     ],
     "quotes": [
       {
         "orig": "LEO is considered to be under altitudes of 2000 km, this upper limit a consequence of the Van Allen belts above and the harsh environment they create.",
         "ko": "LEO는 고도 2,000 km 이하로 간주되며, 이 상한은 그 위의 반앨런대와 그것이 만드는 혹독한 환경 때문이다.",
         "loc": "Low Earth orbit 항목"
-      },
-      {
-        "orig": "A satellite in a Sun-synchronous orbit usually flies at an altitude of between 600 to 800 km.",
-        "ko": "태양동기궤도 위성은 보통 고도 600~800 km 사이를 비행한다.",
-        "loc": "Sun-synchronous orbit 항목"
       }
     ]
   },
@@ -138,15 +120,9 @@
       "GTO는 근지점이 대개 LEO에 있고 원지점이 GEO 부근 또는 그 이상인 궤도로 정의한다.",
       "임무를 마친 GEO 우주선은 보호구역 위로 이동시켜야 하며, 근지점을 최소 235 km + 1,000·C_R·A/m 만큼 올리고 이심률을 0.003 이하로 하라고 권고한다.",
       "235 km는 보호구역 상한 200 km와 달·태양 및 지구 중력장 섭동에 의한 최대 하강량 35 km의 합이라고 설명한다.",
-      "LEO를 지나는 우주선과 궤도단은 대기 재진입 등으로 제거하고, 임무 후 궤도 수명은 25년이 합리적 한계라고 제시한다.",
-      "부동화(passivation), 임무관련 물체 최소화, 의도적 파괴 금지 등 다른 경감 조치도 포함한다."
+      "LEO를 지나는 우주선과 궤도단은 대기 재진입 등으로 제거하고, 임무 후 궤도 수명은 25년이 합리적 한계라고 제시한다."
     ],
     "quotes": [
-      {
-        "orig": "Region A, Low Earth Orbit (or LEO) Region – spherical region that extends from the Earth’s surface up to an altitude (Z) of 2,000 km",
-        "ko": "구역 A, 저궤도(LEO) 영역 – 지표에서 고도(Z) 2,000 km까지 이르는 구형 영역",
-        "loc": "3.3.2절"
-      },
       {
         "orig": "235 km is the sum of the upper altitude of the GEO protected region (200 km) and the maximum descent of a re-orbited spacecraft due to luni-solar & geopotential perturbations (35 km).",
         "ko": "235 km는 GEO 보호구역의 상한(200 km)과, 재궤도된 우주선이 달·태양 및 지구 중력장 섭동으로 내려올 수 있는 최대 하강량(35 km)의 합이다.",
@@ -188,19 +164,13 @@
       "대기 재진입 처분은 '보수적인 태양활동 예측'을 사용해 궤도수명을 25년 이하로 하라고 한다.",
       "LEO-GEO 사이 보관은 근지점·원지점이 100년간 LEO·GEO 영역 밖에 있고, 20,182±300 km(GPS 고도대) 체류를 제한하도록 한다.",
       "MEO·툰드라 궤도 등에는 궤도 공명으로 이심률을 키워 200년 이내 재진입시키는 장기 재진입 옵션을 새로 두었다.",
-      "GEO 영역은 고도 35,586~35,986 km, LEO 영역은 2,000 km 이하, MEO는 그 사이로 정의한다.",
-      "대형 컨스텔레이션, 근접운용, 소형위성, 궤도상 서비싱 등 새 운용 형태에 대한 조항도 추가했다."
+      "GEO 영역은 고도 35,586~35,986 km, LEO 영역은 2,000 km 이하, MEO는 그 사이로 정의한다."
     ],
     "quotes": [
       {
         "orig": "Leave the structure in an orbit in which, using conservative projections for solar activity, atmospheric drag will limit the lifetime to as short as practicable but no more than 25 years after completion of mission.",
         "ko": "태양활동에 대한 보수적 예측을 사용하여, 대기항력이 궤도수명을 가능한 한 짧게, 그러나 임무 종료 후 25년을 넘지 않도록 제한하는 궤도에 구조물을 남겨 둔다.",
         "loc": "4-1 b"
-      },
-      {
-        "orig": "The geosynchronous Earth orbit (GEO) zone is defined as the region between the altitudes of 35,586 and 35,986 km.",
-        "ko": "정지궤도(GEO) 영역은 고도 35,586 km와 35,986 km 사이의 영역으로 정의한다.",
-        "loc": "4-1 해설"
       }
     ]
   },
@@ -326,8 +296,7 @@
       "미 우주군 제18우주통제대대는 사건 직후 추적 가능한 큰 파편 1,500개 이상을 식별했다.",
       "2022년 3월 7일까지 고유 식별과 궤도 이력을 갖춘 파편 1,604개가 미국 위성 카탈로그에 등록되었다.",
       "기사는 파편구름의 가바드 다이어그램과 궤도 분포를 제시한다.",
-      "당시 NOAA의 태양 플럭스 예측을 이용해 파편의 장기 궤도 진화를 전망했다.",
-      "파편이 ISS 등 저궤도 유인 시설에 주는 위험을 평가했다."
+      "당시 NOAA의 태양 플럭스 예측을 이용해 파편의 장기 궤도 진화를 전망했다."
     ],
     "quotes": [
       {
@@ -356,11 +325,6 @@
         "orig": "the debris cloud appears to be dragging out faster than originally estimated due to solar flux activity increasing at a faster rate and reaching higher levels than the original Solar Cycle 25 prediction",
         "ko": "태양 플럭스 활동이 원래의 태양 25주기 예측보다 더 빨리 증가하고 더 높은 수준에 이르렀기 때문에 파편구름은 당초 추정보다 빨리 대기로 끌려 내려가고 있는 것으로 보인다.",
         "loc": "p. 2"
-      },
-      {
-        "orig": "After the first 2 years, approximately 7% and 9% of modeled fragments greater than 1 mm and 1 cm, respectively, remain on orbit.",
-        "ko": "처음 2년이 지난 뒤 1 mm 이상과 1 cm 이상 모델 파편은 각각 약 7%와 9%만 궤도에 남아 있다.",
-        "loc": "p. 3"
       }
     ]
   },
@@ -398,15 +362,9 @@
       "컨스텔레이션 위성의 약 4분의 1이 고도 500 km 아래로 내려와 운용되고 있다고 지적한다.",
       "온전한 위성이나 로켓 상단이 하루 평균 세 번 이상 대기로 재진입하고 있다.",
       "저궤도 로켓 상단의 약 90%가 25년 규칙을, 약 80%가 ESA의 새 5년 기준을 충족한다고 평가한다.",
-      "현재 태양주기의 극대기로 인한 높은 태양활동이 대기항력을 키워 앞으로 몇 년간 재진입을 앞당길 것이라고 설명한다.",
-      "새 발사가 없어도 파쇄로 생기는 잔해가 자연 재진입보다 빨라 잔해 수가 계속 늘 것이라는 과학적 합의를 소개한다."
+      "현재 태양주기의 극대기로 인한 높은 태양활동이 대기항력을 키워 앞으로 몇 년간 재진입을 앞당길 것이라고 설명한다."
     ],
     "quotes": [
-      {
-        "orig": "Another factor that will continue to affect re-entries for the next few years is the high level of solar activity caused by the peak in the current solar cycle.",
-        "ko": "앞으로 몇 년간 재진입에 계속 영향을 줄 또 하나의 요인은 현재 태양주기의 정점이 가져온 높은 태양활동이다.",
-        "loc": "Mitigation compliance 항목"
-      },
       {
         "orig": "Intact satellites or rocket bodies are now re-entering the Earth atmosphere on average more than three times a day.",
         "ko": "온전한 위성이나 로켓 상단이 이제 하루 평균 세 번 이상 지구 대기로 재진입하고 있다.",
@@ -433,11 +391,6 @@
         "orig": "In a teleconference with reporters on Tuesday, representatives from NASA, the National Oceanic and Atmospheric Administration (NOAA), and the international Solar Cycle Prediction Panel announced that the Sun has reached its solar maximum period, which could continue for the next year.",
         "ko": "화요일 기자 대상 원격회의에서 NASA, 미국 해양대기청(NOAA), 국제 태양주기예측패널 대표들은 태양이 극대기에 도달했으며 이 시기가 내년까지 이어질 수 있다고 발표했다.",
         "loc": "본문 첫 문단"
-      },
-      {
-        "orig": "Solar Cycle 25 sunspot activity has slightly exceeded expectations,",
-        "ko": "태양 25주기의 흑점 활동은 예상을 약간 넘어섰다.",
-        "loc": "Lisa Upton 발언"
       }
     ]
   },
@@ -497,15 +450,9 @@
       "ap 예보는 하루 전에도 폭풍의 크기와 지속시간을 제대로 맞히지 못했다고 평가한다.",
       "NORAD 목록 전체의 TLE 이력으로 저궤도 물체의 고도 감소를 분석했다.",
       "자율 궤도유지를 하는 스타링크 때문에 저궤도 운용 위성의 거의 절반이 한꺼번에 기동했고, 이로 인해 충돌 예측이 매우 어려워졌다고 지적한다.",
-      "1989년과 2003년 대형 폭풍 때 NORAD가 여러 날 동안 많은 위성을 놓쳤던 사례를 상기시킨다.",
-      "폭풍이 단기적으로는 위험을 키웠지만 잔해를 빨리 떨어뜨리는 '수동적 제거' 효과도 있었다고 정리한다."
+      "1989년과 2003년 대형 폭풍 때 NORAD가 여러 날 동안 많은 위성을 놓쳤던 사례를 상기시킨다."
     ],
     "quotes": [
-      {
-        "orig": "the total mass density of the atmosphere at constant altitude can increase by more than an order of magnitude during a geomagnetic storm",
-        "ko": "지자기 폭풍 동안 일정 고도에서의 대기 총 질량밀도는 한 자릿수 이상 증가할 수 있다",
-        "loc": "I. Introduction"
-      },
       {
         "orig": "Automated station-keeping, especially from the Starlink constellation, caused nearly half of all the active satellites in LEO to maneuver at once in response to the storm.",
         "ko": "특히 스타링크 컨스텔레이션의 자동 궤도유지 때문에 저궤도 운용 위성의 거의 절반이 폭풍에 대응하여 한꺼번에 기동했다.",

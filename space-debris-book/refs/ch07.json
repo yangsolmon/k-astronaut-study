@@ -131,28 +131,6 @@
       }
     ]
   },
-  "odqn28_award": {
-    "short": "NASA ODPO (2024), ODQN 28-4: ORDEM 올해의 소프트웨어상",
-    "cite": "NASA Orbital Debris Program Office. \"NASA's Orbital Debris Program Office Wins Software of the Year Award.\" Orbital Debris Quarterly News 28(4), p. 2, 2024.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv28i4.pdf",
-    "summary": [
-      "ORDEM이 NASA 올해의 소프트웨어상을 받은 소식과 함께 ORDEM의 개발 역사를 정리한 기사이다.",
-      "ORDEM은 우주선의 궤도 파편 충돌 위험을 모델링·경감하는 NASA의 주된 도구로 소개된다.",
-      "개발은 1980년대 중반 우주정거장 사업 지원을 위해 시작되었다.",
-      "최초의 컴퓨터판은 1996년 ORDEM96으로, 고도·이심률·경사각·크기로 특징지은 파편 모집단 묶음을 처음 사용했다.",
-      "ORDEM2000은 곡선 맞춤 대신 유한요소식 표현으로 환경을 나타냈다.",
-      "ORDEM 3.0은 정지궤도 영역(최대 40,000 km)까지 확장하고 플럭스 불확도와 재료 밀도 분포를 넣었다.",
-      "ORDEM 3.1은 갱신 자료를 반영했고, 코스모스 1408 파편 구름 때문에 ORDEM 3.2가 만들어졌다.",
-      "ORDEM은 존슨우주센터에서 두 번째로 많이 요청되는 소프트웨어이며 웹 애플리케이션으로도 제공된다."
-    ],
-    "quotes": [
-      {
-        "orig": "The first computer-based version of ORDEM was released in 1996 as ORDEM96 and pioneered the use of debris population ensembles characterized by altitude, eccentricity, inclination, and size.",
-        "ko": "ORDEM의 첫 컴퓨터판은 1996년 ORDEM96으로 공개되었으며, 고도·이심률·경사각·크기로 특징지은 파편 모집단 묶음의 사용을 개척했다.",
-        "loc": "p. 2"
-      }
-    ]
-  },
   "odqn29_ordem4": {
     "short": "NASA ODPO (2025), ODQN 29-2: ORDEM 4.0 현황 발표",
     "cite": "NASA Orbital Debris Program Office. 회의 보고 및 발표 초록 \"ORDEM 4.0: NASA's Orbital Debris Engineering Model — A Status\" (Matney, M., Vavrin, A., Poehlmann, M., King, A., Seago, J. 외). Orbital Debris Quarterly News 29(2), p. 7, 2025.",

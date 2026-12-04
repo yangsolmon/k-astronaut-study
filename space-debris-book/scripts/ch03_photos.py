@@ -15,20 +15,14 @@ WORK.mkdir(parents=True, exist_ok=True)
 
 PHOTOS = {
     "opener_aurora.jpg": "https://images-assets.nasa.gov/image/iss066e146457/iss066e146457~large.jpg",
-    "airglow_iss073.jpg": "https://images-assets.nasa.gov/image/iss073e0824860/iss073e0824860~large.jpg",
-    "progress91_reboost.jpg": "https://images-assets.nasa.gov/image/iss073e0429326/iss073e0429326~large.jpg",
-    "sdo_min_max.jpg": "https://science.nasa.gov/wp-content/uploads/2024/10/002-sunspot-comparisonaug.png",
-    "swpc_sunspot_cycles.jpg": "https://science.nasa.gov/wp-content/uploads/2024/10/003-solar-cycle-all-e1728685904513.jpg",
 }
 
 # (pdf 이름, 쪽, [(출력파일, (x0,y0,x1,y1) @200dpi)])
 ODQN = [
-    ("odqnv11i2.pdf", 2, [("odqn2007_gabbard.png", (613, 690, 1600, 1360)),
-                          ("odqn2007_planes_1month.jpg", (613, 1424, 1600, 2032))]),
+    ("odqnv11i2.pdf", 2, [("odqn2007_planes_1month.jpg", (613, 1424, 1600, 2032))]),
     ("odqnv11i3.pdf", 2, [("odqn2007_planes_6month.jpg", (140, 390, 860, 1050))]),   # 300dpi 렌더 기준 (아래 참조)
     ("odqnv28i2.pdf", 2, [("odqn2024_f107.png", (99, 1248, 1002, 1956))]),
     ("odqnv28i2.pdf", 3, [("odqn2024_c1408_remaining.png", (686, 496, 1602, 1145))]),
-    ("odqnv29i2.pdf", 1, [("odqn2025_iss_pdam.png", (806, 1220, 1603, 1914))]),
 ]
 DPI = {"odqnv11i3.pdf": 300}
 

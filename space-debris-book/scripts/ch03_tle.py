@@ -77,7 +77,7 @@ def gmst(jd_ut1):
     return np.radians((g % 86400) / 240.0)
 
 
-def geo_longitudes():
+def geo_longitudes(save_fig=True):
     tl = read_tle("gp_active.tle")
     lons = []
     for name, l1, l2 in tl:
@@ -100,11 +100,13 @@ def geo_longitudes():
     ax.set_ylim(0, ax.get_ylim()[1]*1.15)
     for x, lab in [(-100, "아메리카"), (10, "유럽·아프리카"), (110, "아시아·태평양")]:
         ax.text(x, ax.get_ylim()[1]*0.92, lab, ha="center", fontsize=8.5, color=C1)
-    save(fig, "geo_longitudes.png")
+    if save_fig:
+        save(fig, "geo_longitudes.png")
+    plt.close(fig)
     print("GEO 활성 위성:", len(lons))
 
 
 if __name__ == "__main__":
     gabbard()
     raan_spread()
-    geo_longitudes()
+    geo_longitudes(save_fig=False)   # 본문 수치(운용 정지위성 수)만 출력

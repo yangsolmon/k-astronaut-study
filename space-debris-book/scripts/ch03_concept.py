@@ -247,7 +247,7 @@ def j2_precession():
 
 
 if __name__ == "__main__":
-    kepler_ellipse()
+    # kepler_ellipse()  # 본문에서 제외(필요 시 사용)
     orbital_elements()
     orbit_regimes()
     protected_regions()

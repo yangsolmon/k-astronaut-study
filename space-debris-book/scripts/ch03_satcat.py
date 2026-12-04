@@ -168,7 +168,7 @@ def decays_per_year():
 
 if __name__ == "__main__":
     stats()
-    apogee_perigee()
+    # apogee_perigee()  # 본문에서 제외(표 3-3으로 대체)
     incl_alt()
     alt_hist()
     geo_region()

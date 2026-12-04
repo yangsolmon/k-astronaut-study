@@ -64,11 +64,9 @@ COMMONS = "https://upload.wikimedia.org/wikipedia/commons/"
 
 # --- NASA 사진 (퍼블릭 도메인) ---
 for nid, size, name in [
-    ("S32-85-029", "large", "ldef_namib.jpg"),          # 오프너: LDEF 회수(1990)
-    ("s32-541-008", "large", "ldef_grapple.jpg"),       # RMS에 잡힌 LDEF
+    ("S32-85-029", "large", "ldef_namib.jpg"),          # LDEF 회수(1990)
     ("41c-02-0067", "large", "ldef_deploy.jpg"),        # 1984 LDEF 배치
     ("sl4-143-4707", "large", "skylab.jpg"),            # 스카이랩(1974)
-    ("jsc2010e054443", "orig", "hubble_wfpc2_crater.jpg"),
 ]:
     save(Image.open(fetch(NASA.format(nid, size), nid + ".jpg")), name)
 
@@ -76,7 +74,6 @@ for nid, size, name in [
 for path, name in [
     ("b/be/Sputnik_asm.jpg", "sputnik1.jpg"),                                   # PD (NSSDC, NASA)
     ("thumb/c/c1/Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG/1920px-Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG", "vanguard1.jpg"),  # PD (Daderot)
-    ("thumb/3/34/Starlink_5_train_-_21st_April_2020_21-19_BST.jpg/1920px-Starlink_5_train_-_21st_April_2020_21-19_BST.jpg", "starlink_train.jpg"),  # CC BY-SA 2.0 Steve Elliott
 ]:
     save(Image.open(fetch(COMMONS + path, name.replace(".jpg", "_src"))), name)
 
@@ -95,8 +92,6 @@ ODQN = "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/"
 hoosf = fetch("https://ntrs.nasa.gov/api/citations/20220019160/downloads/HOOSF_16e_all_for_STRIVES.pdf", "hoosf16.pdf")
 # HOOSF 16판 p.11(PDF 27쪽) 그림 2.0-1 연도별 파쇄 건수
 save(crop_frac(pdfpage(hoosf, 27, 200), 0.155, 0.21, 0.845, 0.597), "hoosf_breakups_per_year.jpg")
-# HOOSF 16판 p.23(PDF 39쪽) 그림 2.1-10 누적 파쇄 건수
-save(crop_frac(pdfpage(hoosf, 39, 200), 0.12, 0.095, 0.885, 0.527), "hoosf_cumulative.jpg")
 # HOOSF 16판 p.51(PDF 67쪽) 트랜싯 4A 상단 파편 구름 (가바드 도표)
 save(crop_frac(pdfpage(hoosf, 67, 200), 0.14, 0.085, 0.85, 0.795), "transit4a_gabbard.jpg")
 
@@ -108,7 +103,3 @@ save(crop_frac(pg, 0.522, 0.587, 0.943, 0.835), "westford_orbit.jpg")
 v13 = fetch(ODQN + "odqnv13i2.pdf", "odqnv13i2.pdf")
 pg = pdfpage(v13, 3, 300)
 save(crop_frac(pg, 0.592, 0.627, 0.943, 0.838), "sts126_window.jpg")
-
-v30 = fetch(ODQN + "odqnv30i1.pdf", "odqnv30i1.pdf")
-pg = pdfpage(v30, 9, 200)
-save(crop_frac(pg, 0.058, 0.09, 0.812, 0.94).rotate(-90, expand=True), "odqn_monthly_2026.jpg")

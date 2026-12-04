@@ -6,8 +6,6 @@
   goldstone.jpg  NASA/JPL-Caltech PIA26150 (PD)
   eglin_c6.jpg   Commons "2008 Eglin AFB Site C-6 phased array building.jpg" (USAF, PD)
   haystack.jpg   Commons "Haystack Radio Telescope - Haystack Observatory - DSC04026.JPG" (Daderot, CC0)
-  odpo_modest-telescope.png  NASA ODPO 웹(Optical Measurements), Credit: NASA ODPO
-  tira.jpg       Commons "Radome Wachtberg.jpeg" (Gunther, CC BY-SA 3.0) - 있을 때만
 """
 import sys, os
 from PIL import Image
@@ -19,8 +17,6 @@ JOBS = [
     ('goldstone.jpg', 'ch06_photo_goldstone.jpg', None),
     ('eglin_c6.jpg', 'ch06_photo_eglin.jpg', None),
     ('haystack.jpg', 'ch06_photo_haystack.jpg', None),
-    ('odpo_modest-telescope.png', 'ch06_photo_modest.jpg', None),
-    ('tira.jpg', 'ch06_photo_tira.jpg', (0, 330, 1920, 1300)),
 ]
 for src, dst, box in JOBS:
     p = os.path.join(SRC, src)

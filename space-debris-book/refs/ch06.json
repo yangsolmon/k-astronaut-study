@@ -1,18 +1,17 @@
 {
  "odqn2016": {
-  "short": "NASA ODPO (2016)",
-  "cite": "NASA Orbital Debris Program Office. \"NASA-DOD Working Group 2016, 11 July 2016, NASA Johnson Space Center\" (meeting report). Orbital Debris Quarterly News, Vol. 20, Issue 4, October 2016, pp. 12-13.",
+  "short": "NASA ODPO (2016, 2020)",
+  "cite": "NASA Orbital Debris Program Office. \"NASA-DOD Working Group 2016, 11 July 2016, NASA Johnson Space Center\" (meeting report). Orbital Debris Quarterly News, Vol. 20, Issue 4, October 2016, pp. 12-13. Also: \"The NASA-DOD Orbital Debris Working Group Meeting 2019, 2 October 2019,\" Orbital Debris Quarterly News, Vol. 24, Issue 1, February 2020, pp. 8-9 (https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv24i1.pdf).",
   "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv20i4.pdf",
   "summary": [
-   "NASA 궤도 쓰레기 프로그램국(ODPO)과 미 국방부(DOD)가 매년 여는 궤도 쓰레기 실무그룹(ODWG) 2016년 7월 11일 회의의 내용을 요약한 회의 보고다.",
-   "NASA 측은 파쇄 모델, DebriSat 파편 분석, 어센션섬의 미터급 자율 망원경(MCAT) 현황을 발표했다.",
-   "DebriSat 시험에서는 발표 시점까지 12만 개가 넘는 파편이 회수되어 플로리다대학교 학생들이 측정하고 있었다.",
-   "미 공군우주사령부 측은 우주감시망(SSN)이 상주 우주물체 목록을 유지하며 운용 위성의 근접 경보 자료를 제공한다고 설명했다.",
-   "가까운 시일 안에 SSN에 편입될 장비로 우주감시망원경(SST)과 스페이스 펜스 레이더가 소개되었다.",
-   "스페이스 펜스의 첫 시설은 태평양 콰절린 환초에 건설 중이었으며, ISS 고도에서 2 cm 크기 물체까지 발견·추적하도록 설계되었다고 보고되었다.",
-   "스페이스 펜스 성능 검증을 위해 2 cm와 4 cm 보정용 구체를 ISS에서 방출하는 큐브위성(Falcon ODE) 계획도 소개되었다.",
-   "목록에 있으나 추적을 놓친 이른바 분실 물체(lost objects)는 근접 선별에 포함될 수 없으므로 중요하며, 그 목록의 증가는 둔화되었다고 보고되었다.",
-   "목록 물체 증가로 기존 번호 체계가 곧 한계에 이르며, 두 줄 요소(TLE) 형식은 새 번호 체계를 수용하지 못해 세 줄 형식을 계획 중이라는 발표가 있었다."
+   "NASA ODPO와 미 국방부가 매년 여는 궤도 쓰레기 실무그룹(ODWG)의 2016년 7월 11일 회의와 2019년 10월 2일 회의를 요약한 두 회의 보고다.",
+   "2016년 회의에서 스페이스 펜스의 첫 시설이 콰절린 환초에 건설 중이며, ISS 고도에서 2 cm 물체까지 발견·추적하도록 설계되었다고 보고되었다.",
+   "같은 회의에서 국방부는 근접 선별에 포함될 수 없는 분실 물체를 줄이려는 노력을 소개했고, 분실 목록의 증가세는 둔화되었다고 밝혔다.",
+   "목록 물체 증가로 기존 번호 체계가 한계에 이르며, TLE 형식은 새 번호 체계를 수용하지 못해 세 줄 형식을 계획 중이라는 발표도 있었다.",
+   "2019년 회의 보고는 SSN이 저궤도에서 정지궤도 너머까지 2만 개가 넘는 물체의 목록을 유지한다고 적는다.",
+   "스페이스 펜스는 콰절린 환초의 S밴드 위상배열 레이더로, ISS 고도에서 10 cm보다 작은 물체를 발견·추적하도록 설계되었다고 소개된다.",
+   "DARPA가 개발해 2016년 공군우주사령부로 이관된 3.5 m 우주감시망원경(SST)은 곡면 CCD를 갖춘 기민한 망원경으로, 서오스트레일리아로 옮겨 설치 중이었다.",
+   "HUSIR, HAX, 골드스톤 레이더는 SSN과 스페이스 펜스가 추적할 수 있는 것보다 작은 입자를 추적 없이 관측하는 시설로 구분된다."
   ],
   "quotes": [
    {
@@ -24,39 +23,6 @@
     "orig": "The lost list is important since lost objects cannot be included in conjunction screening.",
     "ko": "분실 물체는 근접 선별에 포함될 수 없으므로 분실 목록은 중요하다.",
     "loc": "p. 13"
-   },
-   {
-    "orig": "Orbital elements are transmitted in a format designated as the two-line element (TLE), but this format will not be able to accommodate the new numbering system.",
-    "ko": "궤도 요소는 두 줄 요소(TLE)라 불리는 형식으로 전송되지만, 이 형식은 새로운 번호 체계를 수용할 수 없을 것이다.",
-    "loc": "p. 13"
-   }
-  ]
- },
- "odqn2020": {
-  "short": "NASA ODPO (2020)",
-  "cite": "NASA Orbital Debris Program Office. \"The NASA-DOD Orbital Debris Working Group Meeting 2019, 2 October 2019\" (meeting report). Orbital Debris Quarterly News, Vol. 24, Issue 1, February 2020, pp. 8-9.",
-  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv24i1.pdf",
-  "summary": [
-   "2019년 10월 2일 전화 회의로 열린 NASA–국방부 궤도 쓰레기 실무그룹 회의 보고로, 우주감시망과 NASA 측정 장비의 역할 분담을 보여 준다.",
-   "방위고등연구계획국(DARPA)이 개발해 2016년 공군우주사령부로 이관된 3.5 m 우주감시망원경(SST)은 곡면 CCD를 갖춘 기민한 망원경으로, 화이트샌즈에서 서오스트레일리아로 옮겨 설치 중이었다.",
-   "미국 우주감시망(SSN)이 저궤도에서 정지궤도 너머까지 우주선, 로켓 본체, 파편을 포함해 2만 개가 넘는 물체의 목록을 유지한다고 적는다.",
-   "당시 시험 중이던 스페이스 펜스가 ISS 고도에서 10 cm보다 작은 물체를 발견·추적하도록 설계되었다고 소개한다.",
-   "NASA가 사용하는 헤이스택(HUSIR)과 골드스톤 레이더 등은 SSN이 추적할 수 있는 것보다 작은 입자를 추적 없이 관측하는 시설이라고 구분한다.",
-   "이 구분은 목록(catalog)을 만드는 추적 감시와, 통계 모델을 위한 표본 측정이 서로 다른 일이라는 점을 보여 준다.",
-   "스페이스 펜스는 태평양 콰절린 환초의 S밴드 위상배열 레이더로 소개된다.",
-   "같은 회의에서 2019년 10월 2일까지 공식 확인된 궤도상 파쇄가 8건(그중 로켓 본체 6건)이라는 보고가 있었다.",
-   "이후 호(2020년 11월, 2021년 12월)에서는 스페이스 펜스가 2020년 3월 초기 운용 능력에 도달했다고 보고된다."
-  ],
-  "quotes": [
-   {
-    "orig": "SSN currently maintains a catalog of over 20,000 objects, including spacecraft, rocket bodies, and debris, from LEO to beyond GEO.",
-    "ko": "SSN은 현재 저궤도에서 정지궤도 너머까지 우주선, 로켓 본체, 파편을 포함해 2만 개가 넘는 물체의 목록을 유지하고 있다.",
-    "loc": "p. 9"
-   },
-   {
-    "orig": "The Space Fence is designed to discover and track objects smaller than 10 cm at International Space Station (ISS) altitudes.",
-    "ko": "스페이스 펜스는 국제우주정거장(ISS) 고도에서 10 cm보다 작은 물체를 발견하고 추적하도록 설계되어 있다.",
-    "loc": "p. 9"
    },
    {
     "orig": "These facilities provide observations (without tracking) of particles smaller than those that are trackable by the SSN and its new Space Fence sensor.",
@@ -84,16 +50,6 @@
     "orig": "Since the beginning of the Space Age, keeping track of large objects orbiting Earth has been the responsibility of the Department of Defense with the U.S. Space Surveillance Network (SSN).",
     "ko": "우주 시대가 시작된 이래 지구 궤도를 도는 큰 물체를 추적하는 일은 미국 우주감시망(SSN)을 가진 국방부의 책임이었다.",
     "loc": "p. 5"
-   },
-   {
-    "orig": "Historically, the SSN has had a size limit of ~10 cm in low Earth orbit (LEO), but with the addition of the Space Fence this size limit has been extended to smaller sizes.",
-    "ko": "역사적으로 SSN은 저궤도(LEO)에서 약 10 cm의 크기 한계를 가졌으나, 스페이스 펜스가 추가되면서 이 한계는 더 작은 크기로 확장되었다.",
-    "loc": "p. 5"
-   },
-   {
-    "orig": "While the catalog is useful in tracking what happens in the space environment, the cataloged objects only represent the tip of the iceberg of the orbital debris population.",
-    "ko": "목록은 우주 환경에서 일어나는 일을 추적하는 데 유용하지만, 목록 물체는 궤도 쓰레기 물체군의 빙산의 일각에 불과하다.",
-    "loc": "p. 6"
    }
   ]
  },
@@ -109,8 +65,7 @@
    "두 레이더는 한 방향을 고정해 지나가는 물체를 세는 빔 파크(beam park) 방식으로 운용되며, 이때는 정밀한 궤도를 결정할 수 없다는 한계를 명시한다.",
    "측정 자료에서 고도 500 km 아래, 경사각 약 88°에 새로운 물체군이 나타났고, 2024년 8월 창정 6A 상단 파쇄의 흔적도 확인되었다.",
    "2025년 9월 DSS-14의 과회전 사고로 골드스톤 측정이 중단된 사실도 보고한다.",
-   "IADC 공동 관측 캠페인에 20.54시간의 HUSIR 자료를 제공했다고 적는다.",
-   "고도-경사각 산포도는 SSN 목록 물체와 그보다 작은 미목록 물체의 분포 차이를 직관적으로 보여 준다."
+   "IADC 공동 관측 캠페인에 20.54시간의 HUSIR 자료를 제공했다고 적는다."
   ],
   "quotes": [
    {
@@ -159,19 +114,13 @@
    "HUSIR 측정으로부터 1 cm까지의 파편이 약 50만 개 궤도에 있다고 결론지었다고 적는다.",
    "골드스톤 궤도 쓰레기 레이더는 1990년부터 저궤도의 약 2 mm 파편까지 자료를 모았고, 1,000 km에서 3 mm 금속구를 탐지할 수 있다.",
    "ES-MCAT은 어센션섬(7°58′S, 14°4′W)의 1.3 m f/4 망원경으로 2015년 6월 첫 빛을 보았다.",
-   "MODEST는 칠레 세로토롤로(30.2°S, 70.8°W, 해발 2,200 m)의 0.6 m 슈미트 망원경으로 2001~2014년 정지궤도 통계 조사를 맡았다.",
-   "MODEST는 17.5등급을 일상적으로, 때로 18.3등급까지 검출했으며, 이는 반사율 0.175를 가정할 때 지름 25 cm와 17 cm에 해당한다."
+   "MODEST는 칠레 세로토롤로(30.2°S, 70.8°W, 해발 2,200 m)의 0.6 m 슈미트 망원경으로 2001~2014년 정지궤도 통계 조사를 맡았다."
   ],
   "quotes": [
    {
     "orig": "Since 1990, the Goldstone Orbital Debris Radar has collected orbital debris data for debris as small as about 2 mm in LEO for the NASA ODPO.",
     "ko": "1990년 이래 골드스톤 궤도 쓰레기 레이더는 NASA ODPO를 위해 저궤도의 약 2 mm만큼 작은 파편에 대한 궤도 쓰레기 자료를 수집해 왔다.",
     "loc": "Radar Measurements"
-   },
-   {
-    "orig": "MODEST detected 17.5-magnitude objects routinely, and occasionally as faint as 18.3 magnitude by using 5-second exposures with the R filter.",
-    "ko": "MODEST는 R 필터로 5초 노출을 하여 17.5등급 물체를 일상적으로, 때로는 18.3등급만큼 어두운 물체까지 검출했다.",
-    "loc": "Optical Measurements"
    }
   ]
  },
@@ -194,16 +143,6 @@
     "orig": "Space object catalogues, as generated and maintained by space surveillance networks, are limited to larger objects, typically greater than 10 cm in low-Earth orbits (LEO, below about 2000 km) and greater than 0.3–1 m at geostationary orbits (GEO, about 36 000 km).",
     "ko": "우주감시망이 생성·유지하는 우주물체 목록은 큰 물체로 한정되며, 대체로 저궤도(LEO, 약 2,000 km 이하)에서는 10 cm 이상, 정지궤도(GEO, 약 36,000 km)에서는 0.3~1 m 이상이다.",
     "loc": "본문"
-   },
-   {
-    "orig": "In such experiments, TIRA can detect debris and determine coarse orbit information for objects of diameters down to 2 cm at 1000 km range.",
-    "ko": "이러한 실험에서 TIRA는 1,000 km 거리에서 지름 2 cm까지의 물체를 탐지하고 대략적인 궤도 정보를 결정할 수 있다.",
-    "loc": "본문"
-   },
-   {
-    "orig": "During GEO observation campaigns, typically 75% of all detections are new objects that are not contained in the US Space Surveillance Catalogue.",
-    "ko": "정지궤도 관측 캠페인 동안 전체 검출의 대체로 75%는 미국 우주감시 목록에 들어 있지 않은 새로운 물체다.",
-    "loc": "본문"
    }
   ]
  },
@@ -225,11 +164,6 @@
    {
     "orig": "The central product of an SST system is an object catalogue, which must contain up-to-date orbit information for all objects over a certain size threshold.",
     "ko": "SST 체계의 중심 산출물은 물체 목록이며, 이 목록은 일정 크기 문턱 이상의 모든 물체에 대한 최신 궤도 정보를 담아야 한다.",
-    "loc": "본문"
-   },
-   {
-    "orig": "Most simply, any SST system can be considered as a ‘processing pipeline’ to process observation data acquired by sensors",
-    "ko": "가장 단순하게 보면 모든 SST 체계는 센서가 얻은 관측 자료를 처리하는 ‘처리 파이프라인’으로 볼 수 있다",
     "loc": "본문"
    }
   ]
@@ -290,20 +224,13 @@
    "대안으로 CCSDS 궤도 평균요소 메시지(OMM, CCSDS 502.0-B-3)를 XML, KVN, JSON, CSV 등으로 제공한다.",
    "미국 정부는 1970년대부터 SSN 관측을 SGP4에 맞춰 얻은 브라우어 평균 요소 형태의 GP 자료를 전 세계에 제공해 왔다고 배경을 설명한다.",
    "당시 제18우주통제대대(18 SPCS)는 내부적으로 아홉 자리 번호로 전환했으며, 80000번대는 이름과 국제 식별부호가 없는 분석용(analyst) 물체에 쓰였다.",
-   "두 자리 연도 때문에 생긴 Y2K 문제는 연도 해석을 재정의하는 방식으로 피했을 뿐, 늦어도 2057년에 다시 닥친다고 지적한다.",
-   "스페이스 펜스가 2020년 3월 27일 초기 운용 능력에 도달한 뒤 목록 물체 증가가 가속되었다는 맥락을 제시한다.",
-   "CelesTrak의 GP 질의 기본 형식은 2026년 5월 9일부터 CSV로 바뀌었다."
+   "두 자리 연도 때문에 생긴 Y2K 문제는 연도 해석을 재정의하는 방식으로 피했을 뿐, 늦어도 2057년에 다시 닥친다고 지적한다."
   ],
   "quotes": [
    {
     "orig": "TLEs were designed to provide the minimum data necessary to propagate the orbit of a resident space object (RSO) at a time when both bandwidth for transmission or digital storage were extremely limited.",
     "ko": "TLE는 전송 대역폭이나 디지털 저장 공간이 극히 제한되던 시대에 상주 우주물체(RSO)의 궤도를 전파하는 데 필요한 최소한의 자료를 제공하도록 설계되었다.",
     "loc": "본문"
-   },
-   {
-    "orig": "All newly cataloged objects have 6-digit catalog numbers of 100000+ and GP data will not be available for them using the TLE format.",
-    "ko": "새로 목록화되는 모든 물체는 100000 이상의 여섯 자리 목록 번호를 가지며, 이들에 대한 GP 자료는 TLE 형식으로는 제공되지 않는다.",
-    "loc": "본문 상단 공지"
    }
   ]
  },
@@ -348,11 +275,6 @@
     "orig": "The NORAD element sets are “mean” values obtained by removing periodic variations in a particular way.",
     "ko": "NORAD 요소 집합은 주기적 변동을 특정한 방식으로 제거하여 얻은 “평균” 값이다.",
     "loc": "p. 1"
-   },
-   {
-    "orig": "All space objects are classified by NORAD as near-Earth (period less than 225 minutes) or deep-space (period greater than or equal 225 minutes).",
-    "ko": "NORAD는 모든 우주 물체를 근지구(주기 225분 미만) 또는 심우주(주기 225분 이상)로 분류한다.",
-    "loc": "p. 1"
    }
   ]
  },
@@ -367,8 +289,8 @@
    "확장 GP(eGP) TLE의 오차는 기원 시각에서 72시간 사이에 약 600 m에서 3 km 수준으로 커진다고 제시한다.",
    "부록 I는 공분산 현실성(covariance realism)의 개념과 검증 방법을 다룬다.",
    "미 우주군 제18·19우주방어대대(18 SDS, 19 SDS)가 근접 평가 서비스를 제공하는 구조를 설명한다.",
-   "근접 평가에는 정밀 궤도와 공분산이 담긴 근접 자료 메시지(CDM)를 사용해야 한다고 강조한다.",
-   "운영자가 자기 위성의 궤도력과 기동 계획을 공유하는 것이 근접 평가 품질을 높인다고 권고한다."
+   "부록 K는 발사체 운영자가 발사 15일 전에 배포해 새 물체의 조기 포착과 추적을 돕는 R-15 발사 정보 메시지를 소개하며, 그 양식은 space-track.org에서 받을 수 있다고 적는다.",
+   "기동 계획 전달 표준으로 CCSDS 502.0-B-3 궤도 자료 메시지를 들고, 궤도력을 공유하지 않는 운영자의 위성을 쓰레기와 함께 비협조 추적 대상으로 분류한다."
   ],
   "quotes": [
    {
@@ -423,8 +345,8 @@
   ]
  },
  "roscosmos2018": {
-  "short": "Roscosmos (2018)",
-  "cite": "State Space Corporation ROSCOSMOS. \"The use of ASPOS OKP System in the interests of ensuring the safety of space operations and increasing awareness about the situation in high orbits.\" Presentation, COPUOS 61st session, Vienna, 20-29 June 2018.",
+  "short": "Roscosmos (2018, 2020)",
+  "cite": "State Space Corporation ROSCOSMOS. \"The use of ASPOS OKP System in the interests of ensuring the safety of space operations and increasing awareness about the situation in high orbits.\" Presentation, COPUOS 61st session, Vienna, 20-29 June 2018. Also: Russian Federation, \"Russian Federation Space Debris Mitigation Activities in 2019,\" COPUOS STSC 57th Session, February 2020 (https://www.unoosa.org/documents/pdf/copuos/stsc/2020/tech-36E.pdf).",
   "url": "https://www.unoosa.org/documents/pdf/copuos/2018/copuos2018tech05E.pdf",
   "summary": [
    "러시아 국영우주공사 로스코스모스가 유엔 외기권 평화적 이용 위원회(COPUOS)에서 우주 위험상황 자동경보체계(ASPOS OKP)를 소개한 발표 자료다.",
@@ -433,15 +355,10 @@
    "브라질 피쿠두스디아스, 크림반도 나우치니, 아브라우-듀르소, 키슬로봇스크, 아르메니아 뷰라칸, 블라고베셴스크, 우수리스크 등에 22대 망원경, 36개 광학 모듈을 둔다.",
    "체계는 연중무휴 24시간 운용된다.",
    "2017년 한 해 동안 4,300개 물체에 대해 1,000만 건이 넘는 측정을 수행했고, 580개의 새 물체를 발견하고 458개를 재발견했다.",
-   "러시아 기관이 발견한 고궤도 신규 물체의 90% 이상을 ASPOS OKP가 발견한다고 밝힌다.",
-   "고궤도 상황 인식을 높이는 데 광학망이 중심 역할을 한다는 점을 강조한다."
+   "러시아 연방이 2020년 2월 COPUOS 과학기술소위원회에서 2019년 우주 쓰레기 경감 활동을 보고한 발표 자료다.",
+   "국가 표준 GOST R 52925의 개정 내용을 소개한다."
   ],
   "quotes": [
-   {
-    "orig": "Regular operation started on Jan 1, 2016",
-    "ko": "정식 운용은 2016년 1월 1일 시작되었다",
-    "loc": "p. 1"
-   },
    {
     "orig": "At present ASPOS OKP provides for more than 90% of discoveries of new objects at high orbits discovered by Russian organizations",
     "ko": "현재 러시아 기관이 발견한 고궤도 신규 물체의 90% 이상을 ASPOS OKP가 발견하고 있다",
@@ -449,53 +366,9 @@
    }
   ]
  },
- "russia2020": {
-  "short": "Russian Federation (2020)",
-  "cite": "Russian Federation. \"Russian Federation Space Debris Mitigation Activities in 2019.\" Presentation, 57th Session of the COPUOS Scientific and Technical Subcommittee, Vienna, February 2020.",
-  "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2020/tech-36E.pdf",
-  "summary": [
-   "러시아 연방이 2020년 2월 COPUOS 과학기술소위원회에서 2019년 우주 쓰레기 경감 활동을 보고한 발표 자료다.",
-   "국가 표준 GOST R 52925의 개정 내용을 소개한다.",
-   "2019년 ASPOS OKP는 ISS 4 km 안전 반경 침범 63건을 확인했다.",
-   "같은 해 러시아 궤도 위성군의 1.5 km 안전 반경을 침범한 위험 근접 통과가 2,075건 탐지되었다.",
-   "2019년 발사된 물체 외에 100개 이상의 미지 고궤도 파편이 탐지되었으며, 여기에는 미국 센타우르 상단(2014-055B, 2018-079B) 파쇄 파편이 포함된다.",
-   "대기권으로 재진입하는 잠재 위험 물체 102개의 탄도 감시를 수행하고 낙하 시각과 지역 예측을 제공했다.",
-   "2019년 폐기 궤도로 옮겨진 우주선 9기를 탐지했다.",
-   "고궤도 우주 쓰레기 수의 연도별 증가와 탐지 물체의 유형별 구성을 도표로 제시한다."
-  ],
-  "quotes": [
-   {
-    "orig": "63 identified violations of ISS 4-kilometer safety radius",
-    "ko": "ISS 4 km 안전 반경 침범 63건이 확인되었다",
-    "loc": "p. 5"
-   }
-  ]
- },
- "cnsa2022": {
-  "short": "CNSA (2022)",
-  "cite": "Research and Promotion Center for International Cooperation, China National Space Administration (Weichen). \"Essence of long-term sustainable outer space activities.\" Presentation, United Nations/Austria World Space Forum, Vienna, 13-15 December 2022.",
-  "url": "https://www.unoosa.org/documents/pdf/WSF/2022/Presentations/Day_3_Session_6_Weichen.pdf",
-  "summary": [
-   "중국국가항천국(CNSA) 국제협력연구촉진센터가 2022년 유엔/오스트리아 세계우주포럼에서 장기 지속가능성에 관해 발표한 자료다.",
-   "COPUOS가 합의한 21개 장기 지속가능성(LTS) 지침을 궤도상 바람직한 행동에 대한 전 지구적 공통 이해의 진전으로 평가한다.",
-   "저궤도 대형 군집 위성이 근접 사건 급증, 충돌 위험, 주파수·궤도 자원 점유, 천문 관측 영향 같은 도전을 낳는다고 지적한다.",
-   "창정 로켓 전 계열이 발사 후 부동화되며, 펑윈·중싱·베이더우 위성은 궤도 이탈 조작이 가능하다고 소개한다.",
-   "우주 쓰레기 감시망을 구축하고 충돌 경보와 우주 사건 인식 능력을 높였다고 밝힌다.",
-   "중국 우주정거장의 TLE 궤도 요소를 중국유인우주공정판공실 공식 웹사이트로 공유한다고 적는다.",
-   "2022년 10월 창정 5B 발사 이후 로켓 잔해의 궤도를 감시하고 국제 사회에 공개해 왔다고 밝힌다.",
-   "감시망의 구체적인 센서 구성이나 성능 수치는 공개하지 않는다."
-  ],
-  "quotes": [
-   {
-    "orig": "A space debris monitoring network was established, and the capacities on collision warning and space events awareness was raised.",
-    "ko": "우주 쓰레기 감시망이 구축되었고, 충돌 경보와 우주 사건 인식 능력이 향상되었다.",
-    "loc": "발표 자료"
-   }
-  ]
- },
  "china2025": {
-  "short": "中国 (2025)",
-  "cite": "中华人民共和国. \"Item 5 空间碎片\" (statement). UN COPUOS Scientific and Technical Subcommittee, 62nd Session, Vienna, February 2025.",
+  "short": "中国·CNSA (2022, 2025)",
+  "cite": "中华人民共和国. \"Item 5 空间碎片\" (statement). UN COPUOS Scientific and Technical Subcommittee, 62nd Session, Vienna, February 2025. Also: CNSA Research and Promotion Center for International Cooperation (Weichen), \"Essence of long-term sustainable outer space activities,\" UN/Austria World Space Forum, December 2022 (https://www.unoosa.org/documents/pdf/WSF/2022/Presentations/Day_3_Session_6_Weichen.pdf).",
   "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2025/Statements/5_China.pdf",
   "summary": [
    "중국 대표단이 2025년 COPUOS 과학기술소위원회 우주 쓰레기 의제에서 2024년 중국의 활동을 소개한 성명이다.",
@@ -503,9 +376,9 @@
    "어두운 쓰레기 관측 자료의 처리 방법을 연구해 관측 성공률과 처리 정밀도를 높였고, 이를 2024년 여러 위성 해체 사건에 적용했다고 적는다.",
    "우주선 생존성 평가 소프트웨어를 개발·공개했다.",
    "4개의 우주 쓰레기 국가 표준이 2024년 정식 시행되었다.",
-   "「등록협약」과 국내 「공간물체 등록관리 방법」에 따라 2023년 발사 물체의 등록을 마쳤다고 밝힌다.",
-   "IADC 활동에 참여하며 지구-달 공간 궤도의 안정성과 진화에 관한 공동 연구를 제안했다.",
-   "아시아태평양우주협력기구(APSCO) 틀에서 회원국과 연구 협력을 진행하고 있다고 적는다."
+   "중국국가항천국(CNSA) 국제협력연구촉진센터가 2022년 유엔/오스트리아 세계우주포럼에서 장기 지속가능성에 관해 발표한 자료다.",
+   "COPUOS가 합의한 21개 장기 지속가능성(LTS) 지침을 궤도상 바람직한 행동에 대한 전 지구적 공통 이해의 진전으로 평가한다.",
+   "저궤도 대형 군집 위성이 근접 사건 급증, 충돌 위험, 주파수·궤도 자원 점유, 천문 관측 영향 같은 도전을 낳는다고 지적한다."
   ],
   "quotes": [
    {
@@ -571,8 +444,7 @@
    "광학 감시망 OWL-Net은 몽골, 모로코, 이스라엘, 미국, 한국의 5개 관측소로 이루어져 저궤도·중궤도·정지궤도 물체를 광학 추적한다.",
    "대전의 OWL-Net 본부가 다섯 망원경을 모두 원격 운영한다.",
    "0.4 m와 1 m 위성 레이저 거리측정(SLR) 시설, 남반구의 KMTNet, 우주위험 감시·분석 시스템을 운영한다.",
-   "능동 위상배열 SSA 레이더 기술과 전천 광학 감시 카메라망을 개발 중이며, 공군 우주정보상황실도 체계에 포함된다.",
-   "TLE 수준의 우주 쓰레기 목록을 바탕으로 근접 분석과 재진입 예측을 수행한다."
+   "능동 위상배열 SSA 레이더 기술과 전천 광학 감시 카메라망을 개발 중이며, 공군 우주정보상황실도 체계에 포함된다."
   ],
   "quotes": [
    {
@@ -583,8 +455,8 @@
   ]
  },
  "rok2023": {
-  "short": "Republic of Korea (2023)",
-  "cite": "Republic of Korea. Statement on Agenda Item 7: Space Debris. UN COPUOS Scientific and Technical Subcommittee, 60th Session, Vienna, 9 February 2023.",
+  "short": "Republic of Korea (2023, 2024)",
+  "cite": "Republic of Korea. Statement on Agenda Item 7: Space Debris. UN COPUOS Scientific and Technical Subcommittee, 60th Session, Vienna, 9 February 2023. Also: Republic of Korea, Statement on Agenda Item 6: Space Debris, COPUOS STSC 61st Session, 30 January 2024 (https://www.unoosa.org/documents/pdf/copuos/stsc/2024/Statements/item_6_ROK_1.pdf).",
   "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2023/Statements/10_PM/7_Republic_of_Korea_10_Feb_PM_1.pdf",
   "summary": [
    "대한민국 대표단이 2023년 COPUOS 과학기술소위원회 우주 쓰레기 의제에서 발표한 성명이다.",
@@ -592,36 +464,9 @@
    "2022년 10월 기관간 우주잔해물조정위원회(IADC) 회의를 개최했다.",
    "2035년까지 한국형 위성항법시스템(KPS) 위성 8기와 정지궤도 위성 3기를 발사할 계획에 맞춰 우주 환경 감시 체계를 개발하고 있다고 밝힌다.",
    "국가 SSA 기관인 한국천문연구원은 고도 2,000 km 이하 저궤도를 감시하는 광학 감시 체계(OWL)와 특정 물체를 추적하는 SLR을 운영한다.",
-   "2,000~36,000 km 영역의 공백을 메우기 위해 기존보다 50% 이상 큰 0.8 m 주경의 광학 감시 체계를 도입할 계획이다.",
-   "저궤도의 지름 10 cm 이상 물체를 감시하는 SSA 레이더 개발도 계획되어 있다.",
-   "광학·레이저·레이더를 결합하면 저궤도부터 정지궤도까지 감시할 수 있게 된다고 설명한다."
-  ],
-  "quotes": [
-   {
-    "orig": "operates a space object electronic optical monitoring system (OWL) that monitors low orbits below 2,000 km and a Satellite Laser Ranging (SLR) system that tracks specific objects.",
-    "ko": "고도 2,000 km 이하의 저궤도를 감시하는 우주물체 전자광학 감시 체계(OWL)와 특정 물체를 추적하는 위성 레이저 거리측정(SLR) 체계를 운영한다.",
-    "loc": "성명문"
-   },
-   {
-    "orig": "The development of a SSA radar system to monitor space objects with a diameter of 10 cm or more in LEO is also being planned.",
-    "ko": "저궤도에서 지름 10 cm 이상의 우주물체를 감시하는 SSA 레이더 체계의 개발도 계획되어 있다.",
-    "loc": "성명문"
-   }
-  ]
- },
- "rok2024": {
-  "short": "Republic of Korea (2024)",
-  "cite": "Republic of Korea. Statement on Agenda Item 6: Space Debris. UN COPUOS Scientific and Technical Subcommittee, 61st Session, Vienna, 30 January 2024.",
-  "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2024/Statements/item_6_ROK_1.pdf",
-  "summary": [
    "대한민국 대표단이 2024년 COPUOS 과학기술소위원회 우주 쓰레기 의제에서 발표한 성명이다.",
    "한국은 낙하·충돌 우주물체의 잠재 위험에 대응하기 위해 2023년 우주위험 대응 체계 구축에 착수했다.",
-   "2024년부터 남반구에 구경 80 cm 광학 우주물체 감시 망원경을 개발·배치한다.",
-   "이 망원경은 북반구에서 운영 중인 OWL-Net을 보완해 중궤도에서 정지궤도까지의 물체를 감시하게 된다.",
-   "2023년 통합 우주위험 평가 시스템 KEPLER(Korea Enhanced Platform for Lowering spacE Risk) 개발을 시작했다.",
-   "KEPLER는 광학, 레이더, 레이저 관측을 바탕으로 재진입과 충돌 위험을 분석한다.",
-   "2014~2023년 제1차 10개년 우주위험대비 계획의 경험을 바탕으로 2024년 제2차 계획을 수립 중이라고 밝힌다.",
-   "제2차 계획은 정책, 기술 개발, 국제 협력을 포괄하며 우주 쓰레기 문제에 초점을 둔다."
+   "2024년부터 남반구에 구경 80 cm 광학 우주물체 감시 망원경을 개발·배치한다."
   ],
   "quotes": [
    {
@@ -650,44 +495,22 @@
     "orig": "Korea launched the Second Basic Plan for Preparation Against Space Hazards (2024–2033) to guide our space risk management strategy for the next ten years.",
     "ko": "한국은 향후 10년의 우주 위험 관리 전략을 이끌 제2차 우주위험대비 기본계획(2024~2033)을 시작했다.",
     "loc": "Item 5 성명문"
-   },
-   {
-    "orig": "One of our key initiatives is the establishment of the Korean Integrated Space Situational Awareness (SSA) System, which will enable the identification, detection, and tracking of space objects.",
-    "ko": "핵심 사업 가운데 하나는 우주물체의 식별, 탐지, 추적을 가능하게 할 한국형 통합 우주상황인식(SSA) 체계의 구축이다.",
-    "loc": "Item 10 성명문"
    }
   ]
  },
  "wiki_ssn": {
-  "short": "Wikipedia (SSN)",
-  "cite": "Wikipedia contributors. \"United States Space Surveillance Network.\" Wikipedia, The Free Encyclopedia (accessed December 2026).",
+  "short": "Wikipedia (SSN 외)",
+  "cite": "Wikipedia contributors. \"United States Space Surveillance Network\"; \"GRAVES (system)\"; \"AN/FPS-85\"; \"LeoLabs\"; \"Satellite laser ranging\"; \"Office of Space Commerce\" (section \"Traffic Coordination System for Space\"). Wikipedia, The Free Encyclopedia (accessed December 2026).",
   "url": "https://en.wikipedia.org/wiki/United_States_Space_Surveillance_Network",
   "summary": [
-   "미국 우주감시망(SSN)의 역사, 센서 구성, 자료 제공 체계를 정리한 위키백과 문서로, 다른 1차 자료를 보조하는 용도로만 참고했다.",
+   "미국 우주감시망(SSN), 프랑스 GRAVES, AN/FPS-85, LeoLabs, 위성 레이저 거리측정, 미국 우주상업국(OSC)에 관한 위키백과 문서 묶음으로, 1차 자료가 없는 세부 사실의 보조 출처로만 사용했다.",
    "미국 정부의 첫 위성 목록화는 1957년 매사추세츠 핸스컴 필드에서 시작된 스페이스 트랙 계획이었으며, 국방부는 그 이래 우주 목록을 유지해 왔다고 설명한다.",
    "지상 전자광학 심우주 감시(GEODSS)는 뉴멕시코 소코로, 디에고가르시아, 하와이 마우이의 세 곳에 각 3대의 망원경을 둔다.",
    "한국 최정산에 있던 GEODSS 관측소는 1993년 폐쇄되었다고 적는다.",
-   "우주 기반 가시광(SBV) 센서를 실은 MSX 위성은 2008년 6월 2일 퇴역했고 SBSS 패스파인더가 역할을 이어받았다.",
-   "캐나다의 사파이어(Sapphire) 위성도 SSN에 자료를 기여한다.",
-   "2010년 미 전략사령부(USSTRATCOM)가 상업·외국 이용자에게 SSA 서비스를 제공할 권한을 얻었고, space-track.org를 통해 자료가 제공된다.",
-   "이글린 공군기지의 AN/FPS-85는 1969년부터 운용된 최초의 대형 위상배열 레이더다."
-  ],
-  "quotes": []
- },
- "wiki_graves": {
-  "short": "Wikipedia (GRAVES 외)",
-  "cite": "Wikipedia contributors. \"GRAVES (system)\"; \"AN/FPS-85\"; \"LeoLabs\"; \"Satellite laser ranging\"; \"Office of Space Commerce\" (section \"Traffic Coordination System for Space\"). Wikipedia, The Free Encyclopedia (accessed December 2026).",
-  "url": "https://en.wikipedia.org/wiki/GRAVES_(system)",
-  "summary": [
-   "프랑스 GRAVES, 미국 AN/FPS-85, 상업 SSA 기업 LeoLabs, 위성 레이저 거리측정, 미국 상무부 우주상업국(OSC)에 관한 위키백과 문서 묶음으로, 1차 자료가 없는 세부 사실의 보조 출처로만 사용했다.",
    "GRAVES는 도플러와 방향 정보로 궤도를 구하는 143.050 MHz의 쌍상태 레이더로, 15년의 개발 끝에 2005년 11월 운용을 시작했으며, 송신부는 브루아레페름 인근, 수신부는 알비옹 고원의 르베뒤비옹 인근에 있다.",
    "AN/FPS-85는 플로리다 이글린 공군기지 C-6 지점에 있으며 1969년 운용을 시작한 최초의 대형 위상배열 레이더로, 첨두 출력은 32 MW에 이른다.",
    "LeoLabs는 2016년 SRI 인터내셔널에서 분사한 기업으로, 2025년 말 기준 7개 지역에 11기의 레이더를 운영한다고 적는다.",
-   "우주상업국(OSC)은 미국 해양대기청(NOAA) 소속으로, 민간 우주교통 조정 체계 TraCSS를 개발하고 있다.",
-   "TraCSS는 2024년 3월 체계 통합 사업자로 파슨스를 선정했고, 2024년 9월 30일 9개 운영자가 참여한 1.0 베타 시험에 들어갔다.",
-   "문서는 TraCSS가 2025년 말까지 space-track 서비스를 대체할 예정이라고 적고 있으나, 이 장의 집필 시점에 그 실제 이행 여부는 1차 자료로 확인하지 못했다.",
-   "위성 레이저 거리측정은 1964년 NASA가 비컨-B 위성으로 처음 수행했고, 정밀도는 수 m에서 수 mm로 천 배 향상되었으며, 1998년 국제 레이저 거리측정 서비스(ILRS)가 결성되었다.",
-   "위키백과는 갱신 주기와 검증 수준이 고르지 않으므로 수치는 가능한 한 다른 자료와 대조했다."
+   "우주상업국(OSC)은 미국 해양대기청(NOAA) 소속으로, 민간 우주교통 조정 체계 TraCSS를 개발하고 있다."
   ],
   "quotes": []
  },

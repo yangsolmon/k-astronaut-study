@@ -1,0 +1,5 @@
+*.html.tmp
+ch*_test.pdf
+ch*_test.html
+build_*.html
+__pycache__/

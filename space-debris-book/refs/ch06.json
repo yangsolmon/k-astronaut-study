@@ -36,7 +36,7 @@
   "cite": "Matney, M., and Liou, J.-C. \"Overview of the Cataloged Population Over the Past 20 Years.\" Orbital Debris Quarterly News, Vol. 29, Issue 3, September 2025.",
   "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv29i3.pdf",
   "summary": [
-   "NASA ODPO의 매트니와 리우가 지난 20년 동안 SSN 목록이 어떻게 변했는지를 개관한 ODQN 기사로, 이 장에서는 목록이라는 자료 자체의 성격과 한계를 설명하는 데 기댔다.",
+   "NASA ODPO의 매트니와 리우가 지난 20년 동안 SSN 목록의 변화를 개관한 ODQN 기사로, 이 장에서는 목록이라는 자료의 성격과 한계를 설명하는 데 기댔다.",
    "글은 지구 궤도의 큰 물체를 추적하는 책임이 우주 시대 초부터 국방부와 SSN에 있었다는 데서 출발한다.",
    "관측에서 얻은 상태 벡터로 충분히 정확한 궤도를 만들어야 물체를 고유하게 식별하고 다른 센서가 다시 찾을 수 있으며, 이것이 목록 유지의 핵심이라고 설명한다.",
    "SSN의 저궤도 크기 한계가 역사적으로 약 10 cm였으나 스페이스 펜스가 더해지면서 더 작은 물체까지 내려갔다고 적는다.",
@@ -182,13 +182,7 @@
    "군집 위성 탑재체의 약 4분의 1이 500 km 아래에서 운용된다는 지적은 저궤도 감시 수요의 집중을 시사한다.",
    "경감 규칙 준수율과 장기 전망 등 보고서의 나머지 내용은 이 장에서 다루지 않는다(제1장·제7장·제10장 참조)."
   ],
-  "quotes": [
-   {
-    "orig": "About 40 000 objects are now tracked by space surveillance networks, of which about 11 000 are active payloads.",
-    "ko": "현재 약 4만 개의 물체가 우주감시망에 의해 추적되고 있으며, 그중 약 1만 1,000개가 운용 중인 탑재체다.",
-    "loc": "본문"
-   }
-  ]
+  "quotes": []
  },
  "esa_izn2022": {
   "short": "ESA (2022)",
@@ -519,12 +513,12 @@
   "cite": "Kelso, T.S. CelesTrak Satellite Catalog (SATCAT), satcat.csv, and GP data (gp_active), retrieved 3-4 December 2026; with \"SATCAT Format Documentation.\"",
   "url": "https://celestrak.org/satcat/satcat-format.php",
   "summary": [
-   "켈소의 CelesTrak이 배포하는 위성 목록(SATCAT)과 GP 궤도 자료(gp_active)를 2026년 12월 3~4일 내려받은 것으로, 이 장의 TLE 예시와 RCS 통계, 목록 번호 그림의 원자료다.",
-   "이 장에서는 SATCAT을 목록화 체계의 '산출물 견본'으로 보고, 각 행에 목록 번호, 국제 식별부호, 물체 유형, 소멸일, RCS가 함께 기록되는 방식을 살폈다.",
+   "켈소의 CelesTrak이 배포하는 SATCAT과 GP 궤도 자료(gp_active)를 2026년 12월 3~4일 내려받은 것으로, 이 장의 TLE 예시와 RCS·목록 번호 그림의 원자료다.",
+   "이 장에서는 SATCAT을 목록화 체계의 '산출물 견본'으로 보고, 한 행에 목록 번호, 국제 식별부호, 물체 유형, 소멸일, RCS가 함께 기록되는 방식을 살폈다.",
    "RCS 열은 미국 우주군 자료에서 온 값이며, 이를 소형(0.1 m² 미만)·중형·대형(1 m² 초과)으로 묶으면 각각 7,980개, 2,454개, 4,092개였다.",
    "궤도 물체 가운데 20,791개는 RCS 칸이 비어 있었고 그 대부분이 탑재체여서, 최근 군집 위성의 RCS가 공개 목록에 거의 채워지지 않았음을 보여 준다.",
    "목록 번호는 101557까지 쓰였고, 70000~99999 구간은 공개 목록에 없이 100000번대로 바로 넘어갔다.",
-   "100000번대 물체는 1,500개 남짓이며, 그 가운데에는 오래전에 발사되었으나 뒤늦게 목록에 오른 물체도 있어 번호가 등재 순서를 따른다는 점을 확인할 수 있다.",
+   "100000번대 물체는 1,500개 남짓이며, 오래전 발사되었으나 뒤늦게 등재된 물체도 있어 번호가 등재 순서를 따름을 보여 준다.",
    "같은 시점의 gp_active 파일에는 TLE 15,801개가 있었고 모두 다섯 자리 번호의 물체였다.",
    "궤도 물체 총수와 유형별 구성 등 현황 수치는 제1장과 제3장에서 같은 자료로 다루었다."
   ],

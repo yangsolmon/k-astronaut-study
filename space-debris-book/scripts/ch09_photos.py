@@ -4,7 +4,7 @@
 사용: python3 scripts/ch09_photos.py <다운로드 폴더>
 다운로드 폴더에는 아래 원본이 있어야 한다(출처는 각 항목 주석 참조).
   NASA Image and Video Library (images-api.nasa.gov, 퍼블릭 도메인):
-    sl4-143-4707.jpg, KSC-03pd0390.jpg, sts071-744-030.jpg, iss064e041512.jpg,
+    sl4-143-4707.jpg, sts071-744-030.jpg, iss064e041512.jpg,
     iss033e009232.jpg, PIA03668.jpg, iss066e081311.jpg
   NASA ODPO 사진 갤러리(orbitaldebris.jsc.nasa.gov/photo-gallery):
     delta_tank.jpg (reentry-delta.jpg), delta_sphere.jpg (reentry-delta-tank.jpg)
@@ -29,7 +29,6 @@ def save(im, name, maxside=1600):
 
 photos = {
     "sl4-143-4707.jpg": "opener_skylab.jpg",
-    "KSC-03pd0390.jpg": "columbia_debris.jpg",
     "sts071-744-030.jpg": "mir.jpg",
     "iss064e041512.jpg": "iss_pallet.jpg",
     "iss033e009232.jpg": "atv3_reentry.jpg",

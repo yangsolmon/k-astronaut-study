@@ -26,8 +26,6 @@ PHOTOS = [
     ("opener.jpg", "iss051e043291.jpg", NIA + "iss051e043291/iss051e043291~large.jpg", (0, 0.08, 1, 0.92)),
     ("odpo_leo.jpg", "graphics-leo.jpg", ODPO + "graphics-leo.jpg", None),
     ("odpo_geo.jpg", "graphics-geo.jpg", ODPO + "graphics-geo.jpg", None),
-    ("esa_sat_vs_debris.jpg", "esa_sat_vs_debris.jpg",
-     COM + "5/55/Satellites_vs_Debris_ESA23139354.jpg/1280px-Satellites_vs_Debris_ESA23139354.jpg", None),
     ("srm_slag.jpg", "impacts-slag.jpg", ODPO + "impacts-slag.jpg", None),
     ("paint_flakes.jpg", "impacts-odc-paint-flake.jpg", ODPO + "impacts-odc-paint-flake.jpg", None),
     ("svs_cosmos_iridium.jpg", "svs_cos_ir_deb_2024.03750_print.jpg", SVS + "cos_ir_deb_2024.03750_print.jpg",
@@ -37,9 +35,6 @@ PHOTOS = [
     ("hst_antenna.jpg", "impacts-hst-antenna.jpg", ODPO + "impacts-hst-antenna.jpg", None),
     ("ldef_orbit.jpg", "impacts-ldef.jpg", ODPO + "impacts-ldef.jpg", None),
     ("ldef_panel.jpg", "impacts-ldef-panel.jpg", ODPO + "impacts-ldef-panel.jpg", None),
-    ("hst_sm3a.jpg", "impacts-hst-sm3a.jpg", ODPO + "impacts-hst-sm3a.jpg", None),
-    ("hst_cell_sem.jpg", "hst_cell.png",
-     COM + "1/13/HST_solar_cell_impact_ESA376136.png/1280px-HST_solar_cell_impact_ESA376136.png", None),
     ("perseid.jpg", "perseid.jpg", NIA + "NHQ202108100009/NHQ202108100009~large.jpg", None),
     ("iss_reentry.jpg", "iss_reentry.jpg", NIA + "iss074e0540224/iss074e0540224~large.jpg", (0.15, 0.2, 1, 0.85)),
 ]

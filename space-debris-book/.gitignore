@@ -3,3 +3,5 @@ ch*_test.pdf
 ch*_test.html
 build_*.html
 __pycache__/
+/*.html
+/*.pdf

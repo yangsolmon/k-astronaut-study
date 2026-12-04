@@ -405,7 +405,7 @@
   "summary": [
    "프랑스 ONERA 연구진이 우주감시 레이더 자료의 전리층 오차를 보정하는 간단한 방법을 제안하고 GRAVES 자료로 성능을 평가한 논문이다.",
    "전리층 효과가 레이더 자료의 품질을 떨어뜨리며, 이는 특히 VHF 대역을 쓰는 GRAVES 같은 레이더에서 두드러진다고 지적한다.",
-   "GRAVES는 프랑스의 우주감시 레이더로, 송신부는 디종 인근, 수신부는 아프트 인근에 떨어져 있다.",
+   "GRAVES는 송신부와 수신부가 떨어진 프랑스의 우주감시 레이더이며, 평가에는 두 시설에 가까운 디종(DJON)과 아프트 인근(APT1)의 DORIS 지상국 자료를 썼다.",
    "전리층의 총전자량(TEC)은 전파 경로를 따라 전자 밀도를 적분한 양이며, 레이더 파의 위상을 바꾸어 도플러 측정에 편이를 일으킨다.",
    "제안된 방법은 GPS 자료로 총전자량을 추정해 보정하며, 성능은 GRAVES 자료와 DORIS 궤도 자료로 평가했다.",
    "주간 천정 통과의 시선 속도 오차는 GRAVES 잡음 수준 κ를 단위로 2.60κ에서 0.83κ로 줄었다.",
@@ -696,16 +696,17 @@
  },
  "wiki_graves": {
   "short": "Wikipedia (GRAVES 외)",
-  "cite": "Wikipedia contributors. \"GRAVES (system)\"; \"AN/FPS-85\"; \"LeoLabs\"; \"Office of Space Commerce\" (section \"Traffic Coordination System for Space\"). Wikipedia, The Free Encyclopedia (accessed December 2026).",
+  "cite": "Wikipedia contributors. \"GRAVES (system)\"; \"AN/FPS-85\"; \"LeoLabs\"; \"Satellite laser ranging\"; \"Office of Space Commerce\" (section \"Traffic Coordination System for Space\"). Wikipedia, The Free Encyclopedia (accessed December 2026).",
   "url": "https://en.wikipedia.org/wiki/GRAVES_(system)",
   "summary": [
-   "프랑스 GRAVES, 미국 AN/FPS-85, 상업 SSA 기업 LeoLabs, 미국 상무부 우주상업국(OSC)에 관한 위키백과 문서 묶음으로, 1차 자료가 없는 세부 사실의 보조 출처로만 사용했다.",
-   "GRAVES는 143.050 MHz의 VHF 쌍상태 레이더로, 2005년 11월 운용을 시작했다.",
+   "프랑스 GRAVES, 미국 AN/FPS-85, 상업 SSA 기업 LeoLabs, 위성 레이저 거리측정, 미국 상무부 우주상업국(OSC)에 관한 위키백과 문서 묶음으로, 1차 자료가 없는 세부 사실의 보조 출처로만 사용했다.",
+   "GRAVES는 도플러와 방향 정보로 궤도를 구하는 143.050 MHz의 쌍상태 레이더로, 15년의 개발 끝에 2005년 11월 운용을 시작했으며, 송신부는 브루아레페름 인근, 수신부는 알비옹 고원의 르베뒤비옹 인근에 있다.",
    "AN/FPS-85는 플로리다 이글린 공군기지 C-6 지점에 있으며 1969년 운용을 시작한 최초의 대형 위상배열 레이더로, 첨두 출력은 32 MW에 이른다.",
    "LeoLabs는 2016년 SRI 인터내셔널에서 분사한 기업으로, 2025년 말 기준 7개 지역에 11기의 레이더를 운영한다고 적는다.",
    "우주상업국(OSC)은 미국 해양대기청(NOAA) 소속으로, 민간 우주교통 조정 체계 TraCSS를 개발하고 있다.",
    "TraCSS는 2024년 3월 체계 통합 사업자로 파슨스를 선정했고, 2024년 9월 30일 9개 운영자가 참여한 1.0 베타 시험에 들어갔다.",
    "문서는 TraCSS가 2025년 말까지 space-track 서비스를 대체할 예정이라고 적고 있으나, 이 장의 집필 시점에 그 실제 이행 여부는 1차 자료로 확인하지 못했다.",
+   "위성 레이저 거리측정은 1964년 NASA가 비컨-B 위성으로 처음 수행했고, 정밀도는 수 m에서 수 mm로 천 배 향상되었으며, 1998년 국제 레이저 거리측정 서비스(ILRS)가 결성되었다.",
    "위키백과는 갱신 주기와 검증 수준이 고르지 않으므로 수치는 가능한 한 다른 자료와 대조했다."
   ],
   "quotes": []

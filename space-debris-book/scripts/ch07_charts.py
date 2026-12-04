@@ -292,7 +292,7 @@ def fig_critical_density():
     Ic = 1 / (b * tau)
     N = np.linspace(0, 20000, 300)
     fig, axs = plt.subplots(1, 2, figsize=(8.0, 3.6))
-    for f, c, lab in [(0.6, C2, "I = 0.6 I_c (임계 이하)"), (1.0, C4, "I = I_c (임계)"), (1.4, C1, "I = 1.4 I_c (임계 초과)")]:
+    for f, c, lab in [(0.6, C2, "I = 0.6 Ic (임계 이하)"), (1.0, C4, "I = Ic (임계)"), (1.4, C1, "I = 1.4 Ic (임계 초과)")]:
         I = f * Ic
         a = P["F_II"] * 0.5 * K * I * I
         axs[0].plot(N, a + (b * I - 1 / tau) * N, color=c, lw=1.7, label=lab)
@@ -310,7 +310,7 @@ def fig_critical_density():
         axs[1].plot(yrs, Nt, color=c, lw=1.7)
     axs[1].set_yscale("log"); logfmt(axs[1]); axs[1].set_xlabel("경과 연수"); axs[1].set_ylabel("파편 수 N")
     axs[1].grid(alpha=0.3, which="both"); axs[1].set_title("intact 수를 고정했을 때의 시간 변화", fontsize=10)
-    fig.suptitle(f"저자 예시: 케슬러 임계밀도 개념 (이 모델의 임계 intact 수 I_c ≈ {Ic:,.0f}개)", fontsize=10.5)
+    fig.suptitle(f"저자 예시: 케슬러 임계밀도 개념 (이 모델의 임계 intact 수 Ic ≈ {Ic:,.0f}개)", fontsize=10.5)
     fig.tight_layout()
     save(fig, "critical_density.png")
 
@@ -411,7 +411,7 @@ if __name__ == "__main__":
     fig_box_concept()
     fig_impact_velocity()
     fig_toy_scenarios()
-    fig_monte_carlo()
+    # fig_monte_carlo()  # (본문에서 사용하지 않음)
     fig_critical_density()
     fig_pmd_rules()
     fig_health_index()

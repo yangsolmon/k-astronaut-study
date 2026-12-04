@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""제12장 개념도: 우주교통관리(STM) 구성, 근접 접근 평가 정보 흐름, 한국 우주위험 대응 연표.
+"""제12장 개념도: 우주교통관리(STM) 구성, 한국의 우주 정책·발사 연표.
 
 내용 근거: SPD-3(2018), NASA CA 모범사례 핸드북(2020), NASA-SpaceX 협정(2021),
 유엔 LTS 지침(2019), 한국 정부의 COPUOS 발언문(2020~2025). 실행: python3 scripts/ch12_diagrams.py
@@ -49,33 +49,13 @@ ax.text(5, 0.575, "경제·시장 수단: 궤도 사용료(OUF)·보험·조달 
 fig.savefig(OUT / "stm_layers.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
 
-# 2. 근접 접근 평가(CA) 정보 흐름
-fig, ax = plt.subplots(figsize=(8, 4.6))
-ax.set_xlim(0, 10); ax.set_ylim(0, 6); ax.axis("off")
-box(ax, 0.2, 3.9, 2.4, 1.3, "운영자 A\n(예: 대형 컨스텔레이션)\n기동 계획 포함 궤도력", C2, fs=8.6)
-box(ax, 0.2, 0.8, 2.4, 1.3, "운영자 B\n(예: NASA 과학위성)\n궤도력·공분산", C2, fs=8.6)
-box(ax, 3.7, 2.2, 2.6, 1.7, "스크리닝 제공자\n미 우주군 18 SDS(Space-Track)\n→ 상무부 TraCSS로 이관 중\n(유럽: EU SST)", C1, fs=8.6)
-box(ax, 7.3, 3.9, 2.5, 1.3, "위험 평가\n충돌확률 Pc 계산\n(기동 기준 예: 1E-04)", C3, fs=8.6)
-box(ax, 7.3, 0.8, 2.5, 1.3, "완화 조치\n회피 기동 결정·실행\n기동 후 궤도력 재선별", C3, fs=8.6)
-arrow(ax, (2.6, 4.5), (3.7, 3.4)); arrow(ax, (2.6, 1.5), (3.7, 2.7))
-arrow(ax, (6.3, 3.4), (7.3, 4.4)); ax.text(6.55, 4.15, "CDM", fontsize=8.5, color=C1)
-arrow(ax, (8.55, 3.9), (8.55, 2.1))
-arrow(ax, (7.3, 1.2), (6.3, 2.3), ls="--"); ax.text(5.2, 1.3, "갱신 궤도력", fontsize=8, color=C1)
-arrow(ax, (1.4, 3.9), (1.4, 2.1), style="<|-|>", color=C2, ls="--")
-ax.text(1.55, 3.0, "운영자 간 직접 조정\n(누가 기동할지 합의)", fontsize=8, color=C2, va="center")
-ax.text(5, 5.85, "근접 접근 평가(CA)의 정보 흐름", ha="center", va="top", fontsize=12, fontweight="bold", color=C1)
-fig.savefig(OUT / "ca_flow.png", dpi=200, bbox_inches="tight")
-plt.close(fig)
-
-# 3. 한국 우주위험 대응 연표
+# 2. 한국의 우주 정책과 주요 발사 연표 (감시 체계 연표는 제6장 표 참조)
 events = [
     (2014.4, "우주개발진흥법(우주위험)·\n제1차 우주위험대비\n기본계획(5월)"),
-    (2015.05, "KASI, 국가 우주상황\n인식(SSA) 기관 지정"),
     (2018.9, "천리안 2A호 발사\n(12월, 정지궤도)"),
     (2020.55, "우주파편 경감\n권고 제정(7월)"),
     (2021.8, "누리호 1차 발사\n(10월, 궤도 진입 실패)"),
     (2022.75, "DA-ASAT 시험 중단 공약·\nIADC 회의 개최(10월)"),
-    (2023.1, "COPUOS에서 중·고궤도\n광학 감시·SSA 레이더\n확충 계획 발표(2월)"),
     (2024.4, "우주항공청(KASA)\n개청(5월)"),
     (2024.8, "제2차 우주위험대비\n기본계획(2024~2033,\n10월)"),
     (2025.4, "어둡고 조용한 하늘(DQS)\n우방국 그룹 가입(5월)"),

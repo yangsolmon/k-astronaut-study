@@ -184,20 +184,8 @@ for p in ["STARLINK", "ONEWEB", "KUIPER", "QIANFAN", "HULIANWANG DIGUI"]:
     t = sat[sat.OBJECT_NAME.str.startswith(p, na=False) & (sat.OBJECT_TYPE == "PAY")]
     print(p, dict(t.LD.dt.year.value_counts().sort_index()))
 
-# 8. 첸판 발사(2024-140) 장정6A 상단 파쇄 파편 가버드 다이어그램
+# 8. 첸판 발사(2024-140) 장정6A 상단 파쇄 파편 수 (본문 수치용; 가바드 다이어그램은 제5장에 있으므로 그리지 않음)
 q = sat[sat.OBJECT_ID.str.startswith("2024-140", na=False)]
 deb = q[q.OBJECT_TYPE == "DEB"]
 debon = deb[deb.DD.isna()]
-fig, ax = plt.subplots(figsize=(7.5, 4.2))
-ax.scatter(debon.PERIOD, debon.APOGEE, s=6, color=C2, label="원지점 고도")
-ax.scatter(debon.PERIOD, debon.PERIGEE, s=6, color=C3, label="근지점 고도")
-rb = q[q.OBJECT_TYPE == "R/B"].iloc[0]
-ax.scatter([rb.PERIOD], [rb.APOGEE], marker="D", s=50, color=C1, label="상단(CZ-6A R/B) 원지점·근지점")
-ax.scatter([rb.PERIOD], [rb.PERIGEE], marker="D", s=50, color=C1)
-ax.set_xlabel("궤도 주기 (분)")
-ax.set_ylabel("고도 (km)")
-ax.legend(frameon=False, fontsize=8.5)
-ax.grid(alpha=0.25)
-ax.set_title(f"첸판 1차 발사 상단 파쇄 파편의 가버드 다이어그램 (궤도상 {len(debon):,}개)", fontsize=11)
-save(fig, "qianfan_cz6a_gabbard.png")
 print("2024-140 DEB total", len(deb), "on orbit", len(debon))

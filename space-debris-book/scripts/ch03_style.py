@@ -13,6 +13,7 @@ C1, C2, C3, C4, C5 = "#0d2a52", "#c8642a", "#1d5fa8", "#6a9fd8", "#9aa5b1"
 plt.rcParams.update({
     "font.family": "NanumGothic",
     "axes.unicode_minus": False,
+    "mathtext.fontset": "dejavusans",
     "font.size": 10,
     "axes.titlesize": 11,
     "axes.labelsize": 10,

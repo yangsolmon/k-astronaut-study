@@ -96,7 +96,8 @@ def geo_longitudes():
     ax.set_xlim(-180, 180)
     ax.set_xticks(np.arange(-180, 181, 30))
     ax.set_xticklabels([f"{abs(x)}°{'W' if x < 0 else ('E' if x > 0 else '')}" for x in range(-180, 181, 30)], fontsize=8)
-    ax.set_xlabel("직하점 경도 (5° 구간)"); ax.set_ylabel("운용 중인 정지위성 수")
+    ax.set_xlabel("직하점 경도 (5° 구간)"); ax.set_ylabel("활성 정지위성 수")
+    ax.set_ylim(0, ax.get_ylim()[1]*1.15)
     for x, lab in [(-100, "아메리카"), (10, "유럽·아프리카"), (110, "아시아·태평양")]:
         ax.text(x, ax.get_ylim()[1]*0.92, lab, ha="center", fontsize=8.5, color=C1)
     save(fig, "geo_longitudes.png")

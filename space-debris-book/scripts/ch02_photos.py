@@ -75,9 +75,9 @@ for nid, size, name in [
 # --- Wikimedia Commons ---
 for path, name in [
     ("b/be/Sputnik_asm.jpg", "sputnik1.jpg"),                                   # PD (NSSDC, NASA)
-    ("c/c1/Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG", "vanguard1.jpg"),  # PD (Daderot)
+    ("thumb/c/c1/Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG/1920px-Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG", "vanguard1.jpg"),  # PD (Daderot)
     ("f/f6/Thor_Able_Star_with_Transit_4A%2C_Solrad_3_and_Injun_1_%28Jun._29%2C_1961%29.jpg", "transit4a_launch.jpg"),  # PD
-    ("3/34/Starlink_5_train_-_21st_April_2020_21-19_BST.jpg", "starlink_train.jpg"),  # CC BY-SA 2.0 Steve Elliott
+    ("thumb/3/34/Starlink_5_train_-_21st_April_2020_21-19_BST.jpg/1920px-Starlink_5_train_-_21st_April_2020_21-19_BST.jpg", "starlink_train.jpg"),  # CC BY-SA 2.0 Steve Elliott
 ]:
     save(Image.open(fetch(COMMONS + path, name.replace(".jpg", "_src"))), name)
 

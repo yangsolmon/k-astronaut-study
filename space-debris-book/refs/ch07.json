@@ -11,13 +11,14 @@
       "2024년에는 여러 건의 대형 파쇄를 포함해 추적 물체가 최소 3,000개 이상 늘었고, 추진계 잔류 에너지와 의도적 파괴가 주원인으로 제시된다.",
       "LEO 로켓 상단의 약 90%가 25년 기준을, 약 80%가 ESA의 새 5년 기준을 충족하는 방식으로 궤도를 떠나고 있다.",
       "임무 종료 후 혼잡 궤도를 떠나는 위성이 충분하지 않아 충돌 위험이 커지고 있다고 지적한다.",
-      "추가 발사가 전혀 없어도 파쇄가 자연 재진입보다 빠르게 파편을 더하므로 파편 수는 계속 증가한다는 '과학적 합의'를 소개한다.",
-      "이를 케슬러 증후군으로 부르며, 새 파편을 만들지 않는 것만으로는 부족하고 능동 제거가 필요하다고 결론짓는다.",
-      "보고서에서 처음으로 '건강지수(Health Index)'를 도입해 현재 행동이 지속가능성의 한계를 넘는다고 경고한다."
+      "추가 발사가 전혀 없어도 파쇄가 자연 재진입보다 빠르게 파편을 더하므로 파편 수는 계속 증가한다는 '과학적 합의'를 소개한다."
     ],
     "quotes": [
-      {"orig": "Even without any additional launches, the number of space debris would keep growing, because fragmentation events add new debris objects faster than debris can naturally re-enter the atmosphere.", "ko": "추가 발사가 전혀 없더라도 우주 쓰레기의 수는 계속 늘어날 것이다. 파쇄 사건이 새 파편을 더하는 속도가 파편이 자연적으로 대기에 재진입하는 속도보다 빠르기 때문이다.", "loc": "Key 2025 takeaways"},
-      {"orig": "ESA’s debris modelling tool MASTER shows that in the low-Earth orbit range of around 550 km altitude there is now the same order of magnitude of debris objects posing a threat as there are active satellites.", "ko": "ESA의 파편 모델링 도구 MASTER는 고도 약 550 km의 저궤도 영역에서 위협이 되는 파편 물체의 수가 이제 운용 위성 수와 같은 자릿수에 이르렀음을 보여 준다.", "loc": "Low-Earth orbit gets more crowded"}
+      {
+        "orig": "Even without any additional launches, the number of space debris would keep growing, because fragmentation events add new debris objects faster than debris can naturally re-enter the atmosphere.",
+        "ko": "추가 발사가 전혀 없더라도 우주 쓰레기의 수는 계속 늘어날 것이다. 파쇄 사건이 새 파편을 더하는 속도가 파편이 자연적으로 대기에 재진입하는 속도보다 빠르기 때문이다.",
+        "loc": "Key 2025 takeaways"
+      }
     ]
   },
   "esa_ser2026": {
@@ -32,12 +33,14 @@
       "재진입 파편의 지상 인명 피해 위험을 새 지표로 추가했으며, 교통량 증가로 그 위험이 커졌다고 보고한다.",
       "10 cm 이상 물체의 표준 장기 진화 예측에서 물체 수와 충돌 수가 '폭주' 양상을 보이며, 예측 기간을 200년에서 100년으로 줄였음에도 전년보다 수치가 높다.",
       "건강지수가 1년 사이 약 4에서 약 50으로 뛰어, 현재 활동의 장기 영향이 한 자릿수(10배) 악화되었다고 밝힌다.",
-      "발사가 없어도 충돌 연쇄로 파편이 늘어나는 케슬러 증후군을 최대의 장기 위협으로 꼽는다.",
-      "예방(우주교통관리, 임무 후 폐기, 제로 데브리)만으로는 부족하며 능동 제거가 해법의 일부가 되어야 한다고 결론짓는다."
+      "발사가 없어도 충돌 연쇄로 파편이 늘어나는 케슬러 증후군을 최대의 장기 위협으로 꼽는다."
     ],
     "quotes": [
-      {"orig": "The incredibly large jump of the Index from about 4 to 50 in just one year means that the already beyond sustainable effects of our space activities has worsened an entire order of magnitude within the space of just one year.", "ko": "지수가 불과 1년 만에 약 4에서 50으로 엄청나게 뛰었다는 것은, 이미 지속가능한 수준을 넘어선 우리 우주 활동의 영향이 단 1년 사이에 한 자릿수만큼 더 나빠졌다는 뜻이다.", "loc": "Health Index: long-term effects worsen 10x"},
-      {"orig": "In fact, the prediction horizon has been reduced from 200 to 100 years into the future and still has much higher numbers than just one year ago.", "ko": "실제로 예측 기간을 미래 200년에서 100년으로 줄였는데도, 수치는 불과 1년 전보다 훨씬 높다.", "loc": "Number of objects will skyrocket"}
+      {
+        "orig": "The incredibly large jump of the Index from about 4 to 50 in just one year means that the already beyond sustainable effects of our space activities has worsened an entire order of magnitude within the space of just one year.",
+        "ko": "지수가 불과 1년 만에 약 4에서 50으로 엄청나게 뛰었다는 것은, 이미 지속가능한 수준을 넘어선 우리 우주 활동의 영향이 단 1년 사이에 한 자릿수만큼 더 나빠졌다는 뜻이다.",
+        "loc": "Health Index: long-term effects worsen 10x"
+      }
     ]
   },
   "esa_hi2025": {
@@ -52,12 +55,14 @@
       "기준선은 대형 컨스텔레이션 이전인 2014년 IADC 가이드라인 준수를 가정한 200년 후의 '건강한' 환경이다.",
       "2014년 시점의 전망도 이미 바람직한 최소 수준보다 3배 위험했고, 현재는 4배로 올랐다고 밝힌다.",
       "지수는 가전제품 에너지 효율 등급처럼 임무별 지속가능성 등급, 인허가·규제·보험 기준으로 쓰일 수 있다고 제안한다.",
-      "ESA는 이 모델을 이용해 '제로 데브리' 접근의 정책 대안을 정량적으로 평가했다고 설명한다.",
-      "문제가 200년 뒤에 나타나더라도 오늘의 물체 하나하나가 누적 위험을 키우므로 지금 행동해야 한다고 강조한다."
+      "ESA는 이 모델을 이용해 '제로 데브리' 접근의 정책 대안을 정량적으로 평가했다고 설명한다."
     ],
     "quotes": [
-      {"orig": "A value of 1 represents the proposed threshold for long-term sustainability.", "ko": "값 1은 장기 지속가능성을 위한 제안 임계값을 나타낸다.", "loc": "Our current score"},
-      {"orig": "We are now at Health Index level 4, far beyond the sustainability threshold.", "ko": "우리는 지금 건강지수 4 수준으로, 지속가능성 임계값을 훨씬 넘어서 있다.", "loc": "Our current score"}
+      {
+        "orig": "A value of 1 represents the proposed threshold for long-term sustainability.",
+        "ko": "값 1은 장기 지속가능성을 위한 제안 임계값을 나타낸다.",
+        "loc": "Our current score"
+      }
     ]
   },
   "esa_about": {
@@ -72,11 +77,14 @@
       "대기 항력과 일월 섭동 같은 자연 정화와 발생이 균형을 이루어 고도·위도에 따른 공간밀도가 형성된다고 설명한다.",
       "최대 밀도는 고도 800~1,000 km와 1,400 km 부근에 있다고 한다(대형 컨스텔레이션 이전 기준).",
       "물체 수가 두 배가 되면 충돌 위험은 약 네 배가 된다고 설명한다.",
-      "'평소대로(business-as-usual)' 시나리오에서는 수십 년 안에 충돌이 폭발을 제치고 주된 파편 발생원이 된다고 전망한다.",
-      "결국 충돌 파편끼리 충돌하는 자기유지적 과정, 즉 케슬러 증후군을 국제적 경감·제거 조치로 막아야 한다고 결론짓는다."
+      "'평소대로(business-as-usual)' 시나리오에서는 수십 년 안에 충돌이 폭발을 제치고 주된 파편 발생원이 된다고 전망한다."
     ],
     "quotes": [
-      {"orig": "As a consequence of the rising debris object count, the probability for catastrophic collisions will also grow progressively; doubling the number of objects will increase the collision risk by approximately four times.", "ko": "파편 수가 늘어나면 파국적 충돌의 확률도 점점 커진다. 물체 수가 두 배가 되면 충돌 위험은 약 네 배로 늘어난다.", "loc": "Forecast if 'business as usual'"}
+      {
+        "orig": "As a consequence of the rising debris object count, the probability for catastrophic collisions will also grow progressively; doubling the number of objects will increase the collision risk by approximately four times.",
+        "ko": "파편 수가 늘어나면 파국적 충돌의 확률도 점점 커진다. 물체 수가 두 배가 되면 충돌 위험은 약 네 배로 늘어난다.",
+        "loc": "Forecast if 'business as usual'"
+      }
     ]
   },
   "manis2022tp": {
@@ -91,29 +99,14 @@
       "공간밀도 계산에는 근지점 인수와 승교점이 무작위라고 가정하는 수정 케슬러 밀도함수를 쓴다.",
       "비정지궤도 물체는 이심률 74개, 경사각 240개, 근지점 고도 287개 구간으로 나누며 LEO 고도 구간 폭은 33.3 km이다.",
       "레이더(HUSIR, Goldstone), 우주왕복선 창·방열판 충돌흔, 광학(MODEST), 미국 카탈로그 등 자료원별 적용 크기와 기간을 정리한다.",
-      "1 mm 이상의 기준 모집단은 LEGEND로 생성한 뒤 레이더 자료로 척도를 맞추는 방식으로 만든다.",
-      "ESA의 MASTER, 러시아의 SDPA 등 유사한 공학 모델이 있음을 언급한다."
+      "1 mm 이상의 기준 모집단은 LEGEND로 생성한 뒤 레이더 자료로 척도를 맞추는 방식으로 만든다."
     ],
     "quotes": [
-      {"orig": "The core capability of the ORDEM program is to compute fluxes.", "ko": "ORDEM 프로그램의 핵심 기능은 플럭스를 계산하는 것이다.", "loc": "§1.3, p. 3"}
-    ]
-  },
-  "odqn26_ordem32": {
-    "short": "NASA ODPO (2022a), ODQN 26-1: ORDEM 3.2 공개",
-    "cite": "NASA Orbital Debris Program Office. \"Orbital Debris Engineering Model 3.2 Release.\" Orbital Debris Quarterly News 26(1), p. 5, March 2022.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv26i1.pdf",
-    "summary": [
-      "NASA ODPO가 ORDEM 3.2를 공개했음을 알리는 단신이다.",
-      "ORDEM 3.2는 ORDEM 3.1과 같은 모델 틀을 쓰되, 2021년 11월 15일 코스모스 1408 위성요격(ASAT) 시험 파편을 추가했다.",
-      "이 파편은 펑윈-1C 시험과 이리듐 33–코스모스 2251 충돌 파편처럼 '특수 모집단'으로 더해졌다.",
-      "NASA 표준 위성 파쇄 모델로 만든 초기 파편 구름을 Haystack(HUSIR), Goldstone, Space Fence 레이더 자료 및 미국 카탈로그와 비교했다.",
-      "초기 모델 구름이 특수 레이더 자료와 잘 맞아 수·면적질량비·속도 증분의 추가 조정이 필요 없었다고 보고한다.",
-      "모델 파편 구름은 전파되어 2022년부터 각 연도의 ORDEM 모집단에 더해졌다.",
-      "ORDEM은 자료 기반 모델로서 새 자료나 대형 파쇄가 생기면 주기적으로 갱신된다고 밝힌다.",
-      "ORDEM 3.2는 NASA 소프트웨어 카탈로그(MSC-25457-1)에서 받을 수 있다."
-    ],
-    "quotes": [
-      {"orig": "ORDEM 3.2 represents the current best estimate of the dynamic orbital debris environment.", "ko": "ORDEM 3.2는 동적인 궤도 파편 환경에 대한 현재의 최선 추정치이다.", "loc": "p. 5"}
+      {
+        "orig": "The core capability of the ORDEM program is to compute fluxes.",
+        "ko": "ORDEM 프로그램의 핵심 기능은 플럭스를 계산하는 것이다.",
+        "loc": "§1.3, p. 3"
+      }
     ]
   },
   "manis2022odqn": {
@@ -131,8 +124,11 @@
       "허블 궤도(560×580 km, 28.5°)에서는 증가가 1~1.5배로 작고 5년 안에 무시할 수준이 된다."
     ],
     "quotes": [
-      {"orig": "One design feature of ORDEM is that the flux is averaged over each calendar year.", "ko": "ORDEM의 설계상 특징 하나는 플럭스를 역년(曆年) 단위로 평균한다는 점이다.", "loc": "p. 2"},
-      {"orig": "Clearly, the primary contribution of flux increase due to the Cosmos 1408 fragments is in the 2 mm to 20 cm size range.", "ko": "코스모스 1408 파편으로 인한 플럭스 증가는 분명히 주로 2 mm에서 20 cm 크기 범위에서 나타난다.", "loc": "p. 3"}
+      {
+        "orig": "One design feature of ORDEM is that the flux is averaged over each calendar year.",
+        "ko": "ORDEM의 설계상 특징 하나는 플럭스를 역년(曆年) 단위로 평균한다는 점이다.",
+        "loc": "p. 2"
+      }
     ]
   },
   "odqn28_award": {
@@ -150,7 +146,11 @@
       "ORDEM은 존슨우주센터에서 두 번째로 많이 요청되는 소프트웨어이며 웹 애플리케이션으로도 제공된다."
     ],
     "quotes": [
-      {"orig": "The first computer-based version of ORDEM was released in 1996 as ORDEM96 and pioneered the use of debris population ensembles characterized by altitude, eccentricity, inclination, and size.", "ko": "ORDEM의 첫 컴퓨터판은 1996년 ORDEM96으로 공개되었으며, 고도·이심률·경사각·크기로 특징지은 파편 모집단 묶음의 사용을 개척했다.", "loc": "p. 2"}
+      {
+        "orig": "The first computer-based version of ORDEM was released in 1996 as ORDEM96 and pioneered the use of debris population ensembles characterized by altitude, eccentricity, inclination, and size.",
+        "ko": "ORDEM의 첫 컴퓨터판은 1996년 ORDEM96으로 공개되었으며, 고도·이심률·경사각·크기로 특징지은 파편 모집단 묶음의 사용을 개척했다.",
+        "loc": "p. 2"
+      }
     ]
   },
   "odqn29_ordem4": {
@@ -166,7 +166,11 @@
       "2026년 12월 현재 ODPO 웹사이트에 공개된 최신 배포판은 ORDEM 3.2이다."
     ],
     "quotes": [
-      {"orig": "This paper will describe the development and status of the newest ORDEM model, ORDEM 4.0.", "ko": "이 논문은 최신 ORDEM 모델인 ORDEM 4.0의 개발과 현황을 설명한다.", "loc": "p. 7"}
+      {
+        "orig": "This paper will describe the development and status of the newest ORDEM model, ORDEM 4.0.",
+        "ko": "이 논문은 최신 ORDEM 모델인 ORDEM 4.0의 개발과 현황을 설명한다.",
+        "loc": "p. 7"
+      }
     ]
   },
   "odpo_web": {
@@ -181,11 +185,14 @@
       "LEGEND는 고도 200~50,000 km를 다루는 3차원 파편 진화 모델로, ODPO의 장기 환경 예측 주력 모델이다.",
       "LEGEND는 역사 재현(1957년~현재)과 미래 예측 부분으로 구성되며 최소 크기는 1 mm까지 내려간다.",
       "궤도 전파에는 PROP3D와 GEOPROP, 파쇄에는 NASA 표준 파쇄 모델을 쓴다.",
-      "미래 충돌은 승교점·근지점 인수에 관한 가정 없이 3차원 공간에서 확률을 평가하는 모델로 추정한다.",
-      "통상 예측 기간은 200년이며, 불확실성 때문에 100회 이상의 몬테카를로 실행 평균으로 결론을 낸다."
+      "미래 충돌은 승교점·근지점 인수에 관한 가정 없이 3차원 공간에서 확률을 평가하는 모델로 추정한다."
     ],
     "quotes": [
-      {"orig": "The typical projection period in LEGEND is 200 years.", "ko": "LEGEND의 통상적인 예측 기간은 200년이다.", "loc": "LEGEND 페이지"}
+      {
+        "orig": "The typical projection period in LEGEND is 200 years.",
+        "ko": "LEGEND의 통상적인 예측 기간은 200년이다.",
+        "loc": "LEGEND 페이지"
+      }
     ]
   },
   "horstmann2021": {
@@ -200,13 +207,14 @@
       "ORDEM 3.1은 LEGEND로 만든 기준 모집단을 HUSIR 레이더, 우주왕복선 충돌흔 등 관측 자료로 척도 조정하는 자료 기반 모델이다.",
       "ORDEM은 출력 플럭스를 저·중·고밀도, NaK, intact의 다섯 재료 범주로 나눈다.",
       "태양동기궤도(800 km) 비교에서 1 m에서는 두 모델이 거의 같고, 1 cm에서는 MASTER-8 플럭스가 2.3배 높다.",
-      "1 mm 근처와 서브밀리미터 영역에서는 차이가 커져 ORDEM 3.1이 최대 두 자릿수 이상 높게 나온다.",
-      "자료가 충분한 크기·궤도에서는 두 모델이 잘 일치하고, 자료가 부족한 영역에서 차이가 커진다는 것이 결론이다.",
-      "따라서 모델 간 차이는 추가 관측이 필요한 영역을 알려 주는 신호로 해석된다."
+      "1 mm 근처와 서브밀리미터 영역에서는 차이가 커져 ORDEM 3.1이 최대 두 자릿수 이상 높게 나온다."
     ],
     "quotes": [
-      {"orig": "At 1 cm, a critical diameter threshold for collision risk estimations, MASTER-8 indicates a flux which is higher by a factor of 2.3.", "ko": "충돌 위험 평가의 핵심 지름 기준인 1 cm에서 MASTER-8은 2.3배 높은 플럭스를 나타낸다.", "loc": "§4"},
-      {"orig": "Of note, the agreement between the models is best where there is good data on the orbital debris environment", "ko": "주목할 점은, 궤도 파편 환경에 관한 좋은 자료가 있는 곳에서 두 모델의 일치가 가장 좋다는 것이다.", "loc": "§5"}
+      {
+        "orig": "At 1 cm, a critical diameter threshold for collision risk estimations, MASTER-8 indicates a flux which is higher by a factor of 2.3.",
+        "ko": "충돌 위험 평가의 핵심 지름 기준인 1 cm에서 MASTER-8은 2.3배 높은 플럭스를 나타낸다.",
+        "loc": "§4"
+      }
     ]
   },
   "kessler1978": {
@@ -221,11 +229,14 @@
       "지구 궤도 파편대의 플럭스가 자연 유성체 플럭스를 넘어 미래 우주선 설계에 영향을 줄 수 있다고 경고한다.",
       "수학적 모델로 파편대 형성 속도를 예측했으며, 조건에 따라 20세기 안에 형성이 시작될 수 있다고 보았다.",
       "관측되지 않은 폭발 파편이 이미 많다면 그 시점은 더 앞당겨진다고 지적한다.",
-      "발사 제약과 운용 절차를 일찍 도입하면 파편대 형성을 크게 늦출 수 있다고 결론짓는다.",
-      "오늘날 '케슬러 증후군'으로 불리는 개념의 출발점이다."
+      "발사 제약과 운용 절차를 일찍 도입하면 파편대 형성을 크게 늦출 수 있다고 결론짓는다."
     ],
     "quotes": [
-      {"orig": "Satellite collisions would produce orbiting fragments, each of which would increase the probability of further collisions, leading to the growth of a belt of debris around the earth.", "ko": "위성 충돌은 궤도를 도는 파편을 만들고, 그 파편 각각이 추가 충돌 확률을 높여 결국 지구 둘레에 파편대가 자라나게 될 것이다.", "loc": "Abstract (NTRS)"}
+      {
+        "orig": "Satellite collisions would produce orbiting fragments, each of which would increase the probability of further collisions, leading to the growth of a belt of debris around the earth.",
+        "ko": "위성 충돌은 궤도를 도는 파편을 만들고, 그 파편 각각이 추가 충돌 확률을 높여 결국 지구 둘레에 파편대가 자라나게 될 것이다.",
+        "loc": "Abstract (NTRS)"
+      }
     ]
   },
   "kessler1991": {
@@ -243,7 +254,11 @@
       "이후 Liou & Johnson(2006) 등은 이 '임계 공간밀도' 개념을 LEGEND 결과 해석의 틀로 사용했다."
     ],
     "quotes": [
-      {"orig": "The data that already exist is sufficient to show that cascading collisions will control the future debris environment with no, or very minor increases in the current low-earth-orbit population.", "ko": "이미 존재하는 자료만으로도, 현재 저궤도 물체 수가 전혀 늘지 않거나 아주 조금만 늘어도 연쇄 충돌이 미래 파편 환경을 지배하게 될 것임을 보이기에 충분하다.", "loc": "Abstract (NTRS)"}
+      {
+        "orig": "The data that already exist is sufficient to show that cascading collisions will control the future debris environment with no, or very minor increases in the current low-earth-orbit population.",
+        "ko": "이미 존재하는 자료만으로도, 현재 저궤도 물체 수가 전혀 늘지 않거나 아주 조금만 늘어도 연쇄 충돌이 미래 파편 환경을 지배하게 될 것임을 보이기에 충분하다.",
+        "loc": "Abstract (NTRS)"
+      }
     ]
   },
   "liou2006science": {
@@ -258,12 +273,14 @@
       "50회 몬테카를로 실행 평균으로 향후 200년간 18.2회(파국적 10.8회, 비파국적 7.4회)의 충돌이 예상되었다.",
       "파국적 충돌의 약 60%가 고도 900~1,000 km에서 일어나며, 이 영역의 10 cm 이상 물체는 200년에 3배 이상 늘어 충돌 확률이 10배가 된다.",
       "현재 LEO 파편 모집단이 이미 불안정해 충돌이 주된 파편 생성 메커니즘이 되는 지점에 이르렀다고 답한다.",
-      "임무 후 폐기(25년 규칙)는 성장을 늦추지만 억제하기에는 불충분하며, 대형 물체 제거(환경 복원)만이 해법이라고 주장한다.",
-      "당시 제안된 제거 기술 중 기술적·경제적으로 실현 가능한 것은 없어 새로운 기술 개발이 필요하다고 결론짓는다."
+      "임무 후 폐기(25년 규칙)는 성장을 늦추지만 억제하기에는 불충분하며, 대형 물체 제거(환경 복원)만이 해법이라고 주장한다."
     ],
     "quotes": [
-      {"orig": "In particular, we show in this paper that even if launch operations were to cease today, the population of space debris would continue to grow.", "ko": "특히 이 논문에서 우리는 오늘 당장 발사가 중단되더라도 우주 쓰레기 모집단이 계속 증가할 것임을 보인다.", "loc": "NTRS 저자 원고, p. 2"},
-      {"orig": "About 60% of all catastrophic collisions occur between 900 and 1000 km altitudes, leading to a major population increase in the same region.", "ko": "전체 파국적 충돌의 약 60%가 고도 900~1,000 km 사이에서 일어나며, 이 영역의 큰 모집단 증가로 이어진다.", "loc": "NTRS 저자 원고, p. 4"}
+      {
+        "orig": "In particular, we show in this paper that even if launch operations were to cease today, the population of space debris would continue to grow.",
+        "ko": "특히 이 논문에서 우리는 오늘 당장 발사가 중단되더라도 우주 쓰레기 모집단이 계속 증가할 것임을 보인다.",
+        "loc": "NTRS 저자 원고, p. 2"
+      }
     ]
   },
   "liou2008asr": {
@@ -278,31 +295,14 @@
       "부트스트랩 분석으로 100회 실행 평균의 표준오차가 100년 예측 끝에서 1% 정도 이하임을 보였다.",
       "200년간 평균 17.1회 충돌(파국적 10.3회, 비파국적 6.8회)이 예상되며, 파국적 충돌 빈도는 연 5.2%이다.",
       "파국적 충돌은 충돌 운동에너지 대 표적 질량비가 40 J/g을 넘을 때로 정의된다.",
-      "150회 실행 중 약 15%는 200년 뒤 모집단이 줄고 약 85%는 늘어나, 개별 실행의 결과 분포를 보여 준다.",
-      "14 km/s 부근에 몰린 충돌 속도는 경사각 83°와 99° 무리의 거의 정면충돌에서 온다고 분석한다.",
-      "Kessler(1991)가 개척한 '임계 밀도' 개념을 배경으로 설명한다."
+      "150회 실행 중 약 15%는 200년 뒤 모집단이 줄고 약 85%는 늘어나, 개별 실행의 결과 분포를 보여 준다."
     ],
     "quotes": [
-      {"orig": "The concept of \"critical density\" was pioneered by Kessler (1991) to characterize this uncontrollable population growth.", "ko": "'임계 밀도' 개념은 이러한 통제 불능의 모집단 증가를 특징짓기 위해 Kessler(1991)가 개척했다.", "loc": "COSPAR 원고 p. 2"},
-      {"orig": "Collectively, 23 out of the 150 MC runs (~15%) predict a population decrease in 200 years while the remaining 127 runs (~85%) predict a population growth in 200 years even without new launches.", "ko": "종합하면 150회 몬테카를로 실행 가운데 23회(약 15%)는 200년 뒤 모집단 감소를, 나머지 127회(약 85%)는 새 발사가 없는데도 모집단 증가를 예측한다.", "loc": "COSPAR 원고 p. 4"}
-    ]
-  },
-  "odqn10_2": {
-    "short": "NASA ODPO (2006), ODQN 10-2: 현재 파편 모집단의 불안정성",
-    "cite": "NASA Orbital Debris Program Office. \"Instability of the Current Orbital Debris Population.\" Orbital Debris Quarterly News 10(2), pp. 1–2, April 2006.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv10i2.pdf",
-    "summary": [
-      "Liou & Johnson(2006)의 Science 논문을 ODPO 소식지에서 소개한 기사이다.",
-      "당시 미국 감시망이 추적하는 물체는 9,000개 이상, 총질량은 500만 kg 이상이었다.",
-      "1991~2001년의 여러 연구가 LEO 일부 고도에서 모집단이 불안정해질 것을 이미 시사했다고 정리한다.",
-      "2005년 1월 1일 이후 발사가 없다는 가정은 현실적이지 않지만 '최선의 경우'를 보여 준다고 설명한다.",
-      "1면 그림은 10 cm 이상 LEO 유효 물체 수를 intact·임무관련 파편, 폭발 파편, 충돌 파편으로 나누어 2204년까지 보여 준다.",
-      "유효 물체 수는 한 궤도 주기 중 고도 200~2,000 km에 머무는 시간 비율로 정의된다.",
-      "가장 활발한 영역은 고도 900~1,000 km로, 이 '적색 구역'의 모집단은 200년간 약 3배가 되고 충돌 확률은 10배가 된다.",
-      "실제 미래는 발사가 계속되므로 이 연구보다 나쁠 것이며, 능동 제거를 고려해야 한다고 결론짓는다."
-    ],
-    "quotes": [
-      {"orig": "Collisions will take over as the dominant debris generation mechanism, and the debris generated will feed back to the environment and induce more collisions.", "ko": "충돌이 주된 파편 생성 메커니즘의 자리를 차지하고, 생성된 파편이 환경에 되먹임되어 더 많은 충돌을 유발할 것이다.", "loc": "p. 1"}
+      {
+        "orig": "The concept of \"critical density\" was pioneered by Kessler (1991) to characterize this uncontrollable population growth.",
+        "ko": "'임계 밀도' 개념은 이러한 통제 불능의 모집단 증가를 특징짓기 위해 Kessler(1991)가 개척했다.",
+        "loc": "COSPAR 원고 p. 2"
+      }
     ]
   },
   "odqn14_1": {
@@ -320,7 +320,11 @@
       "예상 충돌의 약 50%가 파국적 충돌이며, 2050년 이후의 충돌 활동은 폐기 이행 수준과 능동 제거 여부에 달려 있다."
     ],
     "quotes": [
-      {"orig": "This means about 8 or 9 collisions among the cataloged objects are expected in the next 40 years (about one every 5 years).", "ko": "이는 향후 40년 동안 목록 물체 사이에 약 8~9회(약 5년에 한 번)의 충돌이 예상된다는 뜻이다.", "loc": "p. 8"}
+      {
+        "orig": "This means about 8 or 9 collisions among the cataloged objects are expected in the next 40 years (about one every 5 years).",
+        "ko": "이는 향후 40년 동안 목록 물체 사이에 약 8~9회(약 5년에 한 번)의 충돌이 예상된다는 뜻이다.",
+        "loc": "p. 8"
+      }
     ]
   },
   "odqn12_4": {
@@ -335,42 +339,14 @@
       "각 시나리오는 100회 몬테카를로 실행 평균으로 비교했다.",
       "폐기 조치만으로는 200년 동안 모집단이 약 75% 늘어난다.",
       "2020년부터 연 2개를 제거하면 그 증가를 절반으로 줄일 수 있다.",
-      "연 5개를 제거하면 미래 LEO 환경을 안정시킬 수 있고, 더 많이 제거하면 현재보다 줄일 수도 있다.",
-      "비용 분석, 정책·지침, 재원, 법적 책임 문제가 남은 과제로 제시된다."
+      "연 5개를 제거하면 미래 LEO 환경을 안정시킬 수 있고, 더 많이 제거하면 현재보다 줄일 수도 있다."
     ],
     "quotes": [
-      {"orig": "The bottom curve indicates that the future LEO environment could be stabilized with a removal rate of five objects per year.", "ko": "맨 아래 곡선은 연간 5개의 제거율로 미래 LEO 환경을 안정시킬 수 있음을 보여 준다.", "loc": "p. 6"}
-    ]
-  },
-  "liou2009acta": {
-    "short": "Liou & Johnson (2009), Acta Astronautica",
-    "cite": "Liou, J.-C. & Johnson, N. L. \"A sensitivity study of the effectiveness of active debris removal in LEO.\" Acta Astronautica, 2009. doi:10.1016/j.actaastro.2008.07.009",
-    "url": "https://doi.org/10.1016/j.actaastro.2008.07.009",
-    "summary": [
-      "LEGEND를 사용해 능동 제거의 효과가 제거 대상 선정 기준과 제거율에 얼마나 민감한지 분석한 논문이다(원문 미확인, ODQN 12-4의 소개에 근거).",
-      "연구는 NASA ODPO에서 2006년 말 시작되었으며, 비경감(business-as-usual) 시나리오를 비교 기준으로 사용했다.",
-      "핵심 결론은 각 물체의 질량과 충돌 확률의 곱이 탁월한 제거 대상 선정 기준이라는 것이다.",
-      "이 기준에 따라 제거하면 핵심 경사각·고도 영역의 물체가 주로 선정되고, 비경감 대비 LEO 모집단 성장이 크게 줄어든다.",
-      "후속 연구(ODQN 12-4)는 이 기준을 25년 규칙 90% 준수 환경에 적용해 연 5개 제거로 안정화가 가능함을 보였다.",
-      "이 계열의 연구는 이후 각국의 '연 5~10개 제거' 논의의 출발점이 되었다(제11장 참조)."
-    ]
-  },
-  "liou2010adr": {
-    "short": "Liou (2010), 능동 제거—21세기의 공학적 도전",
-    "cite": "Liou, J.-C. \"Active Debris Removal – a Grand Engineering Challenge for the Twenty-First Century.\" NASA ODPO, 2010. (NTRS 20100036689)",
-    "url": "https://ntrs.nasa.gov/citations/20100036689",
-    "summary": [
-      "LEGEND 연구 결과를 바탕으로 능동 파편 제거를 21세기의 '대공학 과제'로 제시한 발표 초록이다.",
-      "2009년 이리듐 33–코스모스 2251 충돌이 진행 중인 충돌 연쇄(케슬러 증후군)의 가능성을 부각했다고 지적한다.",
-      "2006년 NASA 분석은 발사가 없어도 LEO 파편이 향후 200년간 계속 늘어날 지점에 이미 이르렀음을 보였다.",
-      "25년 규칙 같은 경감 조치는 도움이 되지만 성장을 멈추기에는 불충분하다고 정리한다.",
-      "2010년 미국 국가우주정책이 NASA와 국방부에 궤도 파편 경감·제거 기술 연구를 지시했음을 인용한다.",
-      "2009년 ODPO 연구에 따르면 향후 200년간 LEO 파편을 일정하게 유지하려면 연간 약 5개의 능동 제거가 필요하다.",
-      "제거 대상은 질량과 충돌 확률의 곱이 큰 물체로, 대부분 1톤에서 8톤 이상의 사용 후 상단이며 약 10개의 경사각 대역에 몰려 있다.",
-      "발사, 랑데부, 정밀 추적, 텀블링 안정화, 포획, 궤도 이탈까지의 전 과정을 비용 효율적으로 해내는 것이 과제라고 강조한다."
-    ],
-    "quotes": [
-      {"orig": "A 2009 modeling study by the NASA Orbital Debris Program Office has shown that, in order to maintain the LEO debris population at a constant level for the next 200 years, an active debris removal of about five objects per year is needed.", "ko": "NASA 궤도파편프로그램사무소의 2009년 모델링 연구는 향후 200년간 LEO 파편 모집단을 일정 수준으로 유지하려면 연간 약 5개 물체의 능동 제거가 필요함을 보였다.", "loc": "p. 1"}
+      {
+        "orig": "The bottom curve indicates that the future LEO environment could be stabilized with a removal rate of five objects per year.",
+        "ko": "맨 아래 곡선은 연간 5개의 제거율로 미래 LEO 환경을 안정시킬 수 있음을 보여 준다.",
+        "loc": "p. 6"
+      }
     ]
   },
   "iadc2013": {
@@ -385,12 +361,14 @@
       "초기 조건은 ESA MASTER가 제공한 2009년 10 cm 이상 환경이며, 미래 교통은 2001~2009년 발사의 반복으로 가정했다.",
       "파국적 충돌은 충돌체 운동에너지 대 표적 질량비 40 J/g 이상으로 정의하고, 임무 후 폐기 준수율은 90%로 가정했다.",
       "여섯 모델 모두 90% 준수에도 10 cm 이상 모집단이 꾸준히 늘어나는 결과를 보였다.",
-      "파국적 충돌은 5년에 1회에서 9년에 1회 꼴로 일어나며, 대부분 고도 800 km와 1,000 km 부근에서 발생했다.",
-      "모집단 증가는 주로 고도 800 km 이상에서 나타나는데, 그 아래에서는 대기 항력이 축적을 제한하기 때문이다."
+      "파국적 충돌은 5년에 1회에서 9년에 1회 꼴로 일어나며, 대부분 고도 800 km와 1,000 km 부근에서 발생했다."
     ],
     "quotes": [
-      {"orig": "All six member models revealed a steady increase in the 10 cm and greater population, despite an assumed global PMD level of 90%.", "ko": "여섯 회원 모델 모두, 전 지구적 임무 후 폐기(PMD) 수준을 90%로 가정했는데도 10 cm 이상 모집단이 꾸준히 증가함을 보였다.", "loc": "slide 6"},
-      {"orig": "The rate of catastrophic collisions varied from 1 every 5 years to 1 every 9 years.", "ko": "파국적 충돌의 빈도는 5년에 1회에서 9년에 1회 사이였다.", "loc": "slide 13"}
+      {
+        "orig": "All six member models revealed a steady increase in the 10 cm and greater population, despite an assumed global PMD level of 90%.",
+        "ko": "여섯 회원 모델 모두, 전 지구적 임무 후 폐기(PMD) 수준을 90%로 가정했는데도 10 cm 이상 모집단이 꾸준히 증가함을 보였다.",
+        "loc": "slide 6"
+      }
     ]
   },
   "odqn17_2": {
@@ -405,11 +383,14 @@
       "미래 폭발은 허용하지 않고 25년 규칙을 90% 성공률로 적용했다.",
       "각 기관은 태양 활동 예측, 궤도 전파, 충돌 확률, 파쇄 모델에 자기 최선의 모델을 썼고, 200년 동안 총 725회의 몬테카를로 실행을 수행했다.",
       "연구는 2009년 시작해 2012년 완료되었다.",
-      "여섯 모델의 결과는 일관되어, 90% 준수에도 200년 동안 LEO 파편이 평균 약 30% 늘었다.",
-      "능동 제거 같은 복원 조치를 고려해야 한다고 결론짓는다."
+      "여섯 모델의 결과는 일관되어, 90% 준수에도 200년 동안 LEO 파편이 평균 약 30% 늘었다."
     ],
     "quotes": [
-      {"orig": "Results from the six different models were consistent – even with a 90% compliance of the commonly-adopted mitigation measures, the simulated LEO debris population increased by an average of approximately 30% in the next 200 years.", "ko": "여섯 개 모델의 결과는 일관되었다. 널리 채택된 경감 조치를 90% 준수하더라도, 모의된 LEO 파편 모집단은 향후 200년 동안 평균 약 30% 증가했다.", "loc": "p. 8"}
+      {
+        "orig": "Results from the six different models were consistent – even with a 90% compliance of the commonly-adopted mitigation measures, the simulated LEO debris population increased by an average of approximately 30% in the next 200 years.",
+        "ko": "여섯 개 모델의 결과는 일관되었다. 널리 채택된 경감 조치를 90% 준수하더라도, 모의된 LEO 파편 모집단은 향후 200년 동안 평균 약 30% 증가했다.",
+        "loc": "p. 8"
+      }
     ]
   },
   "odqn22_3": {
@@ -424,11 +405,14 @@
       "25년 규칙을 90% 이행하면 증가가 약 110%의 선형 증가로 줄고, 폭발까지 없애면 40%로 줄어든다.",
       "200년간 파국적 충돌 수는 비경감 61회, 90% 폐기 27회, 폭발까지 제거 시 21회이다.",
       "고도 1,000~1,325 km에 8,300기의 LC가 운용되는 경우, LC 폐기 성공률 90%면 배경 대비 약 290% 추가 증가와 200년간 260회의 파국적 충돌이 생긴다.",
-      "LC 폐기 성공률이 95%면 파국적 충돌은 90회(약 2.2년에 1회)로 줄어, 폐기 신뢰도가 핵심임을 보인다.",
-      "파국적 충돌은 충돌 운동에너지 대 표적 질량비가 40 J/g을 넘을 때로 정의한다."
+      "LC 폐기 성공률이 95%면 파국적 충돌은 90회(약 2.2년에 1회)로 줄어, 폐기 신뢰도가 핵심임을 보인다."
     ],
     "quotes": [
-      {"orig": "The non-linear increase is also an indication of the collision feedback effect in the environment.", "ko": "이 비선형 증가는 환경 내 충돌 되먹임 효과의 징후이기도 하다.", "loc": "p. 4"}
+      {
+        "orig": "The non-linear increase is also an indication of the collision feedback effect in the environment.",
+        "ko": "이 비선형 증가는 환경 내 충돌 되먹임 효과의 징후이기도 하다.",
+        "loc": "p. 4"
+      }
     ]
   },
   "odqn24_1": {
@@ -443,11 +427,14 @@
       "25년 규칙을 전 지구적으로 90% 준수하면 증가가 약 110%로 줄고, 100년·50년 규칙은 각각 +160%, +130%이다.",
       "5년 규칙으로 줄여도 추가 감소는 약 10%에 그쳐 통계적으로 유의한 이득이 아니라고 평가한다.",
       "25년에서 5년으로 수명을 줄이면 연료 요구가 비선형적으로 급증하므로 25년 규칙이 비용과 편익의 좋은 균형이라고 본다.",
-      "LEO의 가장 큰 문제는 25년 규칙의 낮은 준수율(50% 미만)이며, 미래 성장은 규칙 기간보다 준수 수준에 더 민감하다고 강조한다.",
-      "90% 폐기 신뢰도는 필요하고 달성 가능하며 능동 제거보다 비용 효율적이라고 결론짓는다."
+      "LEO의 가장 큰 문제는 25년 규칙의 낮은 준수율(50% 미만)이며, 미래 성장은 규칙 기간보다 준수 수준에 더 민감하다고 강조한다."
     ],
     "quotes": [
-      {"orig": "A 90% global compliance with the 25-year rule could reduce the LEO debris population growth to approximately 110% over the next 200 years.", "ko": "25년 규칙을 전 지구적으로 90% 준수하면 향후 200년간 LEO 파편 모집단의 증가를 약 110%로 줄일 수 있다.", "loc": "p. 5"}
+      {
+        "orig": "A 90% global compliance with the 25-year rule could reduce the LEO debris population growth to approximately 110% over the next 200 years.",
+        "ko": "25년 규칙을 전 지구적으로 90% 준수하면 향후 200년간 LEO 파편 모집단의 증가를 약 110%로 줄일 수 있다.",
+        "loc": "p. 5"
+      }
     ]
   },
   "dambrosio2022": {
@@ -462,11 +449,14 @@
       "고도 200~900 km에서 평형해와 위성 고장률을 제약으로 최적화를 수행했다.",
       "고장률 7%를 가정할 때 최대 궤도 수용력은 약 1,260만 기로 추정되었고, 대부분이 대기 효과가 큰 낮은 고도에 배치된다.",
       "우주 기상 활동이 강할수록 수용력이 커지며, 고장률이 커질수록 수용력은 줄어든다.",
-      "계획된 컨스텔레이션과 비교해 일부 껍질에서 수용력을 넘는 문제를 해결하는 배치 전략을 제안했다.",
-      "저자들은 MOCAT-3의 검증이 아직 이루어지지 않아 구체적 수치는 보정 후 달라질 수 있다고 명시한다."
+      "계획된 컨스텔레이션과 비교해 일부 껍질에서 수용력을 넘는 문제를 해결하는 배치 전략을 제안했다."
     ],
     "quotes": [
-      {"orig": "As a result, considering 7% of failure rate, the maximum orbital capacity of LEO is estimated to be about 12.6 million satellites.", "ko": "그 결과 고장률 7%를 고려하면 LEO의 최대 궤도 수용력은 약 1,260만 기로 추정된다.", "loc": "Abstract"}
+      {
+        "orig": "As a result, considering 7% of failure rate, the maximum orbital capacity of LEO is estimated to be about 12.6 million satellites.",
+        "ko": "그 결과 고장률 7%를 고려하면 LEO의 최대 궤도 수용력은 약 1,260만 기로 추정된다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "jang2024": {
@@ -484,7 +474,11 @@
       "공개 학술 모델이 기관 모델과 비교·검증될 수 있는 기반을 제공한다는 의의가 있다."
     ],
     "quotes": [
-      {"orig": "A key innovation of our method is the computational efficiency in orbit propagation, which is crucial for handling potentially large numbers of objects over centuries.", "ko": "우리 방법의 핵심 혁신은 궤도 전파의 계산 효율성으로, 이는 수 세기에 걸쳐 매우 많은 수의 물체를 다루는 데 결정적이다.", "loc": "Abstract"}
+      {
+        "orig": "A key innovation of our method is the computational efficiency in orbit propagation, which is crucial for handling potentially large numbers of objects over centuries.",
+        "ko": "우리 방법의 핵심 혁신은 궤도 전파의 계산 효율성으로, 이는 수 세기에 걸쳐 매우 많은 수의 물체를 다루는 데 결정적이다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "thiele2025": {
@@ -499,12 +493,14 @@
       "고도 껍질별 수밀도와 평균 상대속도, 물체 쌍별 충돌 단면적으로 충돌률을 계산하는 입자-상자 방식(식 7)을 쓴다.",
       "고도 550 km에서 물체 사이의 전형적인 상대속도는 약 10 km/s라고 밝힌다.",
       "CRASH Clock은 모든 위성 기동이 갑자기 멈추고 자세 제어도 불가능할 때 충돌이 일어날 수 있기까지의 기대 시간이다.",
-      "2025년 6월 기준 CRASH Clock은 5.5일이며 계속 짧아지고 있고, 2018년에는 164일이었다.",
-      "이는 태양폭풍 같은 광역 교란에서 회복할 시간이 매우 짧음을 뜻한다고 경고한다."
+      "2025년 6월 기준 CRASH Clock은 5.5일이며 계속 짧아지고 있고, 2018년에는 164일이었다."
     ],
     "quotes": [
-      {"orig": "Our calculations show that the CRASH Clock is 5.5 days as of June 2025 and continues to decrease, which suggests there is limited time to recover from a wide-spread disruptive event, such as a solar storm.", "ko": "우리 계산에 따르면 CRASH Clock은 2025년 6월 기준 5.5일이며 계속 줄고 있는데, 이는 태양폭풍 같은 광범위한 교란 사건에서 회복할 시간이 제한적임을 시사한다.", "loc": "Abstract"},
-      {"orig": "At an altitude of 550 km, for example, the resulting typical relative speed between RSOs is about 10 km/s.", "ko": "예컨대 고도 550 km에서 궤도상 물체 사이의 전형적인 상대속도는 약 10 km/s이다.", "loc": "§2.3"}
+      {
+        "orig": "Our calculations show that the CRASH Clock is 5.5 days as of June 2025 and continues to decrease, which suggests there is limited time to recover from a wide-spread disruptive event, such as a solar storm.",
+        "ko": "우리 계산에 따르면 CRASH Clock은 2025년 6월 기준 5.5일이며 계속 줄고 있는데, 이는 태양폭풍 같은 광범위한 교란 사건에서 회복할 시간이 제한적임을 시사한다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "nasa_ca2020": {
@@ -519,11 +515,14 @@
       "업계는 사건당 Pc 1×10⁻⁴(1만분의 1)를 회피 조치 기준으로 삼는 데 폭넓게 수렴했다고 밝힌다.",
       "더 보수적인 임무는 1×10⁻⁵ 같은 더 엄격한 기준을 택할 수 있다.",
       "기동 후에는 Pc를 기준값보다 충분히 낮추고 다른 컨정션의 Pc를 기준 이상으로 올리지 않아야 한다.",
-      "Pc 계산 소프트웨어는 CARA 공개 저장소에서 무료로 받을 수 있다.",
-      "운영상의 세부 절차는 제8장에서 다룬다."
+      "Pc 계산 소프트웨어는 CARA 공개 저장소에서 무료로 받을 수 있다."
     ],
     "quotes": [
-      {"orig": "In the CA mission area, however, there has been broad convergence on a per-event Pc mitigation threshold value of 1E-04, meaning that remediation actions are recommended when the likelihood of collision is greater than 1 in 10,000.", "ko": "그러나 컨정션 평가 분야에서는 사건당 Pc 경감 기준값을 1E-04로 하는 데 폭넓게 수렴했다. 이는 충돌 가능성이 1만분의 1보다 클 때 조치를 권고한다는 뜻이다.", "loc": "§6.3, p. 31"}
+      {
+        "orig": "In the CA mission area, however, there has been broad convergence on a per-event Pc mitigation threshold value of 1E-04, meaning that remediation actions are recommended when the likelihood of collision is greater than 1 in 10,000.",
+        "ko": "그러나 컨정션 평가 분야에서는 사건당 Pc 경감 기준값을 1E-04로 하는 데 폭넓게 수렴했다. 이는 충돌 가능성이 1만분의 1보다 클 때 조치를 권고한다는 뜻이다.",
+        "loc": "§6.3, p. 31"
+      }
     ]
   },
   "rossi2015": {

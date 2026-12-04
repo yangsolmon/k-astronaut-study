@@ -356,7 +356,7 @@ def fig_crash_clock():
     ax.barh(["2025년 6월", "2018년"], [5.5, 164], color=[C1, C2], height=0.5)
     for y, v in zip([0, 1], [5.5, 164]):
         ax.text(v + 2, y, f"{v:g}일", va="center", fontsize=10, color=C0)
-    ax.set_xlim(0, 185); ax.set_xlabel("회피기동이 모두 멈출 때 파국적 충돌까지의 특성 시간 (일)")
+    ax.set_xlim(0, 185); ax.set_xlabel("모든 기동이 멈출 때 충돌 가능 근접까지의 기대 시간 (일)")
     ax.grid(axis="x", alpha=0.3)
     ax.set_title("CRASH Clock 지표의 변화", fontsize=10.5)
     save(fig, "crash_clock.png")

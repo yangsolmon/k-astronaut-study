@@ -79,9 +79,9 @@ h4 { font-size: 10.6pt; margin: 4.5mm 0 2mm 0; color: #23446e; }
 h2 .secnum, h3 .secnum, h4 .secnum { color: #c8642a; margin-right: 2.5mm; }
 
 /* ---- Footnotes (용어 설명, 장별 번호) ---- */
-.fn { float: footnote; font-family: "Noto Sans CJK KR", sans-serif; font-size: 7.3pt; line-height: 1.4; text-align: left; text-indent: 0; color: #222; font-weight: normal; font-style: normal; }
+.fn { float: footnote; font-family: "Noto Sans CJK KR", sans-serif; font-size: 7.3pt; line-height: 1.4; text-align: left; text-indent: -5.2mm; padding-left: 5.2mm; color: #222; font-weight: normal; font-style: normal; }
 .fn::footnote-call { content: counter(footnote); font-size: 6.5pt; vertical-align: super; line-height: 0; color: #c8642a; font-family: "NanumSquare_ac", sans-serif; }
-.fn::footnote-marker { content: counter(footnote) ") "; color: #c8642a; font-weight: bold; }
+.fn::footnote-marker { content: counter(footnote) ")"; color: #c8642a; font-weight: bold; display: inline-block; width: 5.2mm; text-indent: 0; }
 .fn b.term { color: #0d2a52; }
 
 /* ---- Endnote calls ---- */
@@ -89,21 +89,24 @@ a.en { font-size: 6.8pt; vertical-align: super; line-height: 0; color: #1d5fa8; 
 
 /* ---- Figures / tables ---- */
 figure { margin: 4mm 0 5mm 0; text-align: center; break-inside: avoid; }
-figure img { max-width: 90%; max-height: 145mm; }
-figure.half img { max-width: 72%; }
-figure.small img { max-width: 55%; }
+figure img { max-width: 86%; max-height: 140mm; }
+figure.half img { max-width: 64%; }
+figure.small img { max-width: 56%; }
 figure.full img { max-height: 210mm; }
 figcaption { font-family: "Noto Sans CJK KR", sans-serif; font-size: 8pt; line-height: 1.45; color: #333; text-align: left; margin-top: 1.5mm; }
 figcaption .fignum { font-weight: bold; color: #0d2a52; margin-right: 1.5mm; }
 figcaption .src { display: block; color: #666; font-size: 7.2pt; margin-top: 0.5mm; }
-.figrow { display: flex; gap: 3mm; justify-content: center; align-items: flex-start; }
-.figrow img { max-width: 49%; max-height: 80mm; }
+.figrow { display: flex; justify-content: center; align-items: flex-end; gap: 3mm; }
+.figrow .cell { flex: none; }
+figure .figrow .cell img { max-width: none; max-height: none; object-fit: contain; display: block; }
 
 table { border-collapse: collapse; width: 100%; font-family: "Noto Sans CJK KR", sans-serif; font-size: 8.2pt; line-height: 1.4; margin: 2mm 0 1mm 0; text-align: left; }
 th { background: #0d2a52; color: #fff; padding: 1.4mm 1.6mm; font-weight: bold; border: 0.4pt solid #0d2a52; }
+tr { break-inside: avoid; }
 td { padding: 1.2mm 1.6mm; border: 0.4pt solid #b9c4d6; vertical-align: top; }
 tr:nth-child(even) td { background: #f2f5fa; }
 .tablewrap { margin: 4mm 0 5mm 0; }
+.tablewrap .tcap { break-after: avoid; }
 .tablewrap .tcap { font-family: "Noto Sans CJK KR", sans-serif; font-size: 8pt; font-weight: normal; color: #333; margin-bottom: 1mm; text-indent: 0; text-align: left; }
 .tablewrap .tcap .fignum { font-weight: bold; color: #0d2a52; margin-right: 1.5mm; }
 .tablewrap .tsrc { font-family: "Noto Sans CJK KR", sans-serif; font-size: 7.2pt; color: #666; text-indent: 0; }
@@ -121,7 +124,7 @@ li { margin-bottom: 0.8mm; text-indent: 0; }
 .eq { text-align: center; font-family: "Noto Serif", serif; font-style: italic; margin: 2mm 0 3mm 0; text-indent: 0; }
 
 /* ---- Endnotes ---- */
-section.endnotes { margin-top: 8mm; }
+section.endnotes { break-before: page; }
 section.endnotes h2.en-title { border-bottom: 1.2pt solid #0d2a52; }
 .endnote { margin: 0 0 3mm 0; font-size: 7.7pt; line-height: 1.42; font-family: "Noto Sans CJK KR", sans-serif; text-align: left; }
 .endnote .en-head { font-weight: bold; color: #0d2a52; text-indent: 0; margin: 0; break-after: avoid; }

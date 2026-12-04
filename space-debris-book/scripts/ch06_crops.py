@@ -12,7 +12,6 @@ from ch06_common import OUT
 src = Path(sys.argv[1])
 jobs = [  # (pdf, page, box(left, top, right, bottom) @200dpi, rotate, out)
     ("ODQNv30i1.pdf", 4, (92, 282, 1512, 974), 0, "ch06_odqn_husir_alt_inc.jpg"),
-    ("ODQNv30i1.pdf", 9, (100, 150, 1368, 2068), -90, "ch06_odqn_monthly_number.jpg"),
     ("ODQNv30i3.pdf", 3, (505, 278, 1602, 832), 0, "ch06_odqn_geodss_map.jpg"),
     ("ODQNv30i3.pdf", 2, (98, 1078, 840, 1632), 0, "ch06_odqn_esmcat.jpg"),
 ]

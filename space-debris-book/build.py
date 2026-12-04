@@ -78,11 +78,25 @@ class Chapter:
             fig = s.new_tag("figure", attrs={"id": fid, "class": size})
             if f.get("src2"):
                 row = s.new_tag("div", attrs={"class": "figrow"})
-                for k in ("src", "src2", "src3"):
-                    if f.get(k):
-                        row.append(s.new_tag("img", attrs={"src": f.get(k)}))
-                        if not (ROOT / f.get(k)).exists():
-                            self.warnings.append(f"이미지 없음: {f.get(k)}")
+                ks = [k for k in ("src", "src2", "src3") if f.get(k)]
+                # 같은 높이로 맞춘 행: 각 그림의 가로세로비로 폭을 나눔
+                from PIL import Image as _Im
+                asp = []
+                for k in ks:
+                    try:
+                        w_, h_ = _Im.open(ROOT / f.get(k)).size
+                        asp.append(w_ / h_)
+                    except Exception:
+                        asp.append(1.4)
+                gap = 3.0
+                total_w = {"half": 120.0, "small": 100.0}.get(size, 160.0) - gap * (len(ks) - 1)
+                hgt = min(total_w / sum(asp), 70.0)
+                for k, a in zip(ks, asp):
+                    cell = s.new_tag("div", attrs={"class": "cell", "style": f"width:{hgt * a:.1f}mm; height:{hgt:.1f}mm;"})
+                    cell.append(s.new_tag("img", attrs={"src": f.get(k), "style": f"width:{hgt * a:.1f}mm; height:{hgt:.1f}mm;"}))
+                    row.append(cell)
+                    if not (ROOT / f.get(k)).exists():
+                        self.warnings.append(f"이미지 없음: {f.get(k)}")
                 fig.append(row)
             else:
                 fig.append(s.new_tag("img", attrs={"src": src}))
@@ -201,7 +215,7 @@ class Chapter:
                  body]
         # endnotes
         if self.en_order:
-            parts.append(f'<section class="endnotes"><h2 class="en-title" id="en{n}">제{n}장 미주 (참고문헌)</h2>')
+            parts.append(f'<section class="endnotes"><h2 class="en-title" id="en{n}">참고문헌</h2>')
             for i, k in enumerate(self.en_order, 1):
                 r = self.refs[k]
                 h = [f'<div class="endnote" id="en{n}-{i}">']
@@ -223,7 +237,7 @@ class Chapter:
                 h.append('</div>')
                 parts.append("".join(h))
             parts.append('</section>')
-        self.toc.append(("h2", f"en{n}", f"제{n}장 미주 (참고문헌)"))
+        self.toc.append(("h2", f"en{n}", f"참고문헌"))
         parts.append('</section>')
         return "\n".join(parts)
 
@@ -300,6 +314,15 @@ def build(chapters, make_pdf=True, out="우주쓰레기.pdf", bare=False):
         doc = HTML(filename=str(out_html), base_url=str(ROOT)).render()
         print(f"총 페이지: {len(doc.pages)}")
         doc.write_pdf(str(ROOT / out))
+        # 뷰어에서 두 쪽 보기 시 홀수 쪽(장 시작면)이 오른쪽에 오도록 설정
+        try:
+            from pypdf import PdfReader, PdfWriter
+            from pypdf.generic import NameObject
+            w = PdfWriter(clone_from=str(ROOT / out))
+            w._root_object[NameObject("/PageLayout")] = NameObject("/TwoPageRight")
+            w.write(str(ROOT / out))
+        except Exception as e:
+            print(f"[알림] PageLayout 설정 실패: {e}")
         print(f"PDF 작성: {ROOT / out}")
 
 

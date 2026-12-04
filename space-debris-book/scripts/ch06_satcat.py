@@ -1,5 +1,4 @@
 """제6장: CelesTrak SATCAT(2026-12-02) 분석 그림.
-- ch06_catalog_growth.png : 궤도상 목록화 물체 수의 연도별 변화(유형별 누적 면적)
 - ch06_rcs_hist.png       : 궤도상 물체의 RCS 분포(유형별) + RCS 크기 등급 경계
 - ch06_catnum.png         : 카탈로그 번호 vs 발사일 (5자리 번호 소진 → 100000번대)
 """
@@ -24,32 +23,7 @@ d["catdate"] = d.launch.cummax()
 d["catdate"] = d[["catdate", "launch"]].max(axis=1)
 years = np.append(np.arange(1958, 2027), 2026.92)  # 마지막 점 = 2026-12-02
 types = [("PAY", "탑재체(위성)", C3), ("R/B", "로켓 상단", C2), ("DEB", "파편·임무관련 물체", C1), ("UNK", "미상", C5)]
-rows = []
-for y in years:
-    t = pd.Timestamp(f"{int(y)}-01-01") if y == int(y) else pd.Timestamp("2026-12-03")
-    on = d[(d.catdate < t) & (d.decay.isna() | (d.decay >= t))]
-    rows.append([(on.OBJECT_TYPE == k).sum() for k, _, _ in types])
-arr = np.array(rows).T
-fig, ax = plt.subplots(figsize=(7.6, 4.2))
-ax.stackplot(years, arr, labels=[l for _, l, _ in types], colors=[c for *_, c in types], alpha=0.9)
-ax.set_xlim(1958, 2027)
-ax.set_ylabel("궤도상 목록화 물체 수(개)")
-ax.set_xlabel("연도(각 해 1월 1일 기준, 마지막 점은 2026년 12월 2일)")
-ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, p: f"{int(v):,}"))
-def tot_at(yr):
-    i = np.where(years == yr)[0][0]
-    return arr[:, i].sum()
-for yr, txt, dx, dy in [(2008, "2007 펑윈-1C\n위성요격 시험", -22, 5000), (2010, "2009 이리듐-코스모스\n충돌", -14, 9500), (2021, "2020 Space Fence 가동,\n대형 군집 위성 확산", -17, 9000)]:
-    ax.annotate(txt, xy=(yr, tot_at(yr)), xytext=(yr + dx, tot_at(yr) + dy), fontsize=8,
-                arrowprops=dict(arrowstyle="->", color="#555", lw=0.8), color="#333")
-ax.legend(loc="upper left", fontsize=8.5, frameon=False)
-ax.grid(axis="y", alpha=0.3)
-tot = arr[:, -1].sum()
-ax.text(2026.6, tot + 400, f"{tot:,}", ha="right", va="bottom", fontsize=8.5, color=C1, fontweight="bold")
-save(fig, "ch06_catalog_growth.png")
-print("2026-12-02 on-orbit:", dict(zip([k for k, *_ in types], arr[:, -1])))
-for yy in [1970, 1980, 1990, 2000, 2007, 2008, 2010, 2020, 2025, 2026]:
-    print(yy, tot_at(yy))
+# (연도별 궤도상 물체 수 그림은 제2장 그림과 중복되어 삭제함)
 
 # ---------- 2. RCS 분포 ----------
 on = d[d.decay.isna()].copy()

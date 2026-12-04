@@ -1,0 +1,689 @@
+{
+ "liou2007odqn": {
+  "short": "Liou & Johnson (2007)",
+  "cite": "Liou, J.-C. and Johnson, N. L. \"A Preliminary Active Debris Removal Study.\" Orbital Debris Quarterly News, Vol. 11, Iss. 4, pp. 6–7. NASA Orbital Debris Program Office, October 2007.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i4.pdf",
+  "summary": [
+   "대형 잔해를 저궤도에서 제거하는 구상이 25년 넘게 제안되어 왔음을 개관하는 것으로 시작한다.",
+   "우주왕복선을 쓰는 초기 구상은 안전, 가용성, 비용, 정책 문제로 매력이 없다고 판단되었다고 정리한다.",
+   "로봇 수거선, 운동량·전도성 테더, 항력 증대 장치, 태양·자기 돛 등 다양한 개념이 검토되었지만 실현성과 경제성을 함께 갖춘 계획은 없었다고 지적한다.",
+   "2006년 말 국제우주항행아카데미(IAA)가 환경 복원 연구를 시작한 것을 배경으로, 능동 제거의 잠재적 효과를 정량화하는 것이 목적이라고 밝힌다.",
+   "NASA의 잔해 진화 모델 LEGEND를 쓰며, 핵심은 충돌확률 추정 모듈이다.",
+   "매 전망 연도 초에 질량과 충돌확률의 곱(M×Pc)으로 물체 순위를 매기고 상위 물체를 즉시 제거하는 방식을 도입했다.",
+   "비경감(현상 유지) 시나리오와, 2020년부터 연 5·10·20개를 제거하는 세 시나리오를 비교했다.",
+   "현상 유지 시나리오는 200년 동안 비선형적으로 빠른 증가를 보이는 반면, 세 제거 시나리오는 증가가 훨씬 느렸다.",
+   "제거 효과는 충돌 활동이 활발한 고도 800~1,000 km 영역에서 특히 뚜렷했다.",
+   "궤도 수명을 선정 기준에 넣는 개선안을 논의하되, 수명이 고도에 비선형적이라 단순 반영은 어렵다고 보았다.",
+   "비용과 기술이 가까운 장래에 해결되기 어려운 두 장애이며, 소유권·배상 책임·정책 문제도 다루어야 한다고 결론짓는다."
+  ],
+  "quotes": [
+   {
+    "orig": "However, reviews by panels of international experts have repeatedly failed to identify a single plan which is both technically feasible in the near-term and economically viable.",
+    "ko": "그러나 국제 전문가 패널의 검토는 단기적으로 기술적 실현이 가능하면서 경제적으로도 타당한 계획을 단 하나도 찾아내지 못했다.",
+    "loc": "p. 6"
+   },
+   {
+    "orig": "A removal criterion based upon mass and collision probability, M×Pc, was developed to rank objects at the beginning of each projection year.",
+    "ko": "질량과 충돌확률에 근거한 제거 기준 M×Pc를 만들어, 각 전망 연도가 시작될 때 물체의 순위를 매겼다.",
+    "loc": "p. 6"
+   },
+   {
+    "orig": "Additional issues, such as ownership, liability, and policy, need to be addressed as well.",
+    "ko": "소유권, 배상 책임, 정책 같은 추가 문제도 함께 해결해야 한다.",
+    "loc": "p. 7"
+   }
+  ]
+ },
+ "liou2011odqn": {
+  "short": "Liou (2011)",
+  "cite": "Liou, J.-C. \"An Update on LEO Environment Remediation with Active Debris Removal.\" Orbital Debris Quarterly News, Vol. 15, Iss. 2, pp. 4–6. NASA Orbital Debris Program Office, April 2011.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv15i2.pdf",
+  "summary": [
+   "2007년 이후의 LEGEND 기반 능동 제거 연구를 갱신해 정리한 글이다.",
+   "저궤도 물체의 고도별 질량 분포를 제시하고, 질량이 600·800·1,000 km 부근에 집중되어 있음을 보인다.",
+   "운용 중인 우주선은 저궤도 질량의 약 10%에 불과하며, 로켓 본체가 46%, 우주선이 51%를 차지한다(그림 1 범례).",
+   "정상 발사와 90% 임무 후 폐기만으로는 200년 동안 10 cm 이상 물체가 계속 증가한다고 예측했다.",
+   "2020년부터 연 2개를 제거하면 증가 폭이 줄고, 연 5개를 제거하면 현재 수준과 비슷하게 유지된다고 보였다.",
+   "그러나 연 5개를 제거해도 200년 동안 치명적 충돌 14회(LEGEND 100회 평균 13.8회)가 예상된다고 표로 제시했다.",
+   "M×Pc 기준 상위 500개 물체를 경사각-고도 평면에 그려 SL-3, SL-8, SL-16 로켓 상단과 코스모스·메테오르 위성 무리를 식별했다.",
+   "고도 1,100 km 아래의 SL-3·SL-8·SL-16 상단만 약 500톤으로 저궤도 질량의 약 20%라고 추정했다.",
+   "역행 영역에는 아리안, 창정, H-2 상단과 Envisat 같은 대형 위성이 있으며 각각의 건조 질량을 제시했다.",
+   "로켓 본체는 모양과 구조가 단순하고 종류가 적어 우선 고려해야 하지만, 남은 추진제와 텀블링 상태가 포획의 과제라고 지적했다.",
+   "같은 호에는 2010년 미국 국가우주정책이 NASA와 국방부에 잔해 경감·제거 기술의 연구 개발을 지시했다는 소식도 실렸다."
+  ],
+  "quotes": [
+   {
+    "orig": "If the ADR rate is increased to five objects per year, then the LEO population in the next 200 years can be maintained at a level similar to the current environment (bottom curve).",
+    "ko": "능동 제거 속도를 연 5개로 늘리면 앞으로 200년 동안 저궤도 물체 수를 현재 환경과 비슷한 수준으로 유지할 수 있다(맨 아래 곡선).",
+    "loc": "p. 5"
+   },
+   {
+    "orig": "In general, R/Bs ought to be considered first because they have simple shapes and structures, and belong to only a few classes.",
+    "ko": "일반적으로 로켓 본체를 먼저 고려해야 한다. 모양과 구조가 단순하고 몇 안 되는 종류에 속하기 때문이다.",
+    "loc": "p. 6"
+   },
+   {
+    "orig": "Note the operational spacecraft accounts for only approximately 10% of the mass in LEO.",
+    "ko": "운용 중인 우주선은 저궤도 질량의 약 10%에 불과하다는 점에 주목하라.",
+    "loc": "p. 4"
+   }
+  ]
+ },
+ "liou2010param": {
+  "short": "Liou (2011, ASR)",
+  "cite": "Liou, J.-C. \"A Parametric Study on Using Active Debris Removal for LEO Environment Remediation.\" Paper presented at the 61st International Astronautical Congress, 2010; published in Advances in Space Research 47 (2011), doi:10.1016/j.asr.2011.02.003. NASA Technical Reports Server 20100033207.",
+  "url": "https://ntrs.nasa.gov/citations/20100033207",
+  "summary": [
+   "LEGEND로 능동 제거의 여러 매개변수(제거 속도, 시작 시점, 표적 선정 기준)가 환경에 미치는 영향을 체계적으로 분석한 논문이다.",
+   "2009년 12월 NASA와 DARPA가 공동 주최한 궤도 잔해 제거 국제회의와 2010년 6월 미국 국가우주정책을 배경으로 언급한다.",
+   "정상 발사와 90% 임무 후 폐기 가정에서도 저궤도 잔해는 불안정 임계를 넘어 계속 증가한다고 보았다.",
+   "연 5개 제거는 개수를 대체로 일정하게 유지하지만, 그 수준 자체가 불안정 임계보다 높다고 지적했다.",
+   "선정 기준에 따라 연 5개를 제거하려면 해마다 평균 6.8톤을 궤도에서 내려야 한다고 계산했다.",
+   "제거 시작을 2020년에서 2060년으로 늦추면 200년간 충돌이 7회 더 생기고 물체가 약 2,000개 더 늘어난다고 보였다(평균 충돌 수 47, 32, 25회).",
+   "이 차이가 받아들일 만한지는 환경 악화와 기술 개발 시간 사이의 상세한 절충 연구로 판단해야 한다고 했다.",
+   "정지천이궤도(GTO) 물체는 2,000 km 아래에 머무는 시간이 짧아 저궤도 충돌에 거의 기여하지 않으므로 제거 대상에서 제외해야 한다고 보았다.",
+   "파편은 개별 질량 추정이 불확실해 질량 의존 선정 기준을 적용하기 어렵다고 지적했다.",
+   "경제적으로 타당한 능동 제거를 위해서는 기술·자원·운용·법·정치적 난관이 막대하다고 결론지었다."
+  ],
+  "quotes": [
+   {
+    "orig": "There are; however, monumental technical, resource, operational, legal, and political challenges in making economically viable ADR a reality.",
+    "ko": "그러나 경제적으로 타당한 능동 제거를 현실로 만드는 데에는 기술, 자원, 운용, 법, 정치 면에서 엄청난 난관이 있다.",
+    "loc": "결론"
+   }
+  ]
+ },
+ "iadc2013": {
+  "short": "IADC (2013)",
+  "cite": "Inter-Agency Space Debris Coordination Committee (IADC). \"Stability of the Future LEO Environment: Report of an IADC Study.\" Presentation to the 50th Session of the Scientific and Technical Subcommittee, UN COPUOS, Vienna, 11–22 February 2013.",
+  "url": "https://www.unoosa.org/pdf/pres/stsc2013/tech-12E.pdf",
+  "summary": [
+   "IADC가 2009년 제27차 회의에서 채택한 행동 항목 27.1에 따라 저궤도 물체군의 안정성과 능동 제거의 필요성을 평가한 공동 연구의 보고다.",
+   "연구는 IADC 제2작업반(환경·데이터베이스)이 수행했고 ASI, ESA, ISRO, JAXA, NASA, UKSA가 참여했다.",
+   "여섯 기관은 각각 SDM, DELTA, KSCPROP, LEODEEM, LEGEND, DAMAGE 모델을 사용했다.",
+   "초기 환경은 ESA MASTER 모델의 2009년 10 cm 이상 물체군으로 하고, 미래 발사는 2001~2009년 발사 이력을 반복한다고 가정했다.",
+   "치명적 충돌은 충돌체 운동에너지 대 표적 질량비가 40 J/g 이상인 경우로 정의했다.",
+   "우주선과 발사체 단 모두 90%의 임무 후 폐기 준수를 가정했다.",
+   "여섯 모델 모두 10 cm 이상 물체가 꾸준히 증가한다는 비슷한 결과를 냈다.",
+   "치명적 충돌 빈도는 5년에 1회에서 9년에 1회 사이였고, 대부분 고도 800 km와 1,000 km 부근에서 일어났다.",
+   "결론으로 현재 저궤도 물체군의 불안정성을 확인하고, 기존 경감 조치의 준수만으로는 미래 물체군을 억제할 수 없다고 밝혔다.",
+   "질량이 큰 기능 정지 우주선과 발사체 단을 비용 효율적으로 제거하는 더 적극적인 조치를 권고했다."
+  ],
+  "quotes": [
+   {
+    "orig": "To stabilize the LEO environment, more aggressive measures, especially the removal of the more massive non-functional spacecraft and launch vehicle stages, should be considered and implemented in a cost-effective manner.",
+    "ko": "저궤도 환경을 안정시키려면 더 적극적인 조치, 특히 질량이 큰 기능 정지 우주선과 발사체 단의 제거를 검토하고 비용 효율적인 방식으로 시행해야 한다.",
+    "loc": "p. 16, Conclusions"
+   }
+  ]
+ },
+ "mcknight2021": {
+  "short": "McKnight et al. (2021)",
+  "cite": "McKnight, D., Witner, R., Letizia, F., et al. \"Identifying the 50 statistically-most-concerning derelict objects in LEO.\" Acta Astronautica 181 (2021): 282–291. doi:10.1016/j.actaastro.2021.01.021.",
+  "url": "https://doi.org/10.1016/j.actaastro.2021.01.021",
+  "summary": [
+   "저궤도에서 통계적으로 가장 우려되는 폐기 물체 50개를 선정한 국제 공동 연구다.",
+   "여러 연구 그룹이 서로 다른 방법으로 만든 위험 물체 목록을 종합하는 방식을 택했다.",
+   "선정에는 질량, 다른 물체와의 조우율, 궤도 수명, 운용 위성과의 근접도라는 네 요소를 고려했다.",
+   "11개 전문가 팀이 제출한 목록을 합산해 종합 순위를 만들었다.",
+   "Acta Astronautica 181권(2021)에 실렸으며, 저자에는 ESA 우주잔해사무소의 레티치아(F. Letizia) 등이 포함된다.",
+   "능동 제거 대상 선정 논의에 여러 기관이 공유할 수 있는 공통 목록을 제공하려는 시도로 평가할 수 있다.",
+   "이 '톱 50' 목록은 NASA OTPS(2023)의 비용-편익 분석에서 대형 잔해 처리의 표준 대상 집합으로 쓰였다.",
+   "이 책에서는 원문을 직접 내려받지 못해 서지 정보와 요지만 소개하며 원문 인용은 싣지 않았다."
+  ],
+  "quotes": []
+ },
+ "otps2023": {
+  "short": "Colvin et al. (2023)",
+  "cite": "Colvin, T. J., Karcz, J., and Wusk, G. \"Cost and Benefit Analysis of Orbital Debris Remediation.\" NASA Office of Technology, Policy, and Strategy, Washington, DC, 10 March 2023. NTRS 20230002817.",
+  "url": "https://ntrs.nasa.gov/citations/20230002817",
+  "summary": [
+   "궤도 잔해를 옮기거나 제거하거나 재사용해 위험을 줄이는 '잔해 처리(remediation)' 방식들의 비용과 편익을 화폐 가치로 비교한 NASA 보고서다.",
+   "운용자의 피해를 충돌 회피 기동, 경보 처리, 작은 잔해 충돌로 인한 위성 손실 등으로 계산했다.",
+   "대형 잔해로는 McKnight 등(2021)의 '톱 50'(총질량 260,880 kg)을, 작은 잔해로는 1~10 cm 크기 10만 개를 처리 대상으로 삼았다.",
+   "톱 50 제거의 첫해 이익은 약 350만 달러로, 대형 잔해끼리의 충돌 확률 감소에서 나온다고 보았다.",
+   "작은 잔해 10만 개 제거의 첫해 이익은 약 2,300만 달러로 추정했다.",
+   "발견 1: 작은 잔해 제거와 대형 잔해를 살짝 밀어 충돌을 피하게 하는 방법이 가장 효과적이며, 일부는 10년 안에 순이익을 낸다.",
+   "발견 2: 재사용 가능한 처리 위성으로 제어·비제어 재진입을 하면 약 30년 안에 순이익에 이를 수 있다.",
+   "제어 재진입 비용은 kg당 4,000~60,000달러, 비제어 재진입(근지점 350 km)은 kg당 3,000~40,000달러로 잡았다.",
+   "로켓을 쓴 충돌 직전 회피는 1회 3,000만~6,000만 달러, 지상 레이저의 작은 잔해 제거는 1개당 약 3,000달러로 추정했다.",
+   "발견 3: 잔해를 추진제로 재활용하는 방식은 매력적이지만 위험 감소 면에서 뚜렷한 이점은 없다고 보았다.",
+   "여러 단순화 때문에 제거의 이익이 과소 또는 과대평가되었을 수 있음을 스스로 밝혔다."
+  ],
+  "quotes": [
+   {
+    "orig": "This report presents a cost-benefit analysis of various approaches to debris remediation, which refers to any action taken to reduce the risks posed by orbital debris by moving, removing, or reusing it.",
+    "ko": "이 보고서는 다양한 잔해 처리 방식의 비용-편익 분석을 제시한다. 잔해 처리란 궤도 잔해를 옮기거나 제거하거나 재사용함으로써 그것이 일으키는 위험을 줄이는 모든 행동을 가리킨다.",
+    "loc": "Executive Summary"
+   },
+   {
+    "orig": "Finding 1: The most effective remediation methods to reduce risks to operators are approaches for removing small debris and nudging large debris to avoid collisions.",
+    "ko": "발견 1: 운용자의 위험을 줄이는 가장 효과적인 처리 방법은 작은 잔해를 제거하고, 대형 잔해를 살짝 밀어 충돌을 피하게 하는 접근이다.",
+    "loc": "Executive Summary"
+   }
+  ]
+ },
+ "odmsp2020odqn": {
+  "short": "Liou et al. (2020)",
+  "cite": "Liou, J.-C., Kieffer, M., Drew, A., and Sweet, A. \"The 2019 U.S. Government Orbital Debris Mitigation Standard Practices.\" Orbital Debris Quarterly News, Vol. 24, Iss. 1, pp. 4–8. NASA Orbital Debris Program Office, February 2020.",
+  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv24i1.pdf",
+  "summary": [
+   "2019년 12월 개정된 미국 정부 궤도잔해 경감 표준 관행(ODMSP)의 주요 내용을 해설한 글이다.",
+   "2001년판 이후 처음으로 전면 개정된 ODMSP는 잔해 경감의 모든 측면을 다룬다.",
+   "대형 위성군, 소형 위성, 위성 서비싱과 근접 운용 등 새로운 활동에 대한 조항이 추가되었다.",
+   "'능동 제거 작업의 안전' 절은 환경 복원 수단으로서의 능동 제거가 아니라 그 작업 자체의 경감 측면을 다룬다.",
+   "위성 서비싱에 적용되는 표준 관행이 능동 제거 작업에도 모두 적용된다.",
+   "추가로, 능동 제거의 제1원칙은 '해를 끼치지 말라'이며 표적을 파쇄하는 것은 제거가 아니라고 규정한다.",
+   "둘째로, 표적이 재진입 인명 피해 위험 한도를 포함한 임무 후 폐기 관행을 따르도록 작업을 설계해야 한다.",
+   "수명이 긴 표적을 끌어내리는 일은 궤도의 충돌 위험을 지상의 인명 위험으로 옮기는 것이라고 지적한다.",
+   "서비싱 중 분리된 볼트나 교체된 태양전지판 같은 물체도 임무 관련 잔해 기준에 따라 처리해야 한다.",
+   "2001년판과 2019년판의 주요 차이를 표로 정리하며, 미국의 잔해 경감 의지를 보여 준다고 평가한다."
+  ],
+  "quotes": [
+   {
+    "orig": "First, from the environment management perspective, the first principle of ADR is \"do no harm.\" Fragmentation of the target is not a removal and should be avoided.",
+    "ko": "첫째, 환경 관리의 관점에서 능동 제거의 제1원칙은 '해를 끼치지 말라'이다. 표적의 파쇄는 제거가 아니며 피해야 한다.",
+    "loc": "Safety of ADR Operations"
+   }
+  ]
+ },
+ "esa_adr2024": {
+  "short": "ESA (2024a)",
+  "cite": "European Space Agency. \"Active debris removal.\" ESA Space Safety web article, 16 December 2024.",
+  "url": "https://www.esa.int/articles/active-debris-removal",
+  "summary": [
+   "ESA의 능동 제거와 제거 대비 설계(D4R) 계획을 소개하는 해설 페이지다.",
+   "능동 제거에서는 추적 위성이 표적의 궤도에 맞춘 뒤 포획해 함께 궤도를 낮춘다고 설명한다.",
+   "도킹 기술이 없는 물체를 '준비되지 않은' 물체, 포획을 지원하지 않는 물체를 '비협력' 물체로 구분한다.",
+   "ClearSpace-1은 수명이 끝난 위성을 궤도에서 제거하는 첫 임무로, 질량 95 kg의 비협력 위성 PROBA-1을 표적으로 한다.",
+   "PROBA-1은 다른 우주선에 의해 제거되도록 만들어지지 않아 근접 운용이 더 어렵다.",
+   "D4R의 두 핵심 요소는 표준 결합 인터페이스와 근접 운용용 항법 보조 장치다.",
+   "수동형 결합 인터페이스 MICE와 여섯 개의 항법 보조 장치가 LUR-1 위성에 실려 이미 발사되었다.",
+   "차세대 코페르니쿠스 위성 네 기에도 D4R 표준 인터페이스를 장착한다.",
+   "CAT 실증 임무는 MICE를 붙잡아 위성을 5년 안에 재진입하도록 끌어내린 뒤 놓아 주고 다음 표적으로 이동하는 개념이다."
+  ],
+  "quotes": [
+   {
+    "orig": "A chaser spacecraft matches the orbit of the object that is to be removed.",
+    "ko": "추적 위성이 제거할 물체의 궤도에 맞춘다.",
+    "loc": "본문"
+   },
+   {
+    "orig": "Debris objects are unprepared if they are not equipped with docking technology and called uncooperative when they do not support their capturing.",
+    "ko": "잔해 물체가 도킹 기술을 갖추지 않았으면 '준비되지 않은' 물체이고, 포획을 지원하지 않으면 '비협력' 물체라고 부른다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "esa_clearspace2020": {
+  "short": "ESA (2020)",
+  "cite": "European Space Agency. \"ESA purchases world-first debris removal mission from start-up.\" ESA Space Safety news, 1 December 2020.",
+  "url": "https://www.esa.int/articles/esa-purchases-world-first-debris-removal-mission-from-start-up",
+  "summary": [
+   "ESA가 스위스 신생 기업 ClearSpace SA가 이끄는 산업체 팀과 8,600만 유로 규모의 계약을 맺었다고 발표한 보도 자료다.",
+   "ESA는 위성을 사는 대신 '첫 잔해 제거'라는 서비스를 구매하는 방식을 택했다.",
+   "표적은 2013년 베가 로켓 두 번째 비행 뒤 약 801 × 664 km의 점진적 폐기 궤도에 남은 베스파 어댑터 윗부분이었다.",
+   "표적 질량은 112 kg으로 소형 위성과 비슷하고, 모양이 단순하고 튼튼해 첫 표적으로 적합하다고 설명했다.",
+   "ClearSpace-1은 먼저 500 km 궤도에서 점검한 뒤 표적 궤도로 올라가 네 개의 로봇팔로 포획할 계획이었다.",
+   "포획 뒤 추적 위성과 표적이 함께 궤도를 낮춰 대기에서 타 버리게 한다.",
+   "관련 기술은 ESA의 능동 제거·궤도상 서비싱(ADRIOS) 사업으로 개발된다.",
+   "뵈르너 ESA 사무총장은 지금까지의 궤도 포획이 모두 협력적 표적이었던 데 비해 잔해는 표류하며 무작위로 텀블링한다고 강조했다.",
+   "ClearSpace 측은 이 '견인차' 설계로 핵심 궤도를 청소하는 지속 가능한 궤도상 서비스를 목표로 한다고 밝혔다.",
+   "여러 유럽 국가의 기업이 산업체 팀에 참여한다."
+  ],
+  "quotes": [
+   {
+    "orig": "With space debris, by definition no such control is possible: instead the objects are adrift, often tumbling randomly.",
+    "ko": "우주 잔해의 경우 정의상 그런 제어가 불가능하다. 물체들은 표류하고 있으며, 무작위로 텀블링하는 경우가 많다.",
+    "loc": "Jan Wörner 발언"
+   }
+  ]
+ },
+ "esa_clearspace2024": {
+  "short": "ESA (2024b)",
+  "cite": "European Space Agency. \"ESA advances Clearspace-1 development.\" ESA Space Safety news, 23 April 2024.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/clearspace/esa-advances-clearspace-1-development",
+  "summary": [
+   "ESA 우주안전 프로그램 이사회가 ClearSpace-1의 준비 단계 지속을 승인했다는 소식이다.",
+   "준비 단계는 독일 브레멘의 OHB SE가 이끄는 컨소시엄이 수행한다.",
+   "이전 계약자인 ClearSpace는 근접 운용과 포획 운용을 계속 이끈다.",
+   "ClearSpace-1은 폐기 물체에 랑데부해 포획하고 안전하게 대기권에 재진입시키는 ESA 최초의 잔해 제거 실증 임무로 소개된다.",
+   "ESA의 제로 데브리 접근과 2030년까지의 잔해 중립 목표, 제로 데브리 헌장과 연결해 임무를 설명한다.",
+   "우주 이용은 급증했지만 그에 따른 위험을 막을 기술은 아직 부족하다고 진단한다.",
+   "크라크 ESA 우주안전 책임자는 임무가 스스로 궤도를 비우지 못하면 전용 우주선으로 능동 제거해야 한다고 말했다.",
+   "능동 제거를 '가까운 미래'의 표준 활동으로 자리매김하려는 ESA의 정책 방향을 보여 준다."
+  ],
+  "quotes": [
+   {
+    "orig": "Our aim to become debris neutral in a few years will require clearing precious Earth orbits once a mission is complete, and if the mission fails to do this, it must be actively removed by dedicated vehicles,",
+    "ko": "몇 년 안에 잔해 중립을 이루겠다는 우리의 목표는 임무가 끝나면 소중한 지구 궤도를 비워야 함을 뜻합니다. 임무가 스스로 그렇게 하지 못하면 전용 우주선으로 능동 제거해야 합니다.",
+    "loc": "Holger Krag 발언"
+   }
+  ]
+ },
+ "esa_edeorbit2018": {
+  "short": "ESA (2018)",
+  "cite": "European Space Agency. \"ESA's e.Deorbit debris removal mission reborn as servicing vehicle.\" ESA Clean Space news, 21 December 2018.",
+  "url": "https://www.esa.int/articles/esa-s-e-deorbit-debris-removal-mission-reborn-as-servicing-vehicle-3",
+  "summary": [
+   "ESA의 잔해 제거 임무 e.Deorbit이 범용 서비싱 차량으로 재편된다는 발표다.",
+   "ESA 클린 스페이스 이니셔티브는 2013년 이 임무 개발을 시작했다.",
+   "표적은 10년간 지구를 관측하다 2012년 갑자기 고장 난 ESA 위성 Envisat이었다.",
+   "두 회사가 병행한 A단계 연구와 예비 설계를 위한 B1단계 연구가 수행되었다.",
+   "B1단계는 문서 대신 상세 소프트웨어 모델을 기준으로 삼은 ESA 최초의 모델 기반 시스템 공학 연구였다.",
+   "능동 제거에 필요한 첨단 기술이 많아 이를 반복 사용 가능한 서비싱 차량 설계에 적용하기로 범위를 넓혔다.",
+   "새 차량은 급유, 장비 추가, 궤도 이동 등을 수행하는 '스위스 군용 칼' 같은 위성으로 구상되었다.",
+   "메가 컨스텔레이션에서 고장 위성을 처리하는 '양치기 개' 역할도 언급했다.",
+   "2012년에는 Envisat 제거를 서비스 방식으로 발주하려 했으나 위험이 너무 크다고 판단되었다.",
+   "인노첸티 클린 스페이스 책임자는 기술 개발 예산은 있지만 실제 제거 예산은 없다고 밝혔다."
+  ],
+  "quotes": [
+   {
+    "orig": "Today we have the funding to develop relevant technologies but not to actually remove a defunct satellite,",
+    "ko": "지금 우리에게는 관련 기술을 개발할 예산은 있지만, 기능을 잃은 위성을 실제로 제거할 예산은 없습니다.",
+    "loc": "Luisa Innocenti 발언"
+   }
+  ]
+ },
+ "esa_adeo2023": {
+  "short": "ESA (2023)",
+  "cite": "European Space Agency. \"Show Me Your Wings: Successful In-flight Demonstration of the ADEO Braking Sail.\" ESA Space Safety news, 27 January 2023.",
+  "url": "https://www.esa.int/articles/show-me-your-wings-successful-in-flight-demonstration-of-the-adeo-braking-sail",
+  "summary": [
+   "항력 증대 이탈 장치 ADEO의 궤도 전개 시험 성공을 알리는 기사다.",
+   "ADEO 세일은 2022년 12월 말 D-Orbit사의 ION 위성 운반체에서 자동으로 펼쳐졌다.",
+   "가로·세로·높이 10 cm의 작은 상자에서 3.6 m² 면적의 세일이 펼쳐졌다.",
+   "세일은 네 개의 금속 붐에 붙은 알루미늄 코팅 폴리아미드 막이다.",
+   "대기 항력을 키워 궤도 고도의 감쇠를 앞당기는 수동적 이탈 방법으로, 위성은 결국 대기에서 타 버린다.",
+   "2018년 일렉트론 로켓의 'It's Business Time' 임무에서 2.5 m² 세일이 상단에 실렸고, 2019~2022년 포물선 비행 시험이 있었다.",
+   "가장 큰 제품은 100 m²까지 커질 수 있고, 수동적 방식이라 비작동·텀블링 위성에도 적용할 수 있다고 설명한다.",
+   "ESA 일반 지원 기술 프로그램(GSTP)의 지원으로 독일 HPS GmbH와 루마니아 자회사가 수행했다.",
+   "ESA 제로 데브리 이니셔티브의 핵심 요소로 위성의 신뢰성 있는 수명 말 제거를 강조한다."
+  ],
+  "quotes": []
+ },
+ "esa_ios2024": {
+  "short": "ESA (2024c)",
+  "cite": "European Space Agency. \"Constructing, recycling and refurbishing satellites in space.\" ESA web article, 16 April 2024.",
+  "url": "https://www.esa.int/articles/constructing-recycling-and-refurbishing-satellites-in-space",
+  "summary": [
+   "ESA 디스커버리·준비 요소의 궤도상 제조·조립·재활용·개조 연구를 소개하는 해설 기사다.",
+   "안테나, 붐, 태양전지판 같은 대형 구조물을 우주에서 직접 만들거나 조립하면 발사가 효율적이고 위성을 더 가볍게 설계할 수 있다고 설명한다.",
+   "그러나 사고 시 책임, 우주에서 만든 구조물의 품질 관리, 진공 3D 프린팅 같은 과제가 있다고 지적한다.",
+   "단기적으로 더 실현 가능한 목표는 궤도에 있는 위성을 개조하거나 급유하는 것이라고 본다.",
+   "이는 위성 수명을 늘리고, 새 위성 제작·발사의 시간과 비용을 줄이며, 기능 정지 위성이 만드는 잔해를 줄일 수 있다.",
+   "2020년 2월 MEV-1이 인텔샛 901에 도킹해 수명을 5년 연장한 것이 두 상업 위성의 첫 도킹이자 정지궤도 위성에 대한 첫 임무 연장 서비스였다고 소개한다.",
+   "2021년 4월에는 MEV-2가 인텔샛 10-02에 도킹해 수명을 5년 연장했다.",
+   "스페이스로지스틱스는 MRV가 고객 위성에 설치하는 소형 추진 장치 MEP도 제안하고 있다.",
+   "ESA는 2019년 궤도상 제조·조립·재활용(OMAR) 이니셔티브를 시작하고 2019~2021년 산업체 연구 네 건을 지원했다.",
+   "장기적으로는 위성 플랫폼과 탑재체를 분리해 교체하거나 부품을 위성 사이에 임대하는 구상도 제시한다."
+  ],
+  "quotes": [
+   {
+    "orig": "In February 2020, Northrop Grumman’s Mission Extension Vehicle-1 (MEV-1) docked to telecommunications satellite Intelsat 901 , extending the satellite’s lifetime by five years.",
+    "ko": "2020년 2월 노스롭 그러먼의 임무 연장 위성 1호(MEV-1)가 통신위성 인텔샛 901에 도킹해 위성의 수명을 5년 연장했다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "esa_uk2022": {
+  "short": "ESA (2022)",
+  "cite": "European Space Agency. \"Promoting responsibility in space from the UK.\" ESA web article (UK member state pages), 2022.",
+  "url": "https://www.esa.int/articles/about-us/who-we-are/member-states/united-kingdom/promoting-responsibility-in-space-from-the-uk",
+  "summary": [
+   "영국 하웰 캠퍼스의 아스트로스케일 새 시설 개소를 계기로 영국의 우주 책임 활동을 소개하는 기사다.",
+   "새 시설에는 위성 제작·시험 공간, 임무 운영 센터, 120명 규모의 사무 공간이 있다.",
+   "ELSA-d를 저궤도의 기능 정지 위성 제거에 필요한 자석 포획 기술의 세계 최초 실증으로 소개한다.",
+   "후속 임무 ELSA-M은 여러 기의 고장 위성을 차례로 제거하도록 설계된다.",
+   "포획은 위성에 미리 붙인 도킹판과 결합하는 자석 기구로 이루어진다.",
+   "도킹판은 새 위성에 통합해 미래의 제거나 급유 같은 서비싱에 대비하는 상용 제품으로 개발되고 있다.",
+   "ELSA-M은 ESA 선라이즈 프로그램의 일환으로 위성 운영사 원웹과의 ESA 파트너십 사업으로 개발된다.",
+   "기사는 ELSA-M의 발사 시점을 2024년으로 적었으나, 이후 일정은 늦추어졌다(NASA ISAM 2025는 2026년으로 기재).",
+   "이 기사의 정확한 게재일은 확인하지 못해 연도만 표기한다."
+  ],
+  "quotes": [
+   {
+    "orig": "Earlier this year, Astroscale celebrated successful operations for its ELSA-d mission, which is the world’s first demonstration of the magnetic capture technology required to remove defunct satellites from low Earth orbit.",
+    "ko": "올해 초 아스트로스케일은 ELSA-d 임무의 성공적 운용을 축하했다. ELSA-d는 저궤도에서 기능을 잃은 위성을 제거하는 데 필요한 자석 포획 기술의 세계 최초 실증이다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "jaxa2024a": {
+  "short": "JAXA (2024a)",
+  "cite": "宇宙航空研究開発機構(JAXA). 「商業デブリ除去実証（CRD2）フェーズIにおけるスペースデブリの画像取得について」 プレスリリース, 2024年4月26日.",
+  "url": "https://www.jaxa.jp/press/2024/04/20240426-2_j.html",
+  "summary": [
+   "JAXA의 상업 데브리 제거 실증(CRD2) 1단계 위성 ADRAS-J가 표적 잔해에 접근하며 찍은 영상을 아스트로스케일이 공개했다는 보도 자료다.",
+   "영상은 표적 후방 약 수백 m 거리에서 촬영되었다.",
+   "CRD2 1단계의 목표 중 하나는 장기간 궤도에 있는 잔해의 운동과 손상·열화를 알 수 있는 영상을 얻는 것이다.",
+   "JAXA는 중력경사 토크 때문에 표적이 지구 중심 방향으로 진자 운동하거나 곧게 선 자세일 것으로 추측했다.",
+   "지상 광학 관측에서도 곧게 선 자세일 가능성이 높다는 추정을 얻었는데, 영상이 이를 직접 확인했다.",
+   "단열재가 처음에는 주황색이지만 10년 이상의 강한 자외선으로 짙은 갈색으로 변했을 것이라는 지상 시험 기반 추정도 확인되었다.",
+   "아스트로스케일은 이후 더 가까운 거리에서 정점 관측과 주회 관측을 할 예정이었다.",
+   "JAXA는 랑데부 기술 조언, 시험 설비 제공, 연구 성과 지식재산 제공으로 ADRAS-J를 지원했다.",
+   "비협력 표적을 자세 제어·통신 기능과 GPS 수신기, 레이저 반사기, 영상 표지, 도킹 기구가 없는 물체로 정의한다."
+  ],
+  "quotes": [
+   {
+    "orig": "今回撮影された画像により、これらの推測が裏付けられ、実際に地心方向に沿った直立姿勢であることを直接確認しました。",
+    "ko": "이번에 촬영한 영상으로 이 추측이 뒷받침되었으며, 실제로 지구 중심 방향을 따라 곧게 선 자세임을 직접 확인했다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "jaxa2024b": {
+  "short": "JAXA (2024b)",
+  "cite": "宇宙航空研究開発機構(JAXA). 「商業デブリ除去実証（CRD2）フェーズIにおける定点観測によるスペースデブリの画像取得について」 プレスリリース, 2024年6月14日.",
+  "url": "https://www.jaxa.jp/press/2024/06/20240614-2_j.html",
+  "summary": [
+   "ADRAS-J가 표적 잔해를 '정점 관측'으로 촬영한 영상을 공개했다는 보도 자료다.",
+   "정점 관측 서비스는 표적 근방의 정해진 지점에서 표적을 관측해 소정의 화질과 데이터량의 연속 영상을 제공하는 내용이다.",
+   "5월 23일 약 50 m 거리에서 연속 영상 촬영에 성공했다.",
+   "영상으로 표적이 지구 중심 방향으로 선 자세일 뿐 아니라 기체 축 주위 회전도 거의 없음이 확인되었다.",
+   "표적에 큰 손상이 없다는 점 등 표면 상태도 확인되었다.",
+   "CRD2 1단계는 '접근 계획 실적 확인', '정점 관측', '주회 관측', '임무 종료 처리'의 네 가지 서비스로 규정되어 있다.",
+   "서비스 사양은 계약 기업이 능동 제거를 비롯한 궤도상 서비스에 활용할 수 있는 RPO 기술을 얻도록 설정되었다.",
+   "서비스 위성이 고객에 접근·접촉·결합할 때 충돌로 대량의 잔해를 만들지 않도록 JAXA가 안전 기준(JERG-2-026)을 기본 요구로 정했다.",
+   "남은 일정으로 주회 관측, 기업 자체 임무, 표적과 충돌하지 않는 안전 궤도로 옮기는 임무 종료 서비스가 예정되었다."
+  ],
+  "quotes": []
+ },
+ "jaxa2024c": {
+  "short": "JAXA (2024c)",
+  "cite": "宇宙航空研究開発機構(JAXA). 「商業デブリ除去実証（CRD2）フェーズIにおける周回観測によるスペースデブリの画像取得について」 プレスリリース, 2024年7月30日.",
+  "url": "https://www.jaxa.jp/press/2024/07/20240730-1_j.html",
+  "summary": [
+   "ADRAS-J가 표적 주위를 도는 '주회 관측'으로 촬영한 영상을 공개했다는 보도 자료다.",
+   "주회 관측은 카메라를 표적에 향한 채 거리를 일정하게 유지하며 원형의 상대 궤도를 따라 돌면서 다양한 방향에서 촬영하는 서비스다.",
+   "7월 15~16일 약 50 m 거리에서 연속 영상 촬영에 성공했다.",
+   "표적은 촬영 내내 위성 분리부(PAF)를 지구 중심 방향으로 향한 채 정지해 있었고, ADRAS-J가 그 주위를 돌았다.",
+   "정점 관측에서 보이던 한쪽 면뿐 아니라 표적 전체의 표면 상태를 확인했다.",
+   "2단계에서 포획 대상 부위로 정한 PAF와 그 주변의 부품·배선 상태, 궤도에서 15년을 보낸 현황을 확인했다.",
+   "비협력 표적의 특정 부위로 돌아 들어가려면 미리 알 수 없는 형상과 반사율 속에서 상대 위치·자세를 자유롭게 제어해야 한다고 설명한다.",
+   "이 성과를 CRD2의 두 목표인 잔해 제거 기술 획득과 일본 기업의 궤도상 서비스 시장 경쟁력 향상을 향한 착실한 한 걸음으로 평가했다.",
+   "PAF를 형상과 구조적 안정성 때문에 2단계의 포획 부위로 정했다고 설명한다."
+  ],
+  "quotes": []
+ },
+ "jaxa2024d": {
+  "short": "JAXA (2024d)",
+  "cite": "宇宙航空研究開発機構(JAXA). 「商業デブリ除去実証（CRD2）フェーズIIの契約締結について」 プレスリリース, 2024年8月20日.",
+  "url": "https://www.jaxa.jp/press/2024/08/20240820-1_j.html",
+  "summary": [
+   "JAXA가 2024년 8월 20일 아스트로스케일과 CRD2 2단계 계약을 맺었다는 보도 자료다.",
+   "CRD2는 지속 가능한 우주 활동을 위해 잔해 제거를 새로운 우주 사업으로 개척하는 것을 목적으로 두 단계로 진행된다.",
+   "1단계에서는 잔해 제거의 핵심 기술인 비협력 표적 접근과 근접 운용 기술을 실증했다.",
+   "2단계에서는 1단계의 기술과 지식을 살려 세계 최초의 대형 우주 잔해 제거 궤도상 실증 등을 할 계획이다.",
+   "2단계도 민간 기업이 자신의 사업 전략에 따라 우주기를 개발·실증하고 JAXA가 기술 지원을 하는 파트너십형 계약이다.",
+   "우주 잔해는 스스로 궤도를 결정하거나 자세를 제어하지 못하고 포획 인터페이스도 없는 '비협력 표적'이라고 설명한다.",
+   "비협력 표적에 접근해 근방에서 위치·자세를 제어하는 것은 서로를 위해 설계된 우주선 간 랑데부·도킹보다 훨씬 어렵다고 지적한다.",
+   "JAXA는 CRD2로 새 우주 이용 사업 개척, 민간의 국제 경쟁력 확보, 지속 가능한 우주 활동에 기여하겠다고 밝힌다."
+  ],
+  "quotes": [
+   {
+    "orig": "フェーズIIでは、フェーズIで得られた技術や知見等を活かし、世界初の大型スペースデブリ除去の軌道上実証等を行う計画です。",
+    "ko": "2단계에서는 1단계에서 얻은 기술과 지식을 살려 세계 최초의 대형 우주 잔해 제거 궤도상 실증 등을 할 계획입니다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "jaxa2017kite": {
+  "short": "JAXA (2017)",
+  "cite": "宇宙航空研究開発機構(JAXA). 「宇宙ステーション補給機「こうのとり」6号機（HTV6）の大気圏への再突入完了について」 プレスリリース, 2017年2月6日.",
+  "url": "https://www.jaxa.jp/press/2017/02/20170206_kounotori6_j.html",
+  "summary": [
+   "국제우주정거장 보급기 고노토리 6호기(HTV6)의 대기권 재진입 완료를 알리는 보도 자료다.",
+   "HTV6는 정거장에 물자를 보급하고 임무를 마친 뒤 대기권에 재진입했다.",
+   "이 기체로 운반한 장비를 더해 일본 실험모듈의 초소형 위성 방출 기구(J-SSOD)가 종전의 두 배 수의 초소형 위성을 방출할 수 있게 되었다.",
+   "국내외 기관·대학의 초소형 위성 7기를 방출했다.",
+   "HTV6가 정거장을 떠난 뒤 재진입하기까지의 기간을 이용해 잔해 제거 관련 실증 실험 KITE를 수행했다.",
+   "KITE의 테더 전개는 방출 기구의 결함으로 이루지 못했다.",
+   "그러나 전계 방출형 전자원으로 전류를 흘리는 원리는 확인했다.",
+   "JAXA는 결과를 상세히 분석해 결함 원인을 규명하고 잔해 제거 기술의 실용화에 활용하겠다고 밝혔다."
+  ],
+  "quotes": [
+   {
+    "orig": "「KITE」のテザーの伸展は、放出機構の不具合によりかないませんでしたが、電界放出型電子源を用いて電流を流す原理を確認できました。",
+    "ko": "'KITE'의 테더 전개는 방출 기구의 결함으로 이루지 못했지만, 전계 방출형 전자원을 이용해 전류를 흘리는 원리는 확인할 수 있었다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "isam2025": {
+  "short": "Mulvaney et al. (2025)",
+  "cite": "Mulvaney, J., Arney, D., Williams, C., Morel, J., Stockdale, C., Whitlock, C., and Balaji, V. \"In-Space Servicing, Assembly, and Manufacturing (ISAM) State of Play – 2025 Edition.\" NASA Langley Research Center, 2025. NTRS 20250008988.",
+  "url": "https://ntrs.nasa.gov/citations/20250008988",
+  "summary": [
+   "궤도상 서비싱·조립·제조(ISAM) 분야의 세계 현황을 기술·임무별로 정리한 NASA 보고서의 2025년판이다.",
+   "능동 제거 분야에서 아오룽-1(2016)이 모의 잔해의 포획과 재진입을 시연했다고 정리한다.",
+   "RemoveDEBRIS는 2018년 국제우주정거장에서 방출되어 작살(1.5 m 거리 표적), 그물(자유 비행 큐브샛 포획), 영상 기반 항법을 시험했다.",
+   "ADRAS-J는 2024년 2월 발사되어 2009년부터 궤도에 있던 H-IIA 상단에 접근·관측했고 2024년 11월 임무를 마쳤으며, 15 m 이내 접근을 기록했다고 적는다(한 곳에는 15 feet로 표기되어 있어 일관되지 않다).",
+   "후속 ADRAS-J2는 같은 상단을 안전한 궤도로 옮길 계획이다.",
+   "아스트로스케일은 2026년 여러 잔해를 제거할 수 있는 ELSA-M을, ESA·OHB·ClearSpace는 2028년 PROBA-1을 붙잡아 함께 재진입하는 ClearSpace-1을 계획한다.",
+   "정지궤도에서는 2022년 스젠-21이 베이더우-2 G2를 폐기궤도로 옮겼고, ESA가 발주한 D-Orbit의 RISE가 2028년 여러 고객의 폐기궤도 이동을 시연할 예정이다.",
+   "노스롭 그러먼의 MEV는 2020년 처음 쓰인 최초의 상업 수명 연장 차량이며, MRV는 DARPA RSGS 사업으로 해군연구소가 만든 로봇 탑재체를 단다.",
+   "MRV가 설치하는 MEP는 최대 6년간 궤도 유지 서비스를 제공한다.",
+   "Orbital Express(DARPA·NASA)는 랑데부·근접 운용, 급유, 모듈 교체를 시연했다.",
+   "보고서 일부 항목(예: ELSA-d 연도)에는 오류가 있어, 이 장은 다른 자료로 확인한 내용만 인용했다."
+  ],
+  "quotes": []
+ },
+ "nasa_osam2024": {
+  "short": "NASA (2024)",
+  "cite": "NASA. \"Update on Status of NASA's OSAM-1 Project.\" NASA news, 1 March 2024; and \"On-orbit Servicing, Assembly, and Manufacturing 1 (OSAM-1)\" mission page (updated after October 2024).",
+  "url": "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project/",
+  "summary": [
+   "NASA가 심층 독립 검토 뒤 OSAM-1 사업을 중단하기로 했다는 발표와 그 후속 경과를 담은 자료다.",
+   "중단 이유는 계속된 기술·비용·일정 문제와, 준비되지 않은 우주선 급유에서 멀어지는 업계 전반의 변화로 확정된 협력 상대가 없어진 것이다.",
+   "NASA는 2024년 2월 29일 처음 중단을 결정했다.",
+   "직후 의회는 2024 회계연도 통합 세출법으로 OSAM-1에 2억 2,700만 달러를 배정하고 2026년 발사가 가능한 조정 임무를 검토하라고 지시했다.",
+   "NASA는 의회 지시에 따라 검토했지만 9월 4일 의회에 중단 의사를 통보했다.",
+   "세출위원회의 이의가 없음을 확인하고 10월 1일부터 질서 있는 종료 절차에 들어갔다.",
+   "종료 과정에는 민감한 하드웨어 처분, 잠재적 협력·대체 활용 모색, 기술의 상업 이전이 포함된다.",
+   "OSAM-1은 랜드샛 7 급유와 함께 SPIDER로 3 m 안테나를 조립하고 10 m 복합재 빔을 제조하는 계획이었다.",
+   "SPIDER는 길이 5 m의 경량 로봇팔로, OSAM-1에 실린 로봇팔은 모두 세 개였다."
+  ],
+  "quotes": []
+ },
+ "osam_irb2024": {
+  "short": "OSAM-1 IRB (2024)",
+  "cite": "NASA. \"Final Report of the OSAM-1 Independent Review Board.\" Washington, DC: NASA, 29 February 2024 (released 2024).",
+  "url": "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project/",
+  "summary": [
+   "NASA 우주기술임무본부의 요청으로 OSAM-1 사업의 성과와 투자 수익을 평가한 독립 검토위원회(IRB)의 최종 보고서다.",
+   "OSAM-1은 2015년 RESTORE-L이라는 이름으로 시작되었으며, 미국 정부 소유 위성 랜드샛 7에 랑데부해 급유·이동시키고 로봇팔로 통신 안테나를 조립하는 것이 목표였다.",
+   "위원회는 2023년 11월~2024년 2월 사업 인력과 우주군, 노스롭 그러먼, 맥사, 오비트팹, 아스트로스케일 등 업계 관계자를 면담했다.",
+   "사업은 원래 7억 5,000만 달러 이하의 비용으로 2020년까지 발사할 것으로 예상되었으나, 일정이 7~8년 늦어지고 예산을 15억 달러 초과했다고 평가했다.",
+   "위원회가 추정한 총사업비는 23억 8,000만 달러로, 2023년 11월까지 약 14억 달러를 써 남은 비용이 9억 8,000만 달러였다.",
+   "70% 신뢰 수준의 발사 준비일은 2028년 3월로 추정되었다.",
+   "특히 국가안보 분야를 중심으로 위성 업계가 기존 위성 급유라는 OSAM-1의 주목표를 넘어, 미래 위성을 준비된 인터페이스로 급유하는 방향으로 옮겨 갔다고 지적했다.",
+   "부차 실험으로 여겨진 SPIDER의 조립 시연이 준비되지 않은 위성 서비싱 시험만큼, 혹은 그보다 유용하다고 평가했다.",
+   "발사체 조달 계약이 만료되어 새로 조달해야 하는 등 일정 위험도 제시했다."
+  ],
+  "quotes": [
+   {
+    "orig": "This effort, originally forecast to cost no more than $750M and launch by 2020, is seven to eight years behind schedule and $1,500M over budget – and it is demonstrating satellite servicing capabilities with few strong links to future civil, defense, or commercial plans.",
+    "ko": "원래 비용이 7억 5,000만 달러를 넘지 않고 2020년까지 발사될 것으로 예상했던 이 사업은 일정이 7~8년 늦어지고 예산을 15억 달러 초과했다. 게다가 이 사업이 시연하려는 위성 서비싱 능력은 향후 민간·국방·상업 계획과 강하게 연결된 부분이 거의 없다.",
+    "loc": "본문"
+   }
+  ]
+ },
+ "lin2022": {
+  "short": "Lin (2022)",
+  "cite": "Lin, H.-Y. \"BeiDou-G2: Past and Present.\" arXiv:2204.09258 [astro-ph], April 2022. Purple Mountain Observatory, Chinese Academy of Sciences.",
+  "url": "https://arxiv.org/abs/2204.09258",
+  "summary": [
+   "2022년 1월 스젠-21이 기능을 잃은 베이더우-G2를 정지궤도에서 폐기궤도로 끌어낸 사건과 관련해, 표적의 회전 상태를 분석한 논문이다.",
+   "베이더우-G2는 2009년 발사된 2세대 베이더우 항법위성으로, 1년 뒤 기능을 잃고 정지궤도 띠를 따라 넓게 표류했다.",
+   "스젠-21은 2021년 궤도상 우주 잔해 저감 기술의 검증을 위해 발사되었다.",
+   "베이더우-G2는 정지궤도보다 290~3,100 km 높은 폐기궤도로 옮겨졌다.",
+   "안전한 도킹을 위해 사전에 표적의 회전 상태를 정확히 알아야 했다.",
+   "2010~2019년 자금산천문대 관측망 등으로 얻은 2,964개의 측광 추적 자료에서 922개의 신뢰할 수 있는 회전 주파수를 추출했다.",
+   "회전 속도는 주로 태양복사 때문에 1년 주기로 진동했다.",
+   "10년 동안 연료 누출로 의심되는 회전 이상이 여섯 차례 있었고, 2012년의 충돌이 이후 누출의 계기로 추정되었다.",
+   "2017년 이후에는 남은 연료가 모두 빠져 이상이 없었던 것으로 보았다.",
+   "2014년 태양전지판 손상과 2016년 파편 발생 뒤의 모델로 1년 전파 시 회전축 오차 3° 미만, 회전 속도 오차 0.11°/s를 얻어 도킹 요구 정확도를 충족한다고 결론지었다."
+  ],
+  "quotes": [
+   {
+    "orig": "In January 2022, the defunct satellite BeiDou-G2 was pulled out of geostationary orbit by Shijian-21 to a graveyard orbit.",
+    "ko": "2022년 1월, 기능을 잃은 위성 베이더우-G2가 스젠-21에 의해 정지궤도에서 끌려 나가 폐기궤도로 옮겨졌다.",
+    "loc": "Abstract"
+   }
+  ]
+ },
+ "chote2025": {
+  "short": "Chote et al. (2025)",
+  "cite": "Chote, P., Airey, R., McCormac, J., Pollacco, D., West, R., et al. \"High-precision light curves of Geostationary objects: The PHANTOM ECHOES 2 RPO campaign.\" Advances in Space Research (2025). arXiv:2506.01549.",
+  "url": "https://arxiv.org/abs/2506.01549",
+  "summary": [
+   "MEV-2와 인텔샛 10-02의 근접 운용·도킹 기간을 포함한 14주 동안 정지궤도 위성 여섯 기를 광학 관측한 연구다.",
+   "정지궤도에는 대기 항력 같은 자연적 제거 작용이 없어 잔해 관리에 특별한 주의가 필요하다고 지적한다.",
+   "최초의 상업 서비싱 임무는 2020년 2월 MEV-1과 인텔샛 901의 도킹이었다.",
+   "MEV-1의 도킹은 사고 시 정지궤도 위험을 줄이기 위해 폐기궤도에서 했고, 결합 뒤 MEV-1이 고객을 운용 위치로 되돌렸다.",
+   "MEV-2는 2020년 8월 발사되어 2021년 1월 말 인텔샛 10-02에 도착했고, 몇 주의 근접 운용 끝에 4월 12일 서비스 중단 없이 정지궤도에서 도킹했다.",
+   "MEV는 대부분의 정지궤도 위성에 있는 원지점 엔진 노즐을 붙잡아 위치 유지와 자세 제어를 대신하고, 임무 말에 고객을 폐기궤도에 놓는다.",
+   "MEV-2는 개량형 GEOStar 버스를 기반으로 하며 설계 수명은 15년으로 여러 고객을 서비스할 수 있다.",
+   "고빈도 단색 측광, 다색 관측, 고해상도 영상, 수동 전파 위치 측정을 결합했다.",
+   "번쩍임(glint)을 이용해 분해되지 않는 두 위성의 위치를 제약하고, 도킹 전후 인텔샛 10-02의 측광 특성 변화를 포착했다.",
+   "1% 미만의 측광 정밀도를 얻기 위한 자료 처리 과정을 자세히 기술했다."
+  ],
+  "quotes": [
+   {
+    "orig": "The first commercial servicing mission occurred in February 2020, with the docking of Mission Extension Vehicle 1 (MEV1) with Intelsat 901.",
+    "ko": "최초의 상업 서비싱 임무는 2020년 2월 임무 연장 위성 1호(MEV1)가 인텔샛 901과 도킹하면서 이루어졌다.",
+    "loc": "1. Introduction"
+   }
+  ]
+ },
+ "bombardelli2011": {
+  "short": "Bombardelli & Peláez (2011)",
+  "cite": "Bombardelli, C. and Peláez, J. \"Ion Beam Shepherd for Contactless Space Debris Removal.\" Journal of Guidance, Control, and Dynamics 34(3) (2011). arXiv:1102.1289.",
+  "url": "https://arxiv.org/abs/1102.1289",
+  "summary": [
+   "이온빔으로 운동량을 전달해 잔해를 비접촉 방식으로 제거하는 '이온빔 셰퍼드(IBS)' 개념을 처음 제안한 논문이다.",
+   "궤도 질량 약 6,000톤 가운데 1톤이 넘는 저궤도 물체가 1,000개 이상이며, 능동 제거는 평균 2톤급 물체를 합리적 비용으로 이탈시킬 수 있어야 한다고 본다.",
+   "도킹은 텀블링하는 비협력 표적에 기술적으로 복잡하고 위험하며, 그물·작살은 표적 지향과 재사용이 어렵다고 지적한다.",
+   "레이저 절삭은 멀리서 쓸 수 있지만 큰 표적에는 충격량이 작다고 평가한다.",
+   "셰퍼드 위성은 준중성 플라스마 빔을 표적에 쏘아 힘을 가하고, 반대 방향의 보조 추진기로 반작용을 상쇄한다.",
+   "빔 발산각이 작은(15° 미만) 기존 이온 추진기가 안전 거리에서의 비접촉 기동의 핵심이라고 본다.",
+   "셰퍼드 질량을 최소화하는 최적 비추력이 어빙-스튤링어 특성 속도와 관련된다는 설계 최적화를 제시했다.",
+   "예로 총질량 300 kg 미만의 셰퍼드가 5톤 잔해를 약 7개월 만에 이탈시킬 수 있다고 계산했다.",
+   "빔과 표적의 상호작용(스퍼터링, 플라스마 역류), 장기 근접 비행 제어, 표적 자세 동역학은 추가 연구가 필요하다고 했다.",
+   "연구는 ESA 고등개념팀의 ARIADNA 능동 제거 아이디어 공모 지원을 받았다."
+  ],
+  "quotes": [
+   {
+    "orig": "A new concept for active removal of space debris has been presented, in which a space debris shepherd uses the momentum transmitted by a low-divergence accelerated ion beam in order to achieve contactless debris removal.",
+    "ko": "우주 잔해 '셰퍼드'가 발산각이 작은 가속 이온빔으로 전달되는 운동량을 이용해 비접촉으로 잔해를 제거하는 새로운 능동 제거 개념을 제시했다.",
+    "loc": "6. Conclusions"
+   }
+  ]
+ },
+ "phipps2012": {
+  "short": "Phipps et al. (2012)",
+  "cite": "Phipps, C. R., Baker, K. L., Bradford, B., George, E. V., Libby, S. B., Liedahl, D. A., et al. \"Removing Orbital Debris With Lasers.\" Advances in Space Research 49 (2012). arXiv:1110.3835.",
+  "url": "https://arxiv.org/abs/1110.3835",
+  "summary": [
+   "지상 고출력 펄스 레이저로 잔해를 제거하는 레이저 궤도잔해 제거(LODR) 개념을 최신 기술로 재평가한 논문이다.",
+   "저궤도 잔해가 충돌 연쇄로 이어질 만큼 조밀해졌으며 약 1 cm 이상 잔해가 심각한 위협이라고 진단한다.",
+   "1~10 cm 잔해는 추적되지 않으면서도 치명적 손상을 줄 수 있어 저궤도 우주선에 가장 위험하다고 본다.",
+   "레이저로 물체 표면에 플라스마 분출을 일으켜 속도를 조금 줄이면 재진입해 타 버리게 할 수 있다.",
+   "저비용 경량 모듈식 대형 거울, 레이저에 의한 궤도 변화 계산, 관성핵융합 연구에서 나온 반복 다킬로줄 레이저의 발전을 근거로 든다.",
+   "기계식 제거는 대형 물체 하나에 약 2,700만 달러(Bonnal 추정)가 드는 데 비해, LODR은 작은 물체 하나에 수천 달러, 큰 물체 하나에 약 100만 달러로 추정했다.",
+   "풍선, 에어로젤 포획판 같은 다른 대안은 질량과 발사 비용 면에서 비현실적이라고 평가했다.",
+   "크고 작은 잔해를 모두 다룰 수 있는 해법은 LODR뿐이며 가장 비용 효율적이라고 주장했다.",
+   "LODR 시스템은 잔해 제거 외에도 여러 용도가 있으며, 건설과 운용에 국제 협력이 필수라고 결론지었다."
+  ],
+  "quotes": [
+   {
+    "orig": "A promising proposed solution uses a high power pulsed laser system on the Earth to make plasma jets on the objects, slowing them slightly, and causing them to re‐enter and burn up in the atmosphere.",
+    "ko": "유망한 해법으로 제안된 것은 지상의 고출력 펄스 레이저로 물체에 플라스마 분출을 일으켜 속도를 조금 줄이고, 대기에 재진입해 타 버리게 하는 방식이다.",
+    "loc": "Abstract"
+   }
+  ]
+ },
+ "aglietti2020": {
+  "short": "Aglietti et al. (2020)",
+  "cite": "Aglietti, G. S., Taylor, B., Fellowes, S., Salmon, T., Retat, I., et al. \"The active space debris removal mission RemoveDebris. Part 2: In orbit operations.\" Acta Astronautica 168 (2020): 310–322. doi:10.1016/j.actaastro.2019.09.001.",
+  "url": "https://doi.org/10.1016/j.actaastro.2019.09.001",
+  "summary": [
+   "영국 서리 대학 우주센터가 이끈 유럽연합 지원 능동 제거 실증 임무 RemoveDEBRIS의 궤도 운용 결과를 보고한 논문이다.",
+   "RemoveDEBRIS는 2018년 4월 2일 SpaceX의 CRS-14 보급 임무로 국제우주정거장에 운반되었다.",
+   "정거장에서 궤도로 방출된 뒤 네 가지 핵심 기술을 차례로 시험했다.",
+   "첫째 실험은 모위성이 방출한 큐브샛을 그물로 포획하는 것이었다.",
+   "둘째는 방출된 큐브샛의 상대 위치·자세를 영상 기반 항법(VBN)으로 추정하는 실험이었다.",
+   "셋째는 붐에 고정된 시험 표적에 작살을 쏘는 실험이었다.",
+   "넷째는 드래그 세일을 펼쳐 궤도 이탈을 앞당기는 실험이었다.",
+   "저비용 소형 위성으로 핵심 제거 기술을 궤도에서 검증할 수 있음을 보였다.",
+   "이 책에서는 원문을 직접 내려받지 못해 서지 정보와 요지만 소개하며, 세부 수치는 NASA ISAM(2025) 등으로 확인한 내용만 본문에 썼다."
+  ],
+  "quotes": []
+ },
+ "ost1967": {
+  "short": "Outer Space Treaty (1967)",
+  "cite": "Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies (1967). Text in: United Nations Treaties and Principles on Outer Space, ST/SPACE/11. New York: United Nations, 2002.",
+  "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+  "summary": [
+   "우주 활동의 기본 원칙을 정한 조약으로 1967년 10월 발효했다.",
+   "우주의 탐사와 이용은 모든 국가의 이익을 위해 수행되어야 한다고 선언한다.",
+   "우주와 천체는 어떤 수단으로도 국가 전유의 대상이 아니다.",
+   "국가는 정부와 비정부 주체의 우주 활동에 국제적 책임을 지며 민간 활동을 허가하고 감독해야 한다(제6조).",
+   "발사국은 자국 우주물체가 일으킨 손해에 국제적 배상 책임을 진다(제7조).",
+   "제8조는 등록국이 우주물체와 그 승무원에 대한 관할권과 통제권을 보유한다고 규정한다.",
+   "같은 조는 우주물체와 구성 부품의 소유권이 우주에 있거나 지구로 돌아와도 영향받지 않는다고 규정한다.",
+   "등록국 밖에서 발견된 물체나 부품은 등록국에 반환되어야 한다.",
+   "제9조는 다른 당사국의 이익에 대한 적절한 고려와 유해한 간섭 우려 시 사전 협의를 요구한다.",
+   "'잔해'라는 개념이나 그 소유권 소멸을 따로 정하지 않아, 능동 제거에 등록국의 동의가 필요하다는 해석의 근거가 된다."
+  ],
+  "quotes": [
+   {
+    "orig": "A State Party to the Treaty on whose registry an object launched into outer space is carried shall retain jurisdiction and control over such object, and over any personnel thereof, while in outer space or on a celestial body.",
+    "ko": "우주에 발사된 물체가 등록된 조약 당사국은 그 물체가 우주 공간이나 천체에 있는 동안 그 물체와 그 승무원에 대한 관할권과 통제권을 보유한다.",
+    "loc": "Article VIII"
+   }
+  ]
+ },
+ "katan2012": {
+  "short": "Katan (2012)",
+  "cite": "Katan, C. \"NASA's Next Solar Sail: Lessons from NanoSail – D2.\" Embry-Riddle Aeronautical University, 2012. NTRS 20120015556.",
+  "url": "https://ntrs.nasa.gov/citations/20120015556",
+  "summary": [
+   "NASA의 돛 시험 위성 나노세일-D2의 궤도 비행 자료를 분석한 학생 연구 논문이다.",
+   "나노세일-D2의 목적은 돛의 전개와 궤도 이탈 능력을 시연해 태양돛의 기술 성숙도를 높이는 것이었다.",
+   "위성은 2011년 1월 14일 FASTSAT-HSV01에서 방출되었고, 사흘 뒤인 1월 17일 돛을 펼쳤다.",
+   "3U 큐브샛에서 펼쳐진 정사각형 돛의 면적은 10 m²였고, 길이 2.2 m의 TRAC 붐이 약 5초 만에 돛을 전개했다.",
+   "전개 뒤 사흘 동안 비콘 신호를 보냈고 이후 배터리가 소진되었다.",
+   "나노세일-D2는 제어 없이 243일 동안 궤도를 돌다 약 9개월 만에 재진입했다.",
+   "중력, 대기 항력, 태양복사압 토크가 돛의 자세와 궤도에 영향을 주었다.",
+   "TLE 자료와 시뮬레이션을 비교해 실효 항력 면적이 전체 돛 면적의 약 7~69% 사이에서 변했다고 분석했다.",
+   "돛을 우주 잔해의 궤도 이탈 장치로 쓰는 것이 유망하다고 결론지었다."
+  ],
+  "quotes": [
+   {
+    "orig": "The use of sails as deorbit devices for space debris is promising.",
+    "ko": "돛을 우주 잔해의 궤도 이탈 장치로 쓰는 것은 유망하다.",
+    "loc": "결론"
+   }
+  ]
+ },
+ "celestrak": {
+  "short": "CelesTrak SATCAT (2026)",
+  "cite": "Kelso, T. S. CelesTrak Satellite Catalog (SATCAT). 2026년 12월 2일 내려받은 전체 목록(data/satcat.csv, 약 71,500개 물체).",
+  "url": "https://celestrak.org/satcat/",
+  "summary": [
+   "미국 우주군이 추적·목록화한 인공 우주물체의 이름, 국제 식별번호, 발사·재진입 날짜, 궤도 요소를 CelesTrak이 정리해 공개하는 목록이다.",
+   "이 장에서는 원지점 2,000 km 미만 저궤도에 남은 로켓 동체 1,004개를 추출해 종류별·궤도별로 분석했다.",
+   "SL-16(제니트 2단) 22개 가운데 18개가 경사각 약 71°, 근지점 809~841 km에 모여 있으며 1985~2007년에 발사되었다.",
+   "종류별로는 SL-8 284개, SL-14 107개, 창정 계열 합계 184개, 일렉트론 킥 스테이지 40개 등이다.",
+   "ELSA-d 서비서(2021-022N)와 고객(2021-022AQ)은 2021년 3월 22일 차세대중형위성 1호(2021-022A)와 함께 바이코누르에서 발사되었고, 각각 2025년 7월 27일과 2026년 2월 23일 재진입했다.",
+   "ADRAS-J(2024-034A)는 2024년 2월 18일 발사되었고, 표적 H-IIA 상단(2009-002J)은 근지점 537 km, 원지점 578 km, 경사각 98.2°에 있다.",
+   "RemoveDEBRIS(1998-067NT)는 2021년 12월 4일, 아오룽-1(2016-042F)은 2016년 8월 27일 재진입했다.",
+   "베스파 어댑터(2013-021D)와 같은 발사에서 나온 파편 7개(2013-021E~L)가 2023년 새로 등록되었고 2023년 10월~2024년 1월에 재진입했다.",
+   "MEV-2는 인텔샛 10-02(NORAD 28358)와 결합 상태로 등록되어 있고, 인텔샛 901은 근지점 36,193 km의 폐기궤도에 있다.",
+   "베이더우-2 G2는 근지점 36,136 km, 원지점 38,826 km의 폐기궤도에 있다."
+  ],
+  "quotes": []
+ }
+}

@@ -253,8 +253,6 @@ def build(chapters, make_pdf=True, out="우주쓰레기.pdf", bare=False):
         for lvl, hid, text in c.toc:
             if lvl == "h2":
                 toc.append(f'<li class="l2"><a href="#{hid}">{esc(text)}</a></li>')
-            elif lvl == "h3":
-                toc.append(f'<li class="l3"><a href="#{hid}">{esc(text)}</a></li>')
     toc.append('<li class="lx"><a href="#abbr">부록 A. 약어</a></li>')
     toc.append('<li class="lx"><a href="#gloss">부록 B. 용어 해설 색인</a></li>')
     toc.append('</ul></nav>')
@@ -272,10 +270,13 @@ def build(chapters, make_pdf=True, out="우주쓰레기.pdf", bare=False):
     for c in chs:
         for tid, term, desc in c.terms:
             terms.append((term, tid, c.num))
-    terms.sort(key=lambda t: t[0])
-    gl = ['<dl class="glossary">']
+    merged = {}
     for term, tid, cn in terms:
-        gl.append(f'<dt>{esc(term)}</dt><dd>제{cn}장 · <a href="#{tid}" class="pgref">p.</a></dd>')
+        merged.setdefault(term, []).append((cn, tid))
+    gl = ['<dl class="glossary">']
+    for term in sorted(merged):
+        refs = ", ".join(f'<a href="#{tid}" class="pgref">{cn}장 p.</a>' for cn, tid in merged[term])
+        gl.append(f'<dt>{esc(term)}</dt><dd>{refs}</dd>')
     gl.append('</dl>')
 
     front = (ROOT / "content" / "front.html").read_text(encoding="utf-8") if (ROOT / "content" / "front.html").exists() else ""

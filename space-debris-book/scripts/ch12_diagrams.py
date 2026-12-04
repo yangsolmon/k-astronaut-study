@@ -75,9 +75,9 @@ events = [
     (2020.55, "우주파편 경감\n권고 제정(7월)"),
     (2021.8, "누리호 1차 발사\n(10월, 궤도 진입 실패)"),
     (2022.75, "DA-ASAT 시험 중단 공약·\nIADC 회의 개최(10월)"),
-    (2023.5, "KEPLER(통합 우주위험\n평가 플랫폼) 개발 착수"),
+    (2023.1, "COPUOS에서 중·고궤도\n광학 감시·SSA 레이더\n확충 계획 발표(2월)"),
     (2024.4, "우주항공청(KASA)\n개청(5월)"),
-    (2024.8, "제2차 우주위험대비\n기본계획(2024~2033)"),
+    (2024.8, "제2차 우주위험대비\n기본계획(2024~2033,\n10월)"),
     (2025.4, "어둡고 조용한 하늘(DQS)\n우방국 그룹 가입(5월)"),
     (2025.9, "누리호 4차 발사\n(11월, 13기 투입)"),
     (2026.77, "누리호 5차 발사\n(10월, 14기 사출)"),
@@ -85,9 +85,10 @@ events = [
 fig, ax = plt.subplots(figsize=(8, 3.9))
 ax.set_xlim(2013.5, 2027.3); ax.set_ylim(-3.2, 3.2); ax.axis("off")
 ax.plot([2013.7, 2027.1], [0, 0], color=C1, lw=2)
-for yr in range(2014, 2027):
+for yr in range(2014, 2028):
     ax.plot([yr, yr], [-0.08, 0.08], color=C1, lw=1)
-    ax.text(yr, -0.35, str(yr), ha="center", fontsize=8, color=C1)
+    if yr < 2027:
+        ax.text(yr + 0.5, -0.3, str(yr), ha="center", va="top", fontsize=8, color=C1, bbox=dict(fc="white", ec="none", pad=0.5), zorder=3)
 for i, (x, t) in enumerate(events):
     up = i % 2 == 0
     yy = 1.15 + (i % 4 // 2) * 1.0 if up else -1.25 - (i % 4 // 2) * 1.0

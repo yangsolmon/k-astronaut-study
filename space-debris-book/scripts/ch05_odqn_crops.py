@@ -17,8 +17,6 @@ CROPS = [
     # (출력 파일, 호, 쪽, (x0, y0, x1, y1) @60dpi)
     ("odqn_fy1c_planes.jpg", "ODQNv11i2", 2, (205, 424, 482, 597)),
     ("odqn_usa193_gabbard.jpg", "ODQNv12i2", 1, (228, 432, 488, 600)),
-    ("odqn_iridium_planes.jpg", "ODQNv13i2", 1, (312, 318, 488, 438)),
-    ("odqn_collisions.jpg", "ODQNv13i2", 2, (172, 440, 480, 591)),
     ("odqn_microsat_gabbard.jpg", "ODQNv23i3", 2, (28, 78, 486, 348)),
     ("odqn_c1408_gabbard.jpg", "ODQNv26i1", 1, (272, 421, 478, 572)),
     ("odqn_c1408_decay.jpg", "ODQNv26i1", 3, (180, 82, 478, 281)),

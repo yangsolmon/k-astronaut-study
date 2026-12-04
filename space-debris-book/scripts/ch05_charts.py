@@ -151,17 +151,6 @@ ax.set_xlim(250, 1800)
 ax.legend(frameon=False, fontsize=9)
 save(fig, "altdist_clouds.png")
 
-# 4. 경사각-승교점적경 산점도 (궤도면의 확산)
-fig, ax = plt.subplots(figsize=(7.5, 4.0))
-ax.scatter(fy.raan, fy.inc, s=3, c=C1, alpha=0.5, lw=0, label="펑윈-1C")
-ax.scatter(co.raan, co.inc, s=3, c=C2, alpha=0.6, lw=0, label="코스모스 2251")
-ax.scatter(ir.raan, ir.inc, s=4, c=C4, alpha=0.8, lw=0, label="이리듐 33")
-ax.set_xlabel("승교점 적경 RAAN (도)"); ax.set_ylabel("궤도 경사각 (도)")
-ax.set_xlim(0, 360); ax.set_xticks(range(0, 361, 60))
-ax.set_ylim(70, 110)
-ax.legend(frameon=False, fontsize=9, markerscale=4, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.12))
-save(fig, "raan_inc.png")
-
 # 5. 3차원 위치 스냅숏 (sgp4)
 from sgp4.api import Satrec, jday
 jd, fr = jday(2026, 12, 2, 0, 0, 0)

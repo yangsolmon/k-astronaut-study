@@ -10,7 +10,7 @@
    "이 개념은 이후 '휘플 실드(Whipple shield)'라 불리며 우주선 미소유성체·궤도 쓰레기(MMOD) 방호의 기본 구조가 되었다.",
    "NASA 존슨우주센터의 MMOD 방호 설계 지침(Christiansen et al. 2009)은 휘플의 이 제안을 휘플 실드의 기원으로 소개한다.",
    "논문이 나온 1947년에는 인공 궤도 쓰레기라는 개념이 아직 없었으므로, 위협 대상은 자연 유성체였다.",
-   "오늘날 저궤도에서는 인공 궤도 쓰레기가 미소유성체보다 큰 위협이 되었지만, 실드의 기본 원리는 그대로 쓰인다."
+   "이 책에서는 원문을 직접 확인하지 못했으므로 서지 정보와 NASA 문헌의 설명만을 바탕으로 요지를 적었다."
   ]
  },
  "christiansen2009": {
@@ -54,28 +54,6 @@
     "orig": "Many hundreds of MMOD shields protect ISS elements, differing by location and in materials of construction, mass, thickness and volume.",
     "ko": "수백 종의 MMOD 실드가 ISS 각 요소를 보호하며, 실드는 위치에 따라 재료, 질량, 두께, 부피가 서로 다르다.",
     "loc": "p. 3"
-   }
-  ]
- },
- "christiansen2023": {
-  "short": "Christiansen, Davis & Lyons (2023) — Alternative MMOD Shielding Concepts",
-  "cite": "Christiansen, E. L., Davis, A., Lyons, F. Alternative MMOD Shielding Concepts. Second International Orbital Debris Conference, December 2023 (NTRS 20230014767).",
-  "url": "https://ntrs.nasa.gov/citations/20230014767",
-  "summary": [
-   "NASA 존슨우주센터 HVIT 그룹이 여러 해에 걸쳐 수행한 새로운 MMOD 실드 개념의 초고속 충돌 시험 결과를 정리한 논문이다.",
-   "목표는 스터프드 휘플 실드에 방사선 차폐 기능을 더하는 것과, 압력벽에 난 구멍을 스스로 막는 자가 밀봉 재료를 평가하는 것이었다.",
-   "시험은 같은 충돌 조건, 같은 간격, 비슷한 총 질량의 실드로 수행되어 후면벽 손상을 정량 비교했다.",
-   "수소가 풍부한 고분자 재료를 중간층과 마지막 층에 넣은 실드가 MMOD와 방사선 방호 모두에서 가장 좋았다.",
-   "아이오노머 필름과 탄성체를 포함한 실드는 1기압 압력차에서 지름 6 mm까지의 압력벽 구멍을 막아 냈다.",
-   "ISS에는 약 25톤의 MMOD 실드가 들어가 전체 질량 420톤의 약 6%를 차지한다는 추정을 소개한다.",
-   "오리온 유럽 서비스 모듈처럼 방열판을 바깥 범퍼로 겸용하는 등, 다기능 실드로 질량을 줄이는 접근을 강조한다.",
-   "궤도 쓰레기가 저궤도 우주선의 주된 위협이 되었고 앞으로도 늘어날 수 있으므로 미래 저궤도 우주선의 방호 설계가 이를 감안해야 한다고 지적한다."
-  ],
-  "quotes": [
-   {
-    "orig": "For the International Space Station (ISS), it has been estimated that 25 mt of MMOD shielding has been added to the station’s critical components (crewed modules, external tanks and control moment gyros), which corresponds to approximately 6 percent of the overall 420 mt ISS mass [4].",
-    "ko": "국제우주정거장의 경우 승무원 모듈, 외부 탱크, 제어 모멘트 자이로 등 핵심 부품에 약 25톤의 MMOD 실드가 더해진 것으로 추정되며, 이는 ISS 전체 질량 420톤의 약 6%에 해당한다.",
-    "loc": "Sec. 2"
    }
   ]
  },
@@ -123,28 +101,6 @@
    }
   ]
  },
- "lear2019": {
-  "short": "Lear, Christiansen & Hyde (2019) — BUMPER",
-  "cite": "Lear, D. M., Christiansen, E. L., Hyde, J. L. Bumper: A Tool for Analyzing Spacecraft Micrometeoroid and Orbital Debris Risk. 15th Hypervelocity Impact Symposium, Destin, Florida, 14–19 April 2019 (NTRS 20190022535).",
-  "url": "https://ntrs.nasa.gov/citations/20190022535",
-  "summary": [
-   "NASA의 우주선 MMOD 위험 분석 프로그램 BUMPER의 개요와 활용 실적을 소개한 초록이다.",
-   "BUMPER는 1980년대 후반에 개발되어 이후 계속 유지·사용되었고, 존슨우주센터 HVIT 팀이 전적으로 관리한다.",
-   "사용자는 정부 기관에서 출발해 여러 민간 기업으로 늘어났다.",
-   "ISS의 모든 모듈, 방문 우주선, 외부 부품이 BUMPER로 분석되었고, 우주왕복선은 STS-50 이후 모든 비행이 분석되었다.",
-   "오리온 우주선의 실드 개발, 허블·제임스 웹·페르미 망원경, 스타더스트·뉴호라이즌스·파커 탐사선, 랜드샛 등에도 쓰였다.",
-   "코드 변경은 주로 새 탄도한계식(BLE)의 추가이며, 이는 초고속 충돌 시험 시리즈가 끝날 때마다 이루어진다.",
-   "일부 탄도한계식은 상업적으로 민감하거나 독점 정보이므로 형상관리위원회가 사용자 버전과 배포를 관리한다.",
-   "현행 'Bumper 3'은 64비트 포트란 실행 파일이며 최신 궤도 쓰레기·미소유성체 환경 모델을 사용한다."
-  ],
-  "quotes": [
-   {
-    "orig": "Bumper was used to analyze each of the Space Shuttle missions since STS-50.",
-    "ko": "BUMPER는 STS-50 이후 우주왕복선의 모든 임무를 분석하는 데 쓰였다.",
-    "loc": "p. 1"
-   }
-  ]
- },
  "cline2026": {
   "short": "Cline et al. (2026) — NASA HVIT 그룹 개요",
   "cite": "Cline, C. J., II, Cowardin, H. M., Lawson, C. S., Prior, T. G., et al. A Summary of the NASA Hypervelocity Impact Technology (HVIT) Group: Risk Assessments, Hypervelocity Testing, and Hydrocode Simulations. 18th Hypervelocity Impact Symposium, Monterey, California, 1–6 November 2026 (NTRS 20260001987, abstract).",
@@ -164,50 +120,6 @@
     "orig": "In partnership with White Sands Test Facility (WSTF), HVIT conducts, on average, around 350-400 hypervelocity tests each year.",
     "ko": "HVIT는 화이트샌즈 시험시설(WSTF)과 협력하여 해마다 평균 350~400회의 초고속 충돌 시험을 수행한다.",
     "loc": "p. 3"
-   }
-  ]
- },
- "see1995": {
-  "short": "See et al. (1995) — LDEF 유성체·쓰레기 특별조사단 활동",
-  "cite": "See, T. H., Zolensky, M. E., Bernhard, R. P., Warren, J. L., Sapp, C. A., Dardano, C. B. LDEF Meteoroid & Debris Special Investigation Group Investigations and Activities at the Johnson Space Center. In: LDEF — 69 Months in Space, Third Post-Retrieval Symposium, Part 1. NASA Langley Research Center, February 1995, pp. 257 ff. (NTRS 19950017403).",
-  "url": "https://ntrs.nasa.gov/citations/19950017403",
-  "summary": [
-   "장기노출시설(LDEF)을 1990년 1월 회수한 뒤 존슨우주센터의 유성체·쓰레기 특별조사단(M&D SIG)이 수행한 조사 결과를 정리한 보고이다.",
-   "LDEF는 약 130 m²의 표면을 저궤도 입자 환경에 노출했고, 그중 15.4 m²는 구조 프레임이었다.",
-   "같은 재료로 된 프레임 부재(인터코스탈)를 여러 방향에서 비교해 충돌 흔적의 방향 의존성을 조사했다.",
-   "지름 약 500 µm 이상의 관통 흔적은 전면(진행 방향)과 후면의 비가 약 10:1이었다.",
-   "지름 약 5 µm의 가장 작은 흔적에서는 이 비가 약 50:1로 커졌다.",
-   "측정된 방향별 충돌 밀도 비는 당시의 유성체·궤도 쓰레기 이론 예측과 잘 맞지 않았다.",
-   "주사전자현미경 분석으로 충돌 잔류물의 성분을 조사해 자연 유성체와 인공 쓰레기를 구분하려 했다.",
-   "LDEF 유성체·쓰레기 데이터베이스에는 1만 6,000개가 넘는 개별 충돌 흔적 정보가 수록되어 있었다."
-  ],
-  "quotes": [
-   {
-    "orig": "At the time of this writing the database contained detailed information on more than 16,000 individual impact features that have been documented on LDEF.",
-    "ko": "이 글을 쓰는 시점에 데이터베이스에는 LDEF에서 기록된 1만 6,000개 이상의 개별 충돌 흔적에 대한 상세 정보가 들어 있었다.",
-    "loc": "p. 269"
-   }
-  ]
- },
- "matney2015": {
-  "short": "Matney (2015) — 우주왕복선 창문·방열판 자료",
-  "cite": "Matney, M. Using the Shuttle In Situ Window and Radiator Data for Meteoroid Measurements. Abstract, Stanford Meteor Environment and Effects Workshop, July 2015 (NTRS 20150008170).",
-  "url": "https://ntrs.nasa.gov/citations/20150008170",
-  "summary": [
-   "우주왕복선의 창문과 방열판에 남은 충돌 흔적 자료를 유성체 측정에 활용하는 방안을 다룬 발표 초록이다.",
-   "NASA 존슨우주센터는 1990년대 중반 이후 비행 후 검사를 받은 60회 왕복선 임무의 충돌 크레이터 자료를 보유하고 있다.",
-   "이 임무들의 우주 환경 노출 시간을 합하면 약 2년이다.",
-   "창문은 총 3.565 m²로 약 10 µm 크기의 크레이터까지 식별할 수 있었다.",
-   "방열판은 총 119.26 m²로 지름 약 1 mm까지의 물체에 의한 손상을 기록했다.",
-   "크레이터 잔류물 분석으로 충돌체의 재질을 판정하여 자연 유성체와 인공 쓰레기를 구분했다.",
-   "이 자료는 NASA의 궤도 쓰레기 환경 모델 ORDEM 3.0 개발에 폭넓게 쓰였으며, 약 10 µm~1 mm 범위의 궤도 쓰레기 환경을 연속적으로 보여 준다.",
-   "궤도 쓰레기 분석을 위해 각 표면의 지향과 차폐를 추적한 '실제 비행' 파일이 만들어졌으나, 유성체 분석용 파일은 아직 없다고 밝힌다."
-  ],
-  "quotes": [
-   {
-    "orig": "The windows represent a total area of 3.565 m2, and were capable of resolving craters down to about 10 µm in size.",
-    "ko": "창문의 총면적은 3.565 m²이며, 약 10 µm 크기의 크레이터까지 식별할 수 있었다.",
-    "loc": "Abstract"
    }
   ]
  },

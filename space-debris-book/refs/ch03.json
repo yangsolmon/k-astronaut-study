@@ -16,7 +16,11 @@
       "이 장에서는 인공위성 궤도의 기본 기하와 주기-고도 관계를 소개하는 출발점으로 인용하였다."
     ],
     "quotes": [
-      {"orig": "the squares of the orbital periods of the planets are directly proportional to the cubes of the semi-major axes of their orbits.", "ko": "행성 공전 주기의 제곱은 궤도 장반경의 세제곱에 정비례한다.", "loc": "Kepler's Third Law 항목"}
+      {
+        "orig": "the squares of the orbital periods of the planets are directly proportional to the cubes of the semi-major axes of their orbits.",
+        "ko": "행성 공전 주기의 제곱은 궤도 장반경의 세제곱에 정비례한다.",
+        "loc": "Kepler's Third Law 항목"
+      }
     ]
   },
   "nasa_bsf": {
@@ -36,8 +40,16 @@
       "이 장의 궤도 요소, 정지궤도·GTO, J2 세차와 태양동기궤도 설명에 활용하였다."
     ],
     "quotes": [
-      {"orig": "Planets are not perfectly spherical, and they do not have evenly distributed surface mass.", "ko": "행성은 완전한 구가 아니며 표면 질량도 고르게 분포하지 않는다.", "loc": "Walking Orbits 항목"},
-      {"orig": "A walking orbit whose parameters are chosen such that the orbital plane precesses with nearly the same period as the planet's solar orbit period is called a Sun synchronous orbit.", "ko": "궤도면이 행성의 공전 주기와 거의 같은 주기로 세차하도록 요소를 고른 걷는 궤도를 태양동기궤도라 한다.", "loc": "Sun-Synchronous Orbits 항목"}
+      {
+        "orig": "Planets are not perfectly spherical, and they do not have evenly distributed surface mass.",
+        "ko": "행성은 완전한 구가 아니며 표면 질량도 고르게 분포하지 않는다.",
+        "loc": "Walking Orbits 항목"
+      },
+      {
+        "orig": "A walking orbit whose parameters are chosen such that the orbital plane precesses with nearly the same period as the planet's solar orbit period is called a Sun synchronous orbit.",
+        "ko": "궤도면이 행성의 공전 주기와 거의 같은 주기로 세차하도록 요소를 고른 걷는 궤도를 태양동기궤도라 한다.",
+        "loc": "Sun-Synchronous Orbits 항목"
+      }
     ]
   },
   "vallado2013": {
@@ -72,7 +84,11 @@
       "이 장에서는 CelesTrak TLE 자료로 궤도 요소·가바드 다이어그램·정지위성 경도를 계산할 때 SGP4(파이썬 sgp4 패키지)를 사용한 근거로 인용하였다."
     ],
     "quotes": [
-      {"orig": "Over a quarter century ago, the United States Department of Defense (DoD) released the equations and source code used to predict satellite positions through SpaceTrack Report Number 3 (STR#3).", "ko": "사반세기도 더 전에 미 국방부는 Spacetrack Report No. 3(STR#3)을 통해 위성 위치 예측에 쓰는 방정식과 소스코드를 공개했다.", "loc": "Abstract"}
+      {
+        "orig": "Over a quarter century ago, the United States Department of Defense (DoD) released the equations and source code used to predict satellite positions through SpaceTrack Report Number 3 (STR#3).",
+        "ko": "사반세기도 더 전에 미 국방부는 Spacetrack Report No. 3(STR#3)을 통해 위성 위치 예측에 쓰는 방정식과 소스코드를 공개했다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "celestrak_satcat": {
@@ -91,8 +107,16 @@
       "정지위성 경도 분포와 파편구름 그림은 CelesTrak GP(TLE) 자료(active, fengyun-1c, cosmos-2251, iridium-33 묶음)를 사용했다."
     ],
     "quotes": [
-      {"orig": "We ran out of 5-digit catalog numbers on 2026-07-11.", "ko": "2026년 7월 11일 5자리 카탈로그 번호가 소진되었다.", "loc": "문서 머리 공지"},
-      {"orig": "The legacy text format is not able to support catalog numbers above 99999, Unicode characters, increased precision in numerical fields, or launch/decay dates including time, due to the fixed-column format.", "ko": "기존 텍스트 형식은 고정 열 구조 때문에 99999를 넘는 카탈로그 번호, 유니코드 문자, 더 높은 수치 정밀도, 시각을 포함한 발사·소멸 일자를 담을 수 없다.", "loc": "SATCAT Format Documentation"}
+      {
+        "orig": "We ran out of 5-digit catalog numbers on 2026-07-11.",
+        "ko": "2026년 7월 11일 5자리 카탈로그 번호가 소진되었다.",
+        "loc": "문서 머리 공지"
+      },
+      {
+        "orig": "The legacy text format is not able to support catalog numbers above 99999, Unicode characters, increased precision in numerical fields, or launch/decay dates including time, due to the fixed-column format.",
+        "ko": "기존 텍스트 형식은 고정 열 구조 때문에 99999를 넘는 카탈로그 번호, 유니코드 문자, 더 높은 수치 정밀도, 시각을 포함한 발사·소멸 일자를 담을 수 없다.",
+        "loc": "SATCAT Format Documentation"
+      }
     ]
   },
   "esa_orbits": {
@@ -112,8 +136,16 @@
       "이 장의 궤도 영역 정의와 표 3-2의 기본 수치에 활용하였다."
     ],
     "quotes": [
-      {"orig": "LEO is considered to be under altitudes of 2000 km, this upper limit a consequence of the Van Allen belts above and the harsh environment they create.", "ko": "LEO는 고도 2,000 km 이하로 간주되며, 이 상한은 그 위의 반앨런대와 그것이 만드는 혹독한 환경 때문이다.", "loc": "Low Earth orbit 항목"},
-      {"orig": "A satellite in a Sun-synchronous orbit usually flies at an altitude of between 600 to 800 km.", "ko": "태양동기궤도 위성은 보통 고도 600~800 km 사이를 비행한다.", "loc": "Sun-synchronous orbit 항목"}
+      {
+        "orig": "LEO is considered to be under altitudes of 2000 km, this upper limit a consequence of the Van Allen belts above and the harsh environment they create.",
+        "ko": "LEO는 고도 2,000 km 이하로 간주되며, 이 상한은 그 위의 반앨런대와 그것이 만드는 혹독한 환경 때문이다.",
+        "loc": "Low Earth orbit 항목"
+      },
+      {
+        "orig": "A satellite in a Sun-synchronous orbit usually flies at an altitude of between 600 to 800 km.",
+        "ko": "태양동기궤도 위성은 보통 고도 600~800 km 사이를 비행한다.",
+        "loc": "Sun-synchronous orbit 항목"
+      }
     ]
   },
   "iadc2007": {
@@ -133,8 +165,16 @@
       "이 장의 보호구역 그림과 GEO 폐기궤도 공식의 1차 출처이다."
     ],
     "quotes": [
-      {"orig": "Region A, Low Earth Orbit (or LEO) Region – spherical region that extends from the Earth’s surface up to an altitude (Z) of 2,000 km", "ko": "구역 A, 저궤도(LEO) 영역 – 지표에서 고도(Z) 2,000 km까지 이르는 구형 영역", "loc": "3.3.2절"},
-      {"orig": "235 km is the sum of the upper altitude of the GEO protected region (200 km) and the maximum descent of a re-orbited spacecraft due to luni-solar & geopotential perturbations (35 km).", "ko": "235 km는 GEO 보호구역의 상한(200 km)과, 재궤도된 우주선이 달·태양 및 지구 중력장 섭동으로 내려올 수 있는 최대 하강량(35 km)의 합이다.", "loc": "5.3.1절"}
+      {
+        "orig": "Region A, Low Earth Orbit (or LEO) Region – spherical region that extends from the Earth’s surface up to an altitude (Z) of 2,000 km",
+        "ko": "구역 A, 저궤도(LEO) 영역 – 지표에서 고도(Z) 2,000 km까지 이르는 구형 영역",
+        "loc": "3.3.2절"
+      },
+      {
+        "orig": "235 km is the sum of the upper altitude of the GEO protected region (200 km) and the maximum descent of a re-orbited spacecraft due to luni-solar & geopotential perturbations (35 km).",
+        "ko": "235 km는 GEO 보호구역의 상한(200 km)과, 재궤도된 우주선이 달·태양 및 지구 중력장 섭동으로 내려올 수 있는 최대 하강량(35 km)의 합이다.",
+        "loc": "5.3.1절"
+      }
     ]
   },
   "copuos2010": {
@@ -153,7 +193,11 @@
       "이 장에서는 IADC 기준이 국제 규범으로 반영된 형태로서 궤도 영역별 처분 원칙을 설명할 때 인용하였다(자세한 법·규범은 제10장)."
     ],
     "quotes": [
-      {"orig": "Spacecraft and launch vehicle orbital stages that have terminated their operational phases in orbits that pass through the GEO region should be left in orbits that avoid their long-term interference with the GEO region.", "ko": "GEO 영역을 지나는 궤도에서 운용 단계를 마친 우주선과 발사체 궤도단은 GEO 영역과 장기적으로 간섭하지 않는 궤도에 남겨 두어야 한다.", "loc": "Guideline 7"}
+      {
+        "orig": "Spacecraft and launch vehicle orbital stages that have terminated their operational phases in orbits that pass through the GEO region should be left in orbits that avoid their long-term interference with the GEO region.",
+        "ko": "GEO 영역을 지나는 궤도에서 운용 단계를 마친 우주선과 발사체 궤도단은 GEO 영역과 장기적으로 간섭하지 않는 궤도에 남겨 두어야 한다.",
+        "loc": "Guideline 7"
+      }
     ]
   },
   "odmsp2019": {
@@ -173,8 +217,16 @@
       "이 장의 궤도 영역별 처분 전략과 표 3-6의 주요 출처이다."
     ],
     "quotes": [
-      {"orig": "Leave the structure in an orbit in which, using conservative projections for solar activity, atmospheric drag will limit the lifetime to as short as practicable but no more than 25 years after completion of mission.", "ko": "태양활동에 대한 보수적 예측을 사용하여, 대기항력이 궤도수명을 가능한 한 짧게, 그러나 임무 종료 후 25년을 넘지 않도록 제한하는 궤도에 구조물을 남겨 둔다.", "loc": "4-1 b"},
-      {"orig": "The geosynchronous Earth orbit (GEO) zone is defined as the region between the altitudes of 35,586 and 35,986 km.", "ko": "정지궤도(GEO) 영역은 고도 35,586 km와 35,986 km 사이의 영역으로 정의한다.", "loc": "4-1 해설"}
+      {
+        "orig": "Leave the structure in an orbit in which, using conservative projections for solar activity, atmospheric drag will limit the lifetime to as short as practicable but no more than 25 years after completion of mission.",
+        "ko": "태양활동에 대한 보수적 예측을 사용하여, 대기항력이 궤도수명을 가능한 한 짧게, 그러나 임무 종료 후 25년을 넘지 않도록 제한하는 궤도에 구조물을 남겨 둔다.",
+        "loc": "4-1 b"
+      },
+      {
+        "orig": "The geosynchronous Earth orbit (GEO) zone is defined as the region between the altitudes of 35,586 and 35,986 km.",
+        "ko": "정지궤도(GEO) 영역은 고도 35,586 km와 35,986 km 사이의 영역으로 정의한다.",
+        "loc": "4-1 해설"
+      }
     ]
   },
   "liou2020": {
@@ -193,7 +245,11 @@
       "이 장에서는 중궤도와 고궤도 처분 전략의 변화를 설명할 때 인용하였다."
     ],
     "quotes": [
-      {"orig": "The 2001 ODMSP GPS ± 500 km keep-out zone is relaxed to allow other practical, low-risk disposal options.", "ko": "2001년 ODMSP의 GPS ±500 km 배제 구역을 완화하여 다른 실용적이고 위험이 낮은 처분 방법을 허용한다.", "loc": "슬라이드 9/14"}
+      {
+        "orig": "The 2001 ODMSP GPS ± 500 km keep-out zone is relaxed to allow other practical, low-risk disposal options.",
+        "ko": "2001년 ODMSP의 GPS ±500 km 배제 구역을 완화하여 다른 실용적이고 위험이 낮은 처분 방법을 허용한다.",
+        "loc": "슬라이드 9/14"
+      }
     ]
   },
   "odpo_faq": {
@@ -212,7 +268,11 @@
       "이 장의 궤도수명-고도 관계를 설명하는 공식 기관 기준으로 인용하였다."
     ],
     "quotes": [
-      {"orig": "Debris in orbits below 373 miles (600 kilometers) normally falls back to Earth within several years. At altitudes of 497 miles (800 kilometers), orbital decay often takes centuries.", "ko": "고도 600 km 아래 궤도의 잔해는 보통 수년 안에 지구로 떨어진다. 800 km 고도에서는 궤도 붕괴에 수 세기가 걸리는 경우가 많다.", "loc": "질문 12"}
+      {
+        "orig": "Debris in orbits below 373 miles (600 kilometers) normally falls back to Earth within several years. At altitudes of 497 miles (800 kilometers), orbital decay often takes centuries.",
+        "ko": "고도 600 km 아래 궤도의 잔해는 보통 수년 안에 지구로 떨어진다. 800 km 고도에서는 궤도 붕괴에 수 세기가 걸리는 경우가 많다.",
+        "loc": "질문 12"
+      }
     ]
   },
   "odqn2007a": {
@@ -231,7 +291,11 @@
       "이 장의 가바드 다이어그램(그림 3-13)과 궤도면 분산 그림(그림 3-11 왼쪽)의 출처이다."
     ],
     "quotes": [
-      {"orig": "More than half the identified debris were thrown into orbits with mean altitudes in excess of 850 km.", "ko": "식별된 파편의 절반 이상이 평균 고도 850 km를 넘는 궤도로 흩어졌다.", "loc": "p. 2"}
+      {
+        "orig": "More than half the identified debris were thrown into orbits with mean altitudes in excess of 850 km.",
+        "ko": "식별된 파편의 절반 이상이 평균 고도 850 km를 넘는 궤도로 흩어졌다.",
+        "loc": "p. 2"
+      }
     ]
   },
   "odqn2007b": {
@@ -250,7 +314,11 @@
       "이 장의 궤도면 분산 그림(그림 3-11 오른쪽)의 출처이다."
     ],
     "quotes": [
-      {"orig": "The debris orbits are rapidly spreading (Figure 2) and will essentially encircle the globe by the end of the year.", "ko": "파편의 궤도는 빠르게 퍼지고 있으며(그림 2) 연말이면 사실상 지구 전체를 감쌀 것이다.", "loc": "p. 2"}
+      {
+        "orig": "The debris orbits are rapidly spreading (Figure 2) and will essentially encircle the globe by the end of the year.",
+        "ko": "파편의 궤도는 빠르게 퍼지고 있으며(그림 2) 연말이면 사실상 지구 전체를 감쌀 것이다.",
+        "loc": "p. 2"
+      }
     ]
   },
   "hoosf16": {
@@ -269,7 +337,35 @@
       "이 장의 가바드 다이어그램 설명과 고도대별 밀집 분석의 배경 자료로 인용하였다."
     ],
     "quotes": [
-      {"orig": "When used correctly, Gabbard diagrams can provide important insights into the features of the fragmentation.", "ko": "올바르게 사용하면 가바드 다이어그램은 파쇄의 특징에 관한 중요한 통찰을 줄 수 있다.", "loc": "p. 47"}
+      {
+        "orig": "When used correctly, Gabbard diagrams can provide important insights into the features of the fragmentation.",
+        "ko": "올바르게 사용하면 가바드 다이어그램은 파쇄의 특징에 관한 중요한 통찰을 줄 수 있다.",
+        "loc": "p. 47"
+      }
+    ]
+  },
+  "odqn2022": {
+    "short": "NASA ODPO, ODQN 26(1) (2022), 코스모스 1408의 의도적 파괴",
+    "cite": "NASA Orbital Debris Program Office. The Intentional Destruction of Cosmos 1408. Orbital Debris Quarterly News, Vol. 26, Iss. 1 (March 2022), pp. 1–5.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv26i1.pdf",
+    "summary": [
+      "2021년 11월 15일(세계시 새벽) 러시아의 직접 상승식 위성요격(ASAT) 시험으로 파괴된 코스모스 1408 사건을 처음 정리한 NASA ODPO 기사이다.",
+      "표적은 1982년 발사된 1,750 kg의 소련 전자·신호정보 위성(첼리나-D급, 국제표식 1982-092A, 카탈로그 번호 13552)이었다.",
+      "이 위성은 원래 666 × 636 km, 경사각 82.6°의 임무 궤도에 발사되었다.",
+      "시험 직전에는 대기항력으로 490 × 465 km까지 고도가 낮아져 있었다.",
+      "미 우주군 제18우주통제대대는 사건 직후 추적 가능한 큰 파편 1,500개 이상을 식별했다.",
+      "2022년 3월 7일까지 고유 식별과 궤도 이력을 갖춘 파편 1,604개가 미국 위성 카탈로그에 등록되었다.",
+      "기사는 파편구름의 가바드 다이어그램과 궤도 분포를 제시한다.",
+      "당시 NOAA의 태양 플럭스 예측을 이용해 파편의 장기 궤도 진화를 전망했다.",
+      "파편이 ISS 등 저궤도 유인 시설에 주는 위험을 평가했다.",
+      "이 장에서 코스모스 1408의 파괴 전 궤도를 확인하는 출처로 인용하였다."
+    ],
+    "quotes": [
+      {
+        "orig": "Prior to the ASAT test, Cosmos 1408 had decayed to an orbit of 490 × 465 km altitude (Figure 1).",
+        "ko": "ASAT 시험 이전에 코스모스 1408은 고도 490 × 465 km 궤도까지 낮아져 있었다(그림 1).",
+        "loc": "p. 1"
+      }
     ]
   },
   "odqn2024": {
@@ -285,11 +381,19 @@
       "2년 후 1 mm 이상, 1 cm 이상 모델 파편의 잔존 비율은 각각 약 7%와 9%로, 원래 예측된 약 22%와 26%보다 훨씬 낮았다.",
       "2024년 2월 3일 기준 우주감시망은 코스모스 1408 파편 1,805개를 등록했다.",
       "ODPO는 NOAA의 월별 예측과 27일 예보를 보간해 물체를 전파한다고 설명한다.",
-      "이 장에서 태양활동이 궤도수명과 파편 제거 속도를 바꾼 실증 사례로 인용하였다(그림 3-19)."
+      "이 장에서 태양활동이 궤도수명과 파편 제거 속도를 바꾼 실증 사례로 인용하였다(그림 3-21)."
     ],
     "quotes": [
-      {"orig": "the debris cloud appears to be dragging out faster than originally estimated due to solar flux activity increasing at a faster rate and reaching higher levels than the original Solar Cycle 25 prediction", "ko": "태양 플럭스 활동이 원래의 태양 25주기 예측보다 더 빨리 증가하고 더 높은 수준에 이르렀기 때문에 파편구름은 당초 추정보다 빨리 대기로 끌려 내려가고 있는 것으로 보인다.", "loc": "p. 2"},
-      {"orig": "After the first 2 years, approximately 7% and 9% of modeled fragments greater than 1 mm and 1 cm, respectively, remain on orbit.", "ko": "처음 2년이 지난 뒤 1 mm 이상과 1 cm 이상 모델 파편은 각각 약 7%와 9%만 궤도에 남아 있다.", "loc": "p. 3"}
+      {
+        "orig": "the debris cloud appears to be dragging out faster than originally estimated due to solar flux activity increasing at a faster rate and reaching higher levels than the original Solar Cycle 25 prediction",
+        "ko": "태양 플럭스 활동이 원래의 태양 25주기 예측보다 더 빨리 증가하고 더 높은 수준에 이르렀기 때문에 파편구름은 당초 추정보다 빨리 대기로 끌려 내려가고 있는 것으로 보인다.",
+        "loc": "p. 2"
+      },
+      {
+        "orig": "After the first 2 years, approximately 7% and 9% of modeled fragments greater than 1 mm and 1 cm, respectively, remain on orbit.",
+        "ko": "처음 2년이 지난 뒤 1 mm 이상과 1 cm 이상 모델 파편은 각각 약 7%와 9%만 궤도에 남아 있다.",
+        "loc": "p. 3"
+      }
     ]
   },
   "odqn2025": {
@@ -308,7 +412,11 @@
       "이 장에서 태양주기와 저궤도 잔해 환경의 관계를 설명하며 인용하였다."
     ],
     "quotes": [
-      {"orig": "Nevertheless, there is a strong correlation between the frequency and solar activity, as shown in the Figure.", "ko": "그럼에도 그림에서 보듯이 (회피기동) 빈도와 태양활동 사이에는 강한 상관관계가 있다.", "loc": "p. 1"}
+      {
+        "orig": "Nevertheless, there is a strong correlation between the frequency and solar activity, as shown in the Figure.",
+        "ko": "그럼에도 그림에서 보듯이 (회피기동) 빈도와 태양활동 사이에는 강한 상관관계가 있다.",
+        "loc": "p. 1"
+      }
     ]
   },
   "esa_ser2025": {
@@ -328,8 +436,16 @@
       "이 장에서는 고도대별 혼잡과 태양활동·재진입의 관계를 설명할 때 인용하였다."
     ],
     "quotes": [
-      {"orig": "Another factor that will continue to affect re-entries for the next few years is the high level of solar activity caused by the peak in the current solar cycle.", "ko": "앞으로 몇 년간 재진입에 계속 영향을 줄 또 하나의 요인은 현재 태양주기의 정점이 가져온 높은 태양활동이다.", "loc": "Mitigation compliance 항목"},
-      {"orig": "Intact satellites or rocket bodies are now re-entering the Earth atmosphere on average more than three times a day.", "ko": "온전한 위성이나 로켓 상단이 이제 하루 평균 세 번 이상 지구 대기로 재진입하고 있다.", "loc": "Key 2025 takeaways"}
+      {
+        "orig": "Another factor that will continue to affect re-entries for the next few years is the high level of solar activity caused by the peak in the current solar cycle.",
+        "ko": "앞으로 몇 년간 재진입에 계속 영향을 줄 또 하나의 요인은 현재 태양주기의 정점이 가져온 높은 태양활동이다.",
+        "loc": "Mitigation compliance 항목"
+      },
+      {
+        "orig": "Intact satellites or rocket bodies are now re-entering the Earth atmosphere on average more than three times a day.",
+        "ko": "온전한 위성이나 로켓 상단이 이제 하루 평균 세 번 이상 지구 대기로 재진입하고 있다.",
+        "loc": "Key 2025 takeaways"
+      }
     ]
   },
   "nasa_solarmax2024": {
@@ -348,8 +464,16 @@
       "이 장의 태양주기 사진·그래프(그림 3-17, 3-18)와 25주기 설명의 출처이다."
     ],
     "quotes": [
-      {"orig": "In a teleconference with reporters on Tuesday, representatives from NASA, the National Oceanic and Atmospheric Administration (NOAA), and the international Solar Cycle Prediction Panel announced that the Sun has reached its solar maximum period, which could continue for the next year.", "ko": "화요일 기자 대상 원격회의에서 NASA, 미국 해양대기청(NOAA), 국제 태양주기예측패널 대표들은 태양이 극대기에 도달했으며 이 시기가 내년까지 이어질 수 있다고 발표했다.", "loc": "본문 첫 문단"},
-      {"orig": "Solar Cycle 25 sunspot activity has slightly exceeded expectations,", "ko": "태양 25주기의 흑점 활동은 예상을 약간 넘어섰다.", "loc": "Lisa Upton 발언"}
+      {
+        "orig": "In a teleconference with reporters on Tuesday, representatives from NASA, the National Oceanic and Atmospheric Administration (NOAA), and the international Solar Cycle Prediction Panel announced that the Sun has reached its solar maximum period, which could continue for the next year.",
+        "ko": "화요일 기자 대상 원격회의에서 NASA, 미국 해양대기청(NOAA), 국제 태양주기예측패널 대표들은 태양이 극대기에 도달했으며 이 시기가 내년까지 이어질 수 있다고 발표했다.",
+        "loc": "본문 첫 문단"
+      },
+      {
+        "orig": "Solar Cycle 25 sunspot activity has slightly exceeded expectations,",
+        "ko": "태양 25주기의 흑점 활동은 예상을 약간 넘어섰다.",
+        "loc": "Lisa Upton 발언"
+      }
     ]
   },
   "gopalswamy2023": {
@@ -368,7 +492,11 @@
       "이 장에서 보통 강도의 폭풍도 초저궤도 위성에는 치명적일 수 있음을 보여 주는 사례로 인용하였다."
     ],
     "quotes": [
-      {"orig": "The geomagnetic storm resulted in an elevated thermospheric density and hence the atmospheric drag over an extended period of time that led to the premature deorbit of the 38 satellites", "ko": "지자기 폭풍은 열권 밀도와 그에 따른 대기항력을 오랜 시간 높였고, 이것이 38기 위성의 조기 궤도 이탈로 이어졌다.", "loc": "1. Introduction"}
+      {
+        "orig": "The geomagnetic storm resulted in an elevated thermospheric density and hence the atmospheric drag over an extended period of time that led to the premature deorbit of the 38 satellites",
+        "ko": "지자기 폭풍은 열권 밀도와 그에 따른 대기항력을 오랜 시간 높였고, 이것이 38기 위성의 조기 궤도 이탈로 이어졌다.",
+        "loc": "1. Introduction"
+      }
     ]
   },
   "tsurutani2022": {
@@ -387,7 +515,11 @@
       "이 장에서 사건의 발사 고도·폭풍 세기·밀도 증가 폭에 관한 수치의 출처로 인용하였다."
     ],
     "quotes": [
-      {"orig": "On ~1613 UT, 3 February 2022 SpaceX launched 49 Starlink satellites from Cape Kennedy, Florida into ~210 km altitude orbits where they were to receive subsequent boosts.", "ko": "2022년 2월 3일 약 16시 13분(UT), 스페이스X는 플로리다에서 스타링크 위성 49기를 약 210 km 고도의 궤도로 발사했으며, 위성들은 이후 상승 기동을 할 예정이었다.", "loc": "Abstract"}
+      {
+        "orig": "On ~1613 UT, 3 February 2022 SpaceX launched 49 Starlink satellites from Cape Kennedy, Florida into ~210 km altitude orbits where they were to receive subsequent boosts.",
+        "ko": "2022년 2월 3일 약 16시 13분(UT), 스페이스X는 플로리다에서 스타링크 위성 49기를 약 210 km 고도의 궤도로 발사했으며, 위성들은 이후 상승 기동을 할 예정이었다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "parker2024": {
@@ -407,8 +539,16 @@
       "이 장의 지자기 폭풍과 대기항력 절의 핵심 출처이다."
     ],
     "quotes": [
-      {"orig": "the total mass density of the atmosphere at constant altitude can increase by more than an order of magnitude during a geomagnetic storm", "ko": "지자기 폭풍 동안 일정 고도에서의 대기 총 질량밀도는 한 자릿수 이상 증가할 수 있다", "loc": "I. Introduction"},
-      {"orig": "Automated station-keeping, especially from the Starlink constellation, caused nearly half of all the active satellites in LEO to maneuver at once in response to the storm.", "ko": "특히 스타링크 컨스텔레이션의 자동 궤도유지 때문에 저궤도 운용 위성의 거의 절반이 폭풍에 대응하여 한꺼번에 기동했다.", "loc": "결론"}
+      {
+        "orig": "the total mass density of the atmosphere at constant altitude can increase by more than an order of magnitude during a geomagnetic storm",
+        "ko": "지자기 폭풍 동안 일정 고도에서의 대기 총 질량밀도는 한 자릿수 이상 증가할 수 있다",
+        "loc": "I. Introduction"
+      },
+      {
+        "orig": "Automated station-keeping, especially from the Starlink constellation, caused nearly half of all the active satellites in LEO to maneuver at once in response to the storm.",
+        "ko": "특히 스타링크 컨스텔레이션의 자동 궤도유지 때문에 저궤도 운용 위성의 거의 절반이 폭풍에 대응하여 한꺼번에 기동했다.",
+        "loc": "결론"
+      }
     ]
   },
   "oliveira2024": {
@@ -427,7 +567,11 @@
       "이 장에서 재진입 예측의 불확실성 사례로 인용하였다."
     ],
     "quotes": [
-      {"orig": "The satellite was predicted to reenter on 22 October, but it reentered on 12 October, 10 days before schedule.", "ko": "이 위성은 10월 22일 재진입할 것으로 예측되었으나 예정보다 10일 이른 10월 12일에 재진입했다.", "loc": "Abstract"}
+      {
+        "orig": "The satellite was predicted to reenter on 22 October, but it reentered on 12 October, 10 days before schedule.",
+        "ko": "이 위성은 10월 22일 재진입할 것으로 예측되었으나 예정보다 10일 이른 10월 12일에 재진입했다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "oliveira2025": {
@@ -446,7 +590,11 @@
       "이 장에서 태양활동-재진입 관계의 통계적 근거로 인용하였다."
     ],
     "quotes": [
-      {"orig": "Even with limitedly accurate TLE data, our results indisputably show that satellites reenter faster with higher geomagnetic activity.", "ko": "정확도가 제한된 TLE 자료로도, 우리의 결과는 지자기 활동이 클수록 위성이 더 빨리 재진입한다는 것을 논란의 여지 없이 보여 준다.", "loc": "Abstract"}
+      {
+        "orig": "Even with limitedly accurate TLE data, our results indisputably show that satellites reenter faster with higher geomagnetic activity.",
+        "ko": "정확도가 제한된 TLE 자료로도, 우리의 결과는 지자기 활동이 클수록 위성이 더 빨리 재진입한다는 것을 논란의 여지 없이 보여 준다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "rosengren2015": {
@@ -465,7 +613,11 @@
       "이 장에서 MEO 처분이 GEO와 다른 이유를 설명할 때 인용하였다."
     ],
     "quotes": [
-      {"orig": "the region is far too complex to allow of an adoption of the simple geosynchronous disposal strategy.", "ko": "이 영역은 단순한 정지궤도식 폐기 전략을 채택하기에는 너무 복잡하다.", "loc": "Abstract"}
+      {
+        "orig": "the region is far too complex to allow of an adoption of the simple geosynchronous disposal strategy.",
+        "ko": "이 영역은 단순한 정지궤도식 폐기 전략을 채택하기에는 너무 복잡하다.",
+        "loc": "Abstract"
+      }
     ]
   },
   "alessi2021": {
@@ -484,7 +636,11 @@
       "이 장의 고타원궤도·임계경사각·3체 섭동 설명에 인용하였다."
     ],
     "quotes": [
-      {"orig": "As a consequence of a periodical change in e, the satellite perigee will decrease until possibly magnifying the effect of atmospheric drag (especially under a favoring solar activity to “inflate” Earth’s ionosphere).", "ko": "이심률 e가 주기적으로 변한 결과 위성의 근지점이 낮아지며, (특히 지구 상층대기를 '부풀리는' 태양활동이 유리할 때) 대기항력의 효과가 커질 수 있다.", "loc": "2.1절"}
+      {
+        "orig": "As a consequence of a periodical change in e, the satellite perigee will decrease until possibly magnifying the effect of atmospheric drag (especially under a favoring solar activity to “inflate” Earth’s ionosphere).",
+        "ko": "이심률 e가 주기적으로 변한 결과 위성의 근지점이 낮아지며, (특히 지구 상층대기를 '부풀리는' 태양활동이 유리할 때) 대기항력의 효과가 커질 수 있다.",
+        "loc": "2.1절"
+      }
     ]
   },
   "frueh2013": {
@@ -503,7 +659,11 @@
       "이 장의 태양복사압과 고면적질량비 잔해 설명에 인용하였다."
     ],
     "quotes": [
-      {"orig": "Additionally, a subset of the debris objects have significantly high area-to-mass ratio (HAMR) values, resulting in highly perturbed orbits, e.g. by solar radiation pressure, even if a stable AMR value is assumed.", "ko": "또한 잔해 물체의 일부는 면적질량비(HAMR)가 매우 커서, 면적질량비가 일정하다고 가정하더라도 태양복사압 등에 의해 궤도가 크게 섭동된다.", "loc": "Abstract"}
+      {
+        "orig": "Additionally, a subset of the debris objects have significantly high area-to-mass ratio (HAMR) values, resulting in highly perturbed orbits, e.g. by solar radiation pressure, even if a stable AMR value is assumed.",
+        "ko": "또한 잔해 물체의 일부는 면적질량비(HAMR)가 매우 커서, 면적질량비가 일정하다고 가정하더라도 태양복사압 등에 의해 궤도가 크게 섭동된다.",
+        "loc": "Abstract"
+      }
     ]
   }
 }

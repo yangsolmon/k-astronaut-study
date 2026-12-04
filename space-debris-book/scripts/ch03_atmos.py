@@ -10,6 +10,13 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from ch03_style import save, C1, C2, C3, C4, C5, MU, RE, J2
+from matplotlib.ticker import FuncFormatter, LogLocator
+
+
+def logfmt(axis):
+    """수학 글꼴(DejaVu)로 10^n 눈금을 그린다(한글 글꼴에 U+2212가 없음)."""
+    axis.set_major_formatter(FuncFormatter(lambda v, p: "$10^{%d}$" % round(np.log10(v)) if v > 0 else ""))
+
 
 K = 1.380649e-23; AMU = 1.66054e-27; G0 = 9.80665
 SPEC = {"N2": (28.0134, 3.73e17, 0.0), "O2": (31.9988, 4.4e16, 0.0),
@@ -54,6 +61,7 @@ def fig_density():
     ax.set_xlabel("대기 질량밀도 (kg/m³, 로그 눈금)".replace("³", "$^3$")); ax.set_ylabel("고도 (km)")
     ax.legend(frameon=False, loc="upper right")
     ax.grid(alpha=0.25, which="major")
+    logfmt(ax.xaxis)
     save(fig, "density_altitude.png")
 
 
@@ -88,7 +96,7 @@ def fig_lifetime():
         ax.text(255, y*1.12, lab, fontsize=8, color="#555")
     ax.set_xlim(250, 1000); ax.set_ylim(0.01, 5000)
     ax.set_xlabel("초기 원궤도 고도 (km)"); ax.set_ylabel("궤도수명 (년, 로그 눈금)")
-    ax.legend(fontsize=7, frameon=False, loc="upper left", ncol=2)
+    ax.legend(fontsize=7, frameon=True, loc="lower right", ncol=1)
     ax.grid(alpha=0.25, which="major")
     ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, p: f"{v:g}"))
     save(fig, "lifetime_altitude.png")
@@ -122,6 +130,8 @@ def fig_perturbations():
     ax.set_xlabel("고도 (km, 로그 눈금)"); ax.set_ylabel("가속도 (m/s², 로그 눈금)".replace("²", "$^2$"))
     ax.legend(fontsize=7.4, frameon=True, loc="lower left")
     ax.grid(alpha=0.2, which="major")
+    logfmt(ax.yaxis)
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, p: f"{int(v):,}"))
     save(fig, "perturbations.png")
 
 

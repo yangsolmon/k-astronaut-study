@@ -46,7 +46,7 @@ def save(img, name, maxside=1600):
 
 
 def pdfpage(pdf, page, dpi=150):
-    prefix = WORK / f"{pdf.stem}_p{page}"
+    prefix = WORK / f"{pdf.stem}_p{page}_{dpi}"
     png = Path(f"{prefix}.png")
     if not png.exists():
         subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(page), "-l", str(page),
@@ -76,7 +76,6 @@ for nid, size, name in [
 for path, name in [
     ("b/be/Sputnik_asm.jpg", "sputnik1.jpg"),                                   # PD (NSSDC, NASA)
     ("thumb/c/c1/Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG/1920px-Vanguard_1_satellite_%28flight_backup%29_-_Udvar-Hazy_Center.JPG", "vanguard1.jpg"),  # PD (Daderot)
-    ("f/f6/Thor_Able_Star_with_Transit_4A%2C_Solrad_3_and_Injun_1_%28Jun._29%2C_1961%29.jpg", "transit4a_launch.jpg"),  # PD
     ("thumb/3/34/Starlink_5_train_-_21st_April_2020_21-19_BST.jpg/1920px-Starlink_5_train_-_21st_April_2020_21-19_BST.jpg", "starlink_train.jpg"),  # CC BY-SA 2.0 Steve Elliott
 ]:
     save(Image.open(fetch(COMMONS + path, name.replace(".jpg", "_src"))), name)
@@ -84,27 +83,32 @@ for path, name in [
 # 뱅가드 1호 사진은 가로로 긴 원본에서 위성 부분만
 v = Image.open(OUT / "vanguard1.jpg")
 w, h = v.size
-save(v.crop((int(0.12 * w), int(0.05 * h), int(0.88 * w), int(0.95 * h))), "vanguard1.jpg")
+save(v.crop((int(0.22 * w), int(0.08 * h), int(0.80 * w), int(0.80 * h))), "vanguard1.jpg")
+
+# 오프너: 스카이랩 사진을 가로로 긴 비율로 자르기
+sk = Image.open(OUT / "skylab.jpg")
+w, h = sk.size
+save(sk.crop((0, int(0.02 * h), w, int(0.02 * h + w * 0.56))), "opener_skylab.jpg")
 
 # --- NASA ODPO 보고서 그림 (퍼블릭 도메인) ---
 ODQN = "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/"
 hoosf = fetch("https://ntrs.nasa.gov/api/citations/20220019160/downloads/HOOSF_16e_all_for_STRIVES.pdf", "hoosf16.pdf")
 # HOOSF 16판 p.11(PDF 27쪽) 그림 2.0-1 연도별 파쇄 건수
-save(crop_frac(pdfpage(hoosf, 27), 0.13, 0.205, 0.87, 0.565), "hoosf_breakups_per_year.jpg")
+save(crop_frac(pdfpage(hoosf, 27, 200), 0.155, 0.21, 0.845, 0.597), "hoosf_breakups_per_year.jpg")
 # HOOSF 16판 p.23(PDF 39쪽) 그림 2.1-10 누적 파쇄 건수
-save(crop_frac(pdfpage(hoosf, 39), 0.13, 0.075, 0.87, 0.535), "hoosf_cumulative.jpg")
+save(crop_frac(pdfpage(hoosf, 39, 200), 0.12, 0.095, 0.885, 0.527), "hoosf_cumulative.jpg")
 # HOOSF 16판 p.51(PDF 67쪽) 트랜싯 4A 상단 파편 구름 (가바드 도표)
-save(crop_frac(pdfpage(hoosf, 67), 0.14, 0.085, 0.85, 0.83), "transit4a_gabbard.jpg")
+save(crop_frac(pdfpage(hoosf, 67, 200), 0.14, 0.085, 0.85, 0.795), "transit4a_gabbard.jpg")
 
 v17 = fetch(ODQN + "odqnv17i4.pdf", "odqnv17i4.pdf")
-pg = pdfpage(v17, 3)
-save(crop_frac(pg, 0.515, 0.245, 0.885, 0.475), "westford_needles_stamp.jpg")
-save(crop_frac(pg, 0.515, 0.525, 0.885, 0.805), "westford_orbit.jpg")
+pg = pdfpage(v17, 3, 300)
+save(crop_frac(pg, 0.522, 0.296, 0.943, 0.517), "westford_needles_stamp.jpg")
+save(crop_frac(pg, 0.522, 0.587, 0.943, 0.835), "westford_orbit.jpg")
 
 v13 = fetch(ODQN + "odqnv13i2.pdf", "odqnv13i2.pdf")
-pg = pdfpage(v13, 3)
-save(crop_frac(pg, 0.075, 0.635, 0.36, 0.925), "sts126_window.jpg")
+pg = pdfpage(v13, 3, 300)
+save(crop_frac(pg, 0.592, 0.627, 0.943, 0.838), "sts126_window.jpg")
 
 v30 = fetch(ODQN + "odqnv30i1.pdf", "odqnv30i1.pdf")
-pg = pdfpage(v30, 9)
-save(crop_frac(pg, 0.07, 0.055, 0.945, 0.885).rotate(90, expand=True), "odqn_monthly_2026.jpg")
+pg = pdfpage(v30, 9, 200)
+save(crop_frac(pg, 0.058, 0.09, 0.812, 0.94).rotate(-90, expand=True), "odqn_monthly_2026.jpg")

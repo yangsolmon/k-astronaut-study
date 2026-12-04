@@ -1,0 +1,318 @@
+<chapter num="7" title="환경 모델링과 위험 평가" opener="images/ch07/svs_tracked_cara.jpg" opener-cap="2024년 2월 기준 공개 목록의 추적 가능 물체 약 31,000개(주황색), 그 가운데 운용 위성 약 9,300개(초록색), NASA 컨정션 평가·위험분석(CARA) 팀이 보호하는 위성 약 56기(파란색)를 시각화한 장면. 환경 모델은 이 점들의 분포와 그 아래에 숨은 수많은 작은 파편을 수와 식으로 옮기는 작업이다. 출처: NASA Scientific Visualization Studio, ID 5258 (퍼블릭 도메인)">
+<abstract><p>궤도 환경의 위험은 눈으로 볼 수 없고 실험으로 재현할 수도 없으므로 모델로 평가할 수밖에 없다. 이 장은 우주 쓰레기 환경 모델을 현재의 위험을 계산하는 공학 모델과 수백 년 뒤를 내다보는 진화 모델로 나누어 살펴본다. 먼저 NASA의 ORDEM과 ESA의 MASTER가 어떤 자료로 어떤 출력을 만드는지 비교하고, 충돌률 계산의 바탕인 입자-상자 모델을 식으로 정리한다. 이어 LEGEND·DELTA 등 장기 진화 모델과 IADC 비교 연구, MIT의 MOCAT을 소개하고, 케슬러 증후군과 임계밀도 개념을 수식과 그래프로 설명한다. 임무 후 폐기와 능동 제거의 효과를 보여 주는 시나리오 분석, 충돌확률(Pc) 계산의 기초를 다룬 뒤, 끝으로 ESA 건강지수, CRASH Clock, 궤도 수용력 같은 환경 지표와 2025~2026년 보고서가 그리는 미래를 정리한다.</p></abstract>
+
+<h2>우주 환경 모델이란 무엇인가</h2>
+
+<h3>왜 모델이 필요한가</h3>
+<p>지상 감시망이 목록으로 관리하는 물체는 지름 10 cm 안팎보다 큰 것들뿐이다. 유럽우주국(ESA) 우주쓰레기사무소<fn term="ESA 우주쓰레기사무소(Space Debris Office, SDO)">독일 다름슈타트의 ESA 유럽우주운영센터(ESOC)에 있는 조직. 환경 모델 MASTER와 DELTA를 개발하고, 2017년부터 연례 우주환경 보고서를 낸다.</fn>는 2025년 보고서에서 우주 감시망이 추적하는 물체를 약 40,000개, 그중 운용 탑재체를 약 11,000개로 보면서도, 파국적 손상을 줄 수 있는 1 cm 이상 파편은 120만 개 이상, 10 cm 이상은 50,000개 이상으로 <em>추정</em>했다<cite ref="esa_ser2025"/>. 추적되는 물체보다 추적되지 않는 물체가 수십 배 많고, 그 분포는 오직 표본 관측과 모델을 통해서만 알 수 있다는 뜻이다.</p>
+<p>미래는 더욱 그렇다. 앞으로 200년 동안 어떤 고도에서 몇 번의 충돌이 일어날지, 임무 후 폐기 규칙을 지키면 얼마나 나아질지는 실험할 수 없다. 우주 쓰레기 연구에서 모델은 관측을 보간·외삽하는 도구이자, 정책의 효과를 미리 견주어 보는 유일한 실험실이다. 미국 NASA 궤도 쓰레기 프로그램국<fn term="NASA 궤도 쓰레기 프로그램국(Orbital Debris Program Office, ODPO)">미국 휴스턴 NASA 존슨우주센터의 우주 쓰레기 연구 조직. ORDEM·LEGEND 모델과 NASA 표준 파쇄 모델을 개발하고 계간지 ODQN을 펴낸다.</fn>과 ESA 우주쓰레기사무소가 수십 년 동안 모델 개발에 힘을 쏟아 온 까닭이 여기에 있다.</p>
+
+<fig src="images/ch07/nasa_leo_debris.jpg" size="small" src-note="출처: NASA Orbital Debris Program Office, Wikimedia Commons 경유 (퍼블릭 도메인)">NASA ODPO가 목록 물체의 위치를 바탕으로 만든 저궤도 물체 분포 그래픽. 점은 물체의 위치만 나타내며 크기는 실제 비율과 무관하다. 모델은 이처럼 보이는 물체뿐 아니라 보이지 않는 작은 파편까지 다룬다.</fig>
+
+<h3>공학 모델과 진화 모델</h3>
+<p>환경 모델은 목적에 따라 크게 두 갈래로 나뉜다. 첫째는 <strong>공학 모델</strong>로, 특정 궤도를 도는 우주선이 일정 기간 동안 크기별로 몇 개의 파편과 부딪힐지, 즉 플럭스<fn term="플럭스(flux)">단위 시간 동안 단위 면적을 지나가거나 그 면에 부딪히는 물체의 수. 우주 쓰레기 모델에서는 흔히 '주어진 크기 이상의 파편이 1 m² 단면에 1년 동안 충돌하는 횟수(개/m²/년)'로 나타낸다.</fn>를 계산한다. 우주선 차폐 설계와 임무 위험 평가에 쓰이며, NASA의 ORDEM과 ESA의 MASTER가 대표적이다. 둘째는 <strong>진화 모델</strong>로, 발사·폭발·충돌·대기 감쇠를 모의해 수십~수백 년 뒤의 물체 수와 충돌 횟수를 예측한다. NASA의 LEGEND, ESA의 DELTA가 여기에 속한다. 둘을 잇는 것이 공간밀도<fn term="공간밀도(spatial density)">단위 부피(대개 1 km³)에 들어 있는 물체의 평균 개수. 고도와 위도에 따라 달라지며, 공간밀도에 상대속도를 곱하면 플럭스가 된다.</fn>라는 개념이다. 어떤 고도의 공간밀도와 상대속도를 알면 그곳의 플럭스와 충돌률을 계산할 수 있다.</p>
+
+<tbl caption="우주 쓰레기 환경 모델의 종류와 대표 사례" src-note="자료: Manis 외(2022), Horstmann 외(2021), IADC(2013), Jang 외(2024), D'Ambrosio 외(2022)를 바탕으로 저자 정리">
+<table>
+<tr><th>구분</th><th>주요 질문</th><th>대표 모델(개발 기관)</th><th>주된 출력</th></tr>
+<tr><td>공학 모델</td><td>지금 이 궤도의 우주선은 얼마나 자주 맞는가?</td><td>ORDEM(NASA), MASTER(ESA), SDPA(러시아)</td><td>크기·방향·속도·재료별 플럭스</td></tr>
+<tr><td>진화 모델(몬테카를로)</td><td>앞으로 수백 년 동안 환경은 어떻게 변하는가?</td><td>LEGEND(NASA), DELTA(ESA), LEODEEM(JAXA), DAMAGE(영국), SDM(이탈리아), KSCPROP(인도), MOCAT-MC(MIT)</td><td>연도별 물체 수, 충돌 횟수와 고도</td></tr>
+<tr><td>원천-흡수(입자-상자) 모델</td><td>궤도가 감당할 수 있는 위성 수는?</td><td>MOCAT-3(MIT) 등</td><td>평형점, 궤도 수용력</td></tr>
+<tr><td>환경 지수</td><td>한 임무·물체가 환경에 주는 부담은?</td><td>ESA 건강지수, CSI, CRASH Clock</td><td>단일 점수 또는 시간</td></tr>
+</table>
+</tbl>
+
+<h3>모델의 재료: 목록과 공간밀도</h3>
+<p>모든 모델의 출발점은 관측 자료이다. 10 cm 이상 물체는 미국 우주감시망<fn term="미국 우주감시망(Space Surveillance Network, SSN)">미국 우주군이 운영하는 전 세계 레이더·광학 센서망. 지구 궤도 물체를 추적해 위성 목록을 유지한다. 자세한 내용은 제6장 참조.</fn>의 목록이 기준이 되고, 그보다 작은 파편은 대형 레이더의 통계 관측과 회수된 우주선 표면의 충돌흔으로 추정한다(제6장 참조). 공개 목록만으로도 대략의 공간밀도를 구할 수 있다. 아래 그림은 CelesTrak 위성 목록<cite ref="celestrak"/>에서 근지점이 2,100 km 미만인 궤도상 물체 31,644개를 골라, 각 궤도에서 물체가 고도별로 머무는 시간 비율을 계산해 10 km 두께의 구각(球殼)마다 평균 밀도를 구한 결과이다.</p>
+
+<fig src="images/ch07/spatial_density.png" src-note="자료: CelesTrak SATCAT(2026-12-02) 분석. 저자 작성">고도별 공간밀도(근지점 2,100 km 미만 목록 물체 31,644개). 대형 컨스텔레이션이 자리한 고도 약 450~600 km에서 운용 위성의 밀도가 크게 솟아 있고(최댓값은 약 465 km), 고도 700~1,000 km 부근에는 펑윈-1C·이리듐-코스모스 충돌 같은 과거 파쇄의 파편이 넓게 퍼져 있다. 공개 목록에 없는 물체는 빠져 있다.</fig>
+
+<p>그림에서 보듯 2026년 현재 저궤도 공간밀도의 지형은 둘로 갈라져 있다. 고도 약 465 km에서는 운용 위성 때문에 밀도가 약 8.5×10<sup>−7</sup>개/km³까지 올라가고, 고도 800 km에서는 약 5.5×10<sup>−8</sup>개/km³로 낮지만 그 대부분이 파편이다. 운용 위성은 회피 기동을 할 수 있으나 파편은 그렇지 못하므로, 같은 밀도라도 위험의 성격은 다르다. ESA는 MASTER 모델을 근거로 고도 약 550 km에서 위협이 되는 파편의 수가 운용 위성과 같은 자릿수에 이르렀다고 밝혔다<cite ref="esa_ser2025"/>.</p>
+
+<h2>공학 모델: ORDEM과 MASTER</h2>
+
+<h3>ORDEM의 계보</h3>
+<p>NASA의 궤도 쓰레기 공학 모델 ORDEM<fn term="ORDEM(Orbital Debris Engineering Model)">NASA ODPO가 만드는 궤도 쓰레기 공학 모델. 우주선 궤도와 연도를 입력하면 크기·재료 밀도·방향·속도별 파편 플럭스를 계산한다. 2026년 말 현재 공개판은 ORDEM 3.2이다.</fn>은 1980년대 중반 우주정거장 사업을 지원하기 위해 개발이 시작되었다. 첫 컴퓨터판은 1996년의 ORDEM96이며, 이후 ORDEM2000, ORDEM 3.0, 3.1을 거쳐 2022년 ORDEM 3.2에 이르렀다<cite ref="odqn28_award"/>. ORDEM은 NASA 존슨우주센터에서 두 번째로 많이 요청되는 소프트웨어이며 2024년 NASA 올해의 소프트웨어상을 받았다.</p>
+<quote ref="odqn28_award"><orig>The first computer-based version of ORDEM was released in 1996 as ORDEM96 and pioneered the use of debris population ensembles characterized by altitude, eccentricity, inclination, and size.</orig><ko>ORDEM의 첫 컴퓨터판은 1996년 ORDEM96으로 공개되었으며, 고도·이심률·경사각·크기로 특징지은 파편 모집단 묶음의 사용을 개척했다.</ko></quote>
+<p>판이 바뀔 때마다 다루는 영역이 넓어졌다. ORDEM2000은 고도 200~2,000 km의 원궤도 파편만 다루었지만, ORDEM 3.0부터는 타원궤도와 정지궤도 영역까지 포함하고, 파편을 재료 밀도에 따라 나누며, 플럭스의 불확도를 함께 제공한다<cite ref="manis2022tp"/>.</p>
+
+<tbl caption="ORDEM2000, ORDEM 3.0, ORDEM 3.1의 주요 특징 비교" src-note="자료: Manis 외(2022), NASA/TP-20220004345, Table 1-1을 번역·재구성">
+<table>
+<tr><th>항목</th><th>ORDEM2000</th><th>ORDEM 3.0</th><th>ORDEM 3.1</th></tr>
+<tr><td>대상 기간</td><td>1991~2030년</td><td>2010~2035년</td><td>2016~2050년</td></tr>
+<tr><td>고도 범위(최소 크기)</td><td>200~2,000 km(10 μm 이상, LEO)</td><td colspan="2">비정지궤도 100~40,000 km(10 μm 이상), 정지궤도 34,000~40,000 km(10 cm 이상)</td></tr>
+<tr><td>궤도 형태</td><td>원궤도(반경 방향 속도 무시)</td><td colspan="2">원궤도~고이심률 궤도</td></tr>
+<tr><td>재료별 구분</td><td>없음</td><td colspan="2">intact, 저밀도(1.4 g/cc), 중밀도(2.8 g/cc), 고밀도(7.9 g/cc), NaK 냉각재 방울(0.9 g/cc)</td></tr>
+<tr><td>누적 크기 기준점</td><td>10 μm, 100 μm, 1 mm, 1 cm, 10 cm, 1 m</td><td colspan="2">10 μm부터 1 m까지 반 자릿수 간격 11개</td></tr>
+<tr><td>플럭스 불확도</td><td>없음</td><td colspan="2">있음</td></tr>
+<tr><td>전체 모집단 파일 크기</td><td>13.5 MB</td><td>1.25 GB</td><td>4 GB</td></tr>
+</table>
+</tbl>
+
+<h3>ORDEM의 구조와 출력</h3>
+<p>ORDEM의 핵심은 플럭스 계산이다. 여기서 플럭스는 단면적이 1 m²인 가상의 구형 우주선에 특정 모집단의 주어진 크기 이상 파편이 단위 시간당 부딪히는 비율로 정의된다<cite ref="manis2022tp"/>.</p>
+<quote ref="manis2022tp"><orig>The core capability of the ORDEM program is to compute fluxes.</orig><ko>ORDEM 프로그램의 핵심 기능은 플럭스를 계산하는 것이다.</ko></quote>
+<p>ORDEM은 <strong>자료 기반 모델</strong>이다. 진화 모델 LEGEND로 1 mm 이상의 기준 모집단을 만든 뒤, 헤이스택 초고출력 레이더(HUSIR)<fn term="헤이스택 초고출력 레이더(Haystack Ultrawideband Satellite Imaging Radar, HUSIR)">미국 매사추세츠주 MIT 링컨연구소의 대형 레이더. 하늘의 한 방향을 고정해 지나가는 파편을 통계적으로 세는 방식으로 수 mm급 파편까지 관측한다.</fn>와 골드스톤 레이더<fn term="골드스톤 레이더(Goldstone radar)">미국 캘리포니아주 NASA 심우주통신망 골드스톤 기지의 레이더. 송수신 안테나를 따로 두는 방식으로 HUSIR보다 작은 mm급 파편을 관측하는 데 쓰인다.</fn>의 관측, 우주왕복선 창과 방열판에 남은 충돌흔, 광학망원경 MODEST의 정지궤도 관측 등과 맞도록 척도를 조정한다<cite ref="manis2022tp,horstmann2021"/>. 공간밀도는 궤도의 승교점과 근지점 인수가 무작위로 분포한다고 가정하는 수정 케슬러 밀도함수로 계산한다. 출력 플럭스는 연도, 크기, 재료 밀도군, 그리고 우주선 좌표계에서 본 방향과 상대속도로 나뉜다. 방향과 속도로 나눈 결과는 하늘을 얼음집 벽돌처럼 쪼갠 칸에 담긴다고 해서 '이글루' 형식이라 부른다<cite ref="odpo_web"/>.</p>
+
+<fig src="images/ch07/odpo_ordem_directional.png" size="half" src-note="출처: NASA ODPO, ORDEM 3.2 웹페이지 (퍼블릭 도메인)">ORDEM이 계산한 국제우주정거장 궤도(고도 400 km, 경사각 51.6°, 2022년, 10 μm 이상)의 2차원 방향별 플럭스. 붉은색일수록 플럭스가 크다. 파편은 대부분 진행 방향 좌우의 수평면 근처에서 날아오며, 바로 위아래(천정·천저)에서 오는 것은 드물다.</fig>
+
+<p>위 그림은 공학 모델이 왜 '방향'을 따지는지 보여 준다. 원궤도를 도는 우주선에 부딪히는 파편은 대부분 비슷한 고도의 다른 궤도면에서 비스듬히 교차해 오므로, 충돌은 진행 방향 앞쪽과 좌우의 수평면에 집중된다. 차폐 설계자는 이 분포를 써서 우주선의 어느 면을 더 두껍게 보호할지 정한다(제8장 참조).</p>
+
+<h3>ORDEM 3.2와 코스모스 1408, 그리고 ORDEM 4.0</h3>
+<p>ORDEM은 새 관측 자료가 쌓이거나 큰 파쇄가 일어나면 갱신된다. 2021년 11월 15일 러시아의 코스모스 1408<fn term="코스모스 1408(Cosmos 1408)">1982년 발사된 소련의 정찰위성. 2021년 11월 15일 러시아의 직접상승식 위성요격(ASAT) 미사일 시험으로 파괴되어 1,500개 이상의 추적 파편을 남겼다. 자세한 경과는 제5장 참조.</fn> 위성요격 시험 뒤 NASA는 그 파편을 '특수 모집단'으로 추가한 ORDEM 3.2를 공개했다<cite ref="odqn26_ordem32"/>. NASA 표준 위성 파쇄 모델<fn term="NASA 표준 파쇄 모델(NASA Standard Satellite Breakup Model, SSBM)">폭발·충돌로 생기는 파편의 크기 분포, 면적질량비, 분리 속도를 경험식으로 주는 모델. 1998년 무렵 완성되어 대부분의 환경 모델에 쓰인다. 제4장 참조.</fn>로 만든 초기 파편 구름을 레이더 자료와 비교해 보니 잘 맞아서 추가 조정이 필요 없었다고 한다.</p>
+<quote ref="odqn26_ordem32"><orig>ORDEM 3.2 represents the current best estimate of the dynamic orbital debris environment.</orig><ko>ORDEM 3.2는 동적인 궤도 파편 환경에 대한 현재의 최선 추정치이다.</ko></quote>
+<p>ORDEM 3.1과 3.2를 비교하면 한 번의 파쇄가 공학 모델의 출력을 얼마나 바꾸는지 알 수 있다. 국제우주정거장<fn term="국제우주정거장(International Space Station, ISS)">미국·러시아·유럽·일본·캐나다가 운영하는 유인 우주정거장. 고도 약 400 km, 경사각 51.6°의 궤도를 돈다.</fn> 궤도에서 2022년 플럭스는 3 mm 이상에서 약 4배, 1 cm 이상에서 약 5배로 늘었고, 증가분은 주로 2 mm~20 cm 범위에서 나타났다<cite ref="manis2022odqn"/>. 다만 ORDEM은 플럭스를 연 단위로 평균하므로, 몇 주~몇 달 만에 모양이 크게 바뀌는 갓 생긴 파편 구름의 단기 위험은 별도의 위성파쇄 위험평가 모델(SBRAM)<fn term="위성파쇄 위험평가 모델(Satellite Breakup Risk Assessment Model, SBRAM)">NASA ODPO가 새 파쇄 직후 파편 구름이 특정 우주선에 주는 단기 위험을 평가하는 데 쓰는 모델. 연평균을 쓰는 ORDEM의 한계를 보완한다.</fn>로 다룬다.</p>
+<quote ref="manis2022odqn"><orig>Clearly, the primary contribution of flux increase due to the Cosmos 1408 fragments is in the 2 mm to 20 cm size range.</orig><ko>코스모스 1408 파편으로 인한 플럭스 증가는 분명히 주로 2 mm에서 20 cm 크기 범위에서 나타난다.</ko></quote>
+
+<fig src="images/ch07/odqn_ordem32_size.png" src2="images/ch07/odqn_ordem32_time.png" src-note="출처: Manis &amp; Matney, NASA ODPO, ODQN Vol.26 Iss.2, p.3 (퍼블릭 도메인)">ORDEM 3.2(실선)와 ORDEM 3.1(점선)이 계산한 국제우주정거장 궤도의 누적 플럭스. 왼쪽은 2022년의 크기별 플럭스, 오른쪽은 3 mm 이상과 1 cm 이상 플럭스의 연도별 변화이다. 2022년에 크게 뛴 플럭스는 몇 년 안에 빠르게 줄어들며, 2027년 이후의 변동은 태양주기의 영향이다.</fig>
+
+<p>차세대 모델 ORDEM 4.0도 개발 중이다. ODPO는 2025년 학회 발표에서 그 개발 현황을 소개했고, 2016~2023년 HUSIR와 골드스톤 레이더 관측, 지상 충돌 시험 DebriSat의 측정 결과가 새 모델에 반영될 예정이다<cite ref="odqn29_ordem4"/>. 다만 2026년 12월 현재 ODPO가 공개한 최신판은 ORDEM 3.2이다<cite ref="odpo_web"/>.</p>
+
+<h3>MASTER-8: 사건 기반 모델</h3>
+<p>ESA의 MASTER<fn term="MASTER(Meteoroid and Space Debris Terrestrial Environment Reference)">ESA의 유성체·우주 쓰레기 공학 모델. 알려진 파쇄와 방출 사건을 하나하나 재현해 모집단을 만든다. 최신판은 MASTER-8이다.</fn>는 ORDEM과 같은 일을 하지만 접근이 다르다. 관측에 척도를 맞춘 모집단 대신, 알려진 모든 파쇄, 고체 모터 연소, 원자로 냉각재 방출 같은 <strong>사건을 하나하나 모의</strong>해 그 결과로 모집단을 만든다. 그래서 MASTER의 각 물체에는 '출신', 즉 발생원이 붙어 있다. MASTER-8의 발생원은 발사·임무 관련 물체, 폭발·충돌 파편, NaK 방울<fn term="NaK 방울(NaK droplets)">소련 RORSAT 정찰위성의 원자로 노심 분리 때 새어 나온 나트륨-칼륨 합금 냉각재가 굳어 생긴 금속 구슬. 고도 900~1,000 km, 경사각 약 65°에 많이 남아 있다.</fn>, 고체 로켓 모터<fn term="고체 로켓 모터(solid rocket motor, SRM)">고체 추진제를 쓰는 로켓 엔진. 연소 중 산화알루미늄 분진(μm급)을 내뿜고, 연소 끝 무렵에는 mm~cm급 슬래그 덩어리를 방출한다. 제4장 참조.</fn>의 슬래그와 분진, 다층 단열재(MLI)<fn term="다층 단열재(multi-layer insulation, MLI)">우주선을 감싸는 얇은 금속 코팅 필름 여러 겹으로 된 단열재. 오래되면 벗겨져 면적질량비가 큰 파편이 된다.</fn> 조각, 페인트 조각, 그리고 작은 입자가 표면을 때릴 때 튀어나오는 이젝타<fn term="이젝타(ejecta)">작은 입자가 우주선 표면에 초고속으로 충돌할 때 튀어나오는 2차 입자. 서브밀리미터급 파편의 주요 발생원이다.</fn>이다<cite ref="horstmann2021"/>.</p>
+<p>MASTER는 독일 FGAN의 TIRA 레이더, 유럽 EISCAT 레이더, ESA 우주파편망원경 관측, 그리고 지구로 회수된 LDEF<fn term="장기노출시설(Long Duration Exposure Facility, LDEF)">1984년 우주왕복선이 궤도에 놓고 1990년에 회수한 원통형 실험 위성. 약 5.7년 동안 노출된 표면의 충돌흔이 미소 파편·유성체 모델의 기준 자료가 되었다. 제8장 참조.</fn>, 허블 우주망원경 태양전지판, 유럽 회수 위성 EuReCa의 충돌흔으로 검증된다<cite ref="horstmann2021"/>.</p>
+
+<h3>두 모델의 비교</h3>
+<p>2021년 ESA와 NASA 연구진은 MASTER-8과 ORDEM 3.1을 처음으로 공동 비교했다. 고도 800 km 태양동기궤도<fn term="태양동기궤도(Sun-synchronous orbit, SSO)">궤도면이 태양에 대해 일정한 각도를 유지하도록 경사각을 약 97~99°로 잡은 극궤도. 지구관측 위성이 많이 쓰며, 고도 700~900 km 부근에 오래된 파편이 많이 쌓여 있다.</fn>, 국제우주정거장 궤도, 정지천이궤도<fn term="정지천이궤도(geostationary transfer orbit, GTO)">위성을 정지궤도로 올리기 위해 거치는 길쭉한 타원궤도. 근지점은 수백 km, 원지점은 약 36,000 km이다.</fn>에서 크기별 누적 플럭스를 비교한 결과는 다음 표와 같다.</p>
+
+<tbl caption="MASTER-8과 ORDEM 3.1의 누적 플럭스 비교 결과 요약" src-note="자료: Horstmann 외(2021), 8th European Conference on Space Debris 논문의 서술을 바탕으로 저자 정리">
+<table>
+<tr><th>크기</th><th>고도 800 km 태양동기궤도</th><th>국제우주정거장 궤도</th><th>정지천이궤도</th></tr>
+<tr><td>1 m</td><td>거의 동일</td><td>MASTER-8이 약간 높음</td><td>거의 동일</td></tr>
+<tr><td>1 cm</td><td>MASTER-8이 2.3배 높음</td><td>1 m와 비슷한 로그 차이 유지</td><td>MASTER-8이 3배 높음</td></tr>
+<tr><td>약 2 mm</td><td>두 모델이 같아짐</td><td>두 모델의 경향이 바뀜</td><td>두 모델이 비슷해짐</td></tr>
+<tr><td>1 mm 이하</td><td>ORDEM 3.1이 높음(서브밀리미터에서 약 두 자릿수)</td><td>ORDEM 3.1이 높음(10 μm에서 최대 2.5 자릿수)</td><td>ORDEM 3.1이 2~10배 높음</td></tr>
+<tr><td>작은 크기 플럭스의 주된 원인</td><td colspan="3">MASTER-8: 이젝타, SRM 슬래그·분진, 페인트 조각 / ORDEM 3.1: 중밀도·고밀도 파편군</td></tr>
+</table>
+</tbl>
+
+<quote ref="horstmann2021"><orig>At 1 cm, a critical diameter threshold for collision risk estimations, MASTER-8 indicates a flux which is higher by a factor of 2.3.</orig><ko>충돌 위험 평가의 핵심 지름 기준인 1 cm에서 MASTER-8은 2.3배 높은 플럭스를 나타낸다.</ko></quote>
+<p>차이가 생기는 이유는 모델 철학에 있다. ORDEM은 mm급 모집단을 우주왕복선 충돌흔에, 5 mm 이상은 HUSIR 레이더 자료에 맞추었기 때문에 1~2 mm 부근에서 기울기가 가파르다. MASTER는 발생원별로 궤도 수명이 다른 입자를 각각 모의하므로 플럭스 곡선이 계단 모양을 띤다. 두 모델 모두 '진실은 그 사이 어딘가에 있을 것'이라 보며, 결론은 분명하다.</p>
+<quote ref="horstmann2021"><orig>Of note, the agreement between the models is best where there is good data on the orbital debris environment</orig><ko>주목할 점은, 궤도 파편 환경에 관한 좋은 자료가 있는 곳에서 두 모델의 일치가 가장 좋다는 것이다.</ko></quote>
+<p>모델 사이의 차이는 결함이라기보다 관측이 더 필요한 크기와 궤도를 가리키는 표지이다. 1 mm~1 cm 파편은 추적되지 않으면서도 우주선을 관통할 수 있어 위험 평가에서 가장 중요하지만, 관측 자료는 가장 부족하다. 우주선 설계자가 두 모델을 모두 돌려 보는 일이 드물지 않은 것도 이 때문이다.</p>
+
+<h2>입자-상자 모델과 충돌률</h2>
+
+<h3>기체 분자 운동론의 비유</h3>
+<p>복잡한 모델의 바탕에는 놀랍도록 단순한 식이 있다. 우주 쓰레기를 상자 속에서 무작위로 날아다니는 기체 분자처럼 생각하는 <strong>입자-상자 모델</strong><fn term="입자-상자 모델(particle-in-a-box model)">일정 부피 안의 물체들이 무작위 방향으로 움직인다고 보고, 기체 분자 운동론처럼 밀도·단면적·상대속도의 곱으로 충돌률을 구하는 근사 모델. 궤도역학의 세부를 무시하는 대신 계산이 매우 빠르다.</fn>이다. 표적 하나가 공간밀도 <em>n</em>인 파편 속을 상대속도 <em>v</em><sub>rel</sub>로 움직이면, 시간 Δ<em>t</em> 동안 표적은 단면적 σ와 길이 <em>v</em><sub>rel</sub>Δ<em>t</em>의 원기둥을 쓸고 지나간다. 그 안에 든 파편의 기대 개수가 곧 기대 충돌 횟수 λ이다.</p>
+<p class="eq">λ = <em>n</em> · σ · <em>v</em><sub>rel</sub> · Δ<em>t</em> ,    <em>F</em> = <em>n</em> · <em>v</em><sub>rel</sub></p>
+<p>여기서 <em>F</em>는 플럭스이다. 충돌은 서로 독립인 드문 사건이므로 포아송 과정<fn term="포아송 과정(Poisson process)">서로 독립적인 사건이 일정한 평균 비율로 무작위하게 일어나는 확률 과정. 기대 횟수가 λ일 때 한 번도 일어나지 않을 확률은 e<sup>−λ</sup>이다.</fn>으로 볼 수 있고, 적어도 한 번 충돌할 확률은 다음과 같다.</p>
+<p class="eq"><em>P</em> = 1 − exp(−λ) ≈ λ   (λ ≪ 1일 때)</p>
+<p>충돌 단면적<fn term="충돌 단면적(collision cross-section)">두 물체가 충돌하려면 중심이 서로 얼마나 가까이 지나야 하는지를 면적으로 나타낸 값. 두 물체를 구로 보면 반지름 합을 반지름으로 하는 원의 넓이이다.</fn> σ는 두 물체를 구로 볼 때 반지름의 합 <em>R</em> = <em>r</em><sub>1</sub> + <em>r</em><sub>2</sub>를 써서 σ = π<em>R</em><sup>2</sup>이 된다. 작은 파편이 큰 위성에 부딪히는 경우 σ는 사실상 위성의 단면적이다. 2025년 메가 컨스텔레이션 환경을 분석한 Thiele 등의 연구도 고도 껍질별 수밀도, 평균 상대속도, 물체 종류 쌍별 단면적을 곱하는 바로 이 방식으로 충돌률을 계산했다<cite ref="thiele2025"/>.</p>
+
+<fig src="images/ch07/pib_concept.png" src-note="저자 작성 (개념도)">입자-상자 모델의 개념. 왼쪽: 단면적 σ인 표적이 Δt 동안 쓸고 가는 원기둥 부피 σ·v<sub>rel</sub>·Δt 안에 든 파편 수가 기대 충돌 횟수이다. 오른쪽: 물체 N개가 서로 부딪히는 쌍의 수는 N(N−1)/2이므로 전체 충돌률은 N²에 비례한다.</fig>
+
+<h3>상대속도와 충돌 에너지</h3>
+<p>저궤도의 원궤도 속도는 고도 400 km에서 약 7.7 km/s, 800 km에서 약 7.5 km/s이다. 같은 고도의 두 원궤도가 궤도면 사이 각 θ로 교차하면 상대속도는 <em>v</em><sub>rel</sub> = 2<em>v</em> sin(θ/2)가 된다. 궤도면이 거의 정반대인 정면충돌에서는 15 km/s에 가깝다. 2009년 2월 10일 고도 776 km에서 이리듐 33과 코스모스 2251<fn term="이리듐 33–코스모스 2251 충돌(Iridium 33–Cosmos 2251 collision)">2009년 2월 10일 미국 통신위성 이리듐 33과 비운용 러시아 위성 코스모스 2251이 시베리아 상공에서 충돌한 사건. 온전한 두 위성이 우발적으로 충돌한 첫 사례이다. 제5장 참조.</fn>이 부딪힐 때의 상대속도는 11.7 km/s였다<cite ref="esa_about"/>. Thiele 등은 고도 550 km에서 궤도상 물체 사이의 전형적인 상대속도를 약 10 km/s로 보았다<cite ref="thiele2025"/>.</p>
+<quote ref="thiele2025"><orig>At an altitude of 550 km, for example, the resulting typical relative speed between RSOs is about 10 km/s.</orig><ko>예컨대 고도 550 km에서 궤도상 물체 사이의 전형적인 상대속도는 약 10 km/s이다.</ko></quote>
+
+<fig src="images/ch07/impact_velocity.png" src-note="저자 작성 (원궤도 근사 계산). 11.7 km/s 값: ESA, About space debris">같은 고도의 두 원궤도가 교차할 때 궤도면 사이 각에 따른 상대속도. 점선은 이리듐 33–코스모스 2251 충돌의 상대속도 11.7 km/s이다. 운동에너지는 속도의 제곱에 비례하므로, 10 km/s로 부딪히는 1 cm 알루미늄 구슬은 같은 질량의 TNT보다 큰 에너지를 지닌다.</fig>
+
+<p>이처럼 큰 속도 때문에 충돌의 결과는 '파국적'인지 아닌지로 나뉜다. 대부분의 진화 모델은 충돌체의 운동에너지를 표적 질량으로 나눈 값이 40 J/g을 넘으면 표적이 완전히 부서지는 파국적 충돌<fn term="파국적 충돌(catastrophic collision)">충돌로 표적 위성이나 로켓 상단이 완전히 부서지는 충돌. 진화 모델에서는 대개 충돌체 운동에너지 대 표적 질량비가 40 J/g을 넘는 경우로 정의한다. 그보다 작으면 표적 일부만 깨지는 비파국적 충돌이다.</fn>로 본다<cite ref="liou2008asr,iadc2013"/>. 10 km/s에서 1 g당 운동에너지는 50 kJ이므로, 질량이 표적의 약 0.1%만 되어도 파국적 충돌을 일으킬 수 있다.</p>
+
+<h3>고도별 플럭스 어림과 N² 법칙</h3>
+<p>앞 절의 공간밀도에 상대속도 10 km/s를 곱하면 목록 물체의 플럭스를 어림할 수 있다. 다음 그림의 계산에 따르면 단면적 10 m²인 위성이 목록 물체와 한 번 부딪히기까지의 평균 시간은 고도 400 km에서 약 19,000년, 800 km에서 약 5,800년이다. 이는 모든 물체가 무작위 방향으로 10 km/s로 움직인다고 가정한 상한에 가까운 값이다. 같은 궤도 껍질에서 나란히 도는 컨스텔레이션 위성끼리는 상대속도가 훨씬 작고, 운용 위성은 회피 기동을 한다.</p>
+
+<fig src="images/ch07/flux_vs_alt.png" src-note="자료: CelesTrak SATCAT(2026-12-02) 분석. 저자 계산(상대속도 10 km/s 가정)">입자-상자 근사로 계산한 고도별 목록 물체 플럭스(왼쪽 축)와 단면적 10 m² 위성의 연간 기대 충돌 횟수(오른쪽 축). 고도 400 km에서 약 5.2×10<sup>−6</sup>개/m²/년, 800 km에서 약 1.7×10<sup>−5</sup>개/m²/년이다. 추적되지 않는 1~10 cm 파편까지 넣으면 값은 수십 배 커진다.</fig>
+
+<box title="계산 예시: 고도 800 km 위성의 10년 충돌확률">
+<p>고도 800 km의 목록 물체 공간밀도를 <em>n</em> ≈ 5.5×10<sup>−8</sup>개/km³, 상대속도를 10 km/s로 두면 플럭스는 <em>F</em> = 5.5×10<sup>−8</sup> × 10 × 3.16×10<sup>7</sup> s/년 × 10<sup>−6</sup> km²/m² ≈ 1.7×10<sup>−5</sup>개/m²/년이다.</p>
+<p>단면적 10 m²인 위성이 10년 동안 운용되면 λ = 1.7×10<sup>−5</sup> × 10 × 10 ≈ 1.7×10<sup>−3</sup>이고, 충돌확률은 약 0.17%이다. 미국 정부 경감 표준관행(2019)은 임무 중 10 cm 이상 물체와의 충돌 확률을 0.001 미만으로 제한하므로<cite ref="odqn24_1"/>, 이 위성은 회피 기동 능력이 없다면 기준을 넘는다. 이것이 저궤도 위성에 추진계와 컨정션 평가가 사실상 필수가 된 이유이다(제8장 참조).</p>
+</box>
+
+<p>입자-상자 모델에서 가장 중요한 결론은 충돌률의 <strong>N² 의존성</strong>이다. N개의 물체가 서로 부딪힐 수 있는 쌍의 수는 N(N−1)/2이므로, 같은 부피 안에서 물체 수가 두 배가 되면 전체 충돌률은 약 네 배가 된다.</p>
+<quote ref="esa_about"><orig>As a consequence of the rising debris object count, the probability for catastrophic collisions will also grow progressively; doubling the number of objects will increase the collision risk by approximately four times.</orig><ko>파편 수가 늘어나면 파국적 충돌의 확률도 점점 커진다. 물체 수가 두 배가 되면 충돌 위험은 약 네 배로 늘어난다.</ko></quote>
+<p>반면 대기 항력에 의한 자연 제거는 물체 수에 비례(N<sup>1</sup>)할 뿐이다. 생성은 N²으로, 제거는 N으로 늘어나므로, 물체 수가 어느 선을 넘으면 생성이 제거를 이길 수밖에 없다. 이 단순한 비대칭이 뒤에서 다룰 케슬러 증후군의 수학적 핵심이다.</p>
+
+<h2>장기 진화 모델: LEGEND·DELTA·MOCAT</h2>
+
+<h3>LEGEND의 구조</h3>
+<p>LEGEND<fn term="LEGEND(LEO-to-GEO Environment Debris model)">NASA ODPO의 3차원 우주 쓰레기 진화 모델. 1957년 이후의 역사를 재현하고 미래 200년을 몬테카를로 방식으로 예측한다. 고도 200~50,000 km를 다룬다.</fn>는 NASA ODPO의 장기 환경 예측 주력 모델로, 고도 200~50,000 km의 저궤도·중궤도·정지궤도를 모두 다룬다. 1957년부터 현재까지의 역사를 재현하는 부분과 미래를 예측하는 부분으로 이루어져 있으며, 운용·폐기 위성, 로켓 상단, 파쇄 파편, 임무 관련 파편을 포함해 최소 1 mm 크기까지 다룰 수 있다<cite ref="odpo_web"/>. 궤도 전파에는 PROP3D와 GEOPROP<fn term="PROP3D·GEOPROP">LEGEND가 쓰는 궤도 전파기. PROP3D는 저궤도~중궤도 물체를, GEOPROP는 정지궤도 영역 물체를 대상으로 지구 중력장의 비구형 성분, 일월 섭동, 태양복사압, 대기 항력 등을 반영해 궤도를 계산한다.</fn>를, 파쇄에는 NASA 표준 파쇄 모델을 쓴다.</p>
+<p>LEGEND의 미래 예측은 정해진 간격(Liou와 Johnson의 2008년 연구에서는 5일)마다 모든 물체 쌍의 충돌 확률을 계산하고, 난수를 뽑아 그 확률과 비교해 실제로 충돌이 일어났는지를 정한다. 충돌이 '일어나면' 표준 파쇄 모델로 파편을 만들어 모집단에 더한다. 충돌은 10 cm 이상 물체끼리만 고려하는데, 이는 감시망의 탐지 한계이자 궤도상 질량의 95% 이상이 이 크기에 있기 때문이다<cite ref="liou2008asr"/>. 결과는 흔히 유효 물체 수<fn term="유효 물체 수(effective number of objects)">LEGEND 결과를 나타내는 단위. 각 물체가 한 궤도 주기 가운데 고도 200~2,000 km에 머무는 시간 비율을 더한 값이다. 저궤도를 가끔만 지나는 타원궤도 물체를 그 비율만큼만 세기 위한 것이다.</fn>로 나타낸다.</p>
+
+<h3>몬테카를로와 불확실성</h3>
+<p>충돌은 확률적 사건이므로 한 번의 모의 결과는 하나의 '가능한 미래'일 뿐이다. 그래서 진화 모델은 같은 조건으로 수십~수백 번 모의하고 그 평균과 분포를 본다. 이를 몬테카를로 방법<fn term="몬테카를로 방법(Monte Carlo method)">난수를 써서 같은 확률 실험을 여러 번 되풀이하고, 결과의 평균과 분포로 답을 추정하는 계산 방법. 우주 쓰레기 진화 모델에서는 충돌·폭발 발생 여부를 난수로 정한다.</fn>이라 한다. LEGEND의 통상 예측 기간은 200년이며, 대개 100회 이상의 실행 평균으로 결론을 낸다<cite ref="odpo_web"/>.</p>
+<quote ref="odpo_web"><orig>The typical projection period in LEGEND is 200 years.</orig><ko>LEGEND의 통상적인 예측 기간은 200년이다.</ko></quote>
+<p>개별 실행 사이의 차이는 생각보다 크다. 2005년 말까지의 역사에 '그 뒤 발사 없음'을 가정한 150회 실행에서, 23회(약 15%)는 200년 뒤 모집단이 줄었고 127회(약 85%)는 늘었다<cite ref="liou2008asr"/>. 시작 물체 수는 7,667개였고 200년 뒤 평균은 11,149개, 중앙값은 10,686개였다. 평균이 중앙값보다 큰 것은 소수의 실행에서 충돌이 연쇄적으로 일어나 모집단이 크게 불어나기 때문이다.</p>
+<quote ref="liou2008asr"><orig>Collectively, 23 out of the 150 MC runs (~15%) predict a population decrease in 200 years while the remaining 127 runs (~85%) predict a population growth in 200 years even without new launches.</orig><ko>종합하면 150회 몬테카를로 실행 가운데 23회(약 15%)는 200년 뒤 모집단 감소를, 나머지 127회(약 85%)는 새 발사가 없는데도 모집단 증가를 예측한다.</ko></quote>
+
+<fig src="images/ch07/monte_carlo.png" src-note="저자 작성 (이 장의 저자 예시 모델로 계산. 실제 환경 예측이 아님)">몬테카를로 방식의 개념을 보여 주는 저자 예시 모델 계산. 단일 고도 껍질에 연 60개 위성 투입, 폐기 준수 90%를 가정하고 충돌 발생을 포아송 난수로 정해 300회 실행했다. 왼쪽은 개별 실행 40개(회색)와 평균·5~95 백분위, 오른쪽은 200년 뒤 물체 수의 분포이다. 같은 조건에서도 결과는 약 9,000개에서 32,000개까지 퍼진다.</fig>
+
+<p>수백 년 동안 수만~수백만 개 물체의 궤도를 따라가며 충돌 쌍을 검사하는 계산은 무겁다. 몬테카를로 실행을 수백 번 반복해야 하므로 진화 모델 연구는 고성능 컴퓨터의 힘을 빌리는 경우가 많고, 계산 효율 자체가 연구 주제가 된다.</p>
+
+<fig src="images/ch07/nasa_pleiades.jpg" size="half" src-note="출처: NASA Ames Research Center, 사진 ID ACD15-0062-004 (퍼블릭 도메인)">NASA 에임스 연구센터의 슈퍼컴퓨터 플레이아데스(Pleiades). 수백 회의 몬테카를로 실행이 필요한 장기 진화 모의처럼 계산량이 큰 연구에는 이런 고성능 컴퓨터가 쓰인다.</fig>
+
+<h3>IADC 비교 연구와 각국의 진화 모델</h3>
+<p>한 기관의 모델 결과만으로 국제 정책을 정하기는 어렵다. 그래서 기관 간 우주쓰레기 조정위원회(IADC)<fn term="기관 간 우주쓰레기 조정위원회(Inter-Agency Space Debris Coordination Committee, IADC)">1993년 설립된 각국 우주기관의 우주 쓰레기 협의체. 2026년 현재 한국 우주항공청을 포함한 10여 개 기관이 참여하며, 1993년 이후 경감 가이드라인과 공동 연구를 내 왔다. 제10장 참조.</fn>는 2009년 제27차 회의에서 실행과제 AI 27.1을 채택하고, 여섯 기관의 진화 모델로 같은 문제를 풀어 비교했다<cite ref="iadc2013"/>. 참여 모델은 이탈리아우주청(ASI)의 SDM, ESA의 DELTA<fn term="DELTA(Debris Environment Long-Term Analysis)">ESA의 장기 우주 쓰레기 환경 분석 모델. MASTER 모집단을 초기 조건으로 받아 미래 발사·경감·제거 시나리오에 따른 환경 변화를 몬테카를로 방식으로 예측한다.</fn>, 인도우주연구기구(ISRO)의 KSCPROP, 일본 우주항공연구개발기구(JAXA)의 LEODEEM, NASA의 LEGEND, 영국우주청(UKSA)의 DAMAGE였다.</p>
+
+<tbl caption="IADC 저궤도 안정성 비교 연구(AI 27.1)의 설정과 결과" src-note="자료: IADC(2013), UN COPUOS STSC 제50차 회의 발표 자료; Liou 외(2013), ODQN 17-2">
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>기간·수행</td><td>2009~2012년, IADC 제2실무그룹(환경·데이터베이스)</td></tr>
+<tr><td>참여 모델</td><td>SDM(ASI), DELTA(ESA), KSCPROP(ISRO), LEODEEM(JAXA), LEGEND(NASA), DAMAGE(UKSA)</td></tr>
+<tr><td>초기 모집단</td><td>ESA MASTER가 제공한 2009년 5월 1일 기준 10 cm 이상 저궤도 통과 물체</td></tr>
+<tr><td>미래 교통</td><td>2001~2009년 발사의 반복, 위성 임무 수명 8년</td></tr>
+<tr><td>경감 가정</td><td>미래 폭발 없음, 25년 규칙 90% 준수</td></tr>
+<tr><td>파국적 충돌 정의</td><td>충돌체 운동에너지 대 표적 질량비 40 J/g 이상</td></tr>
+<tr><td>계산 규모</td><td>200년 예측, 여섯 모델 합계 725회 몬테카를로 실행</td></tr>
+<tr><td>결과</td><td>여섯 모델 모두 10 cm 이상 모집단이 꾸준히 증가(200년 평균 약 30%). 파국적 충돌은 5~9년에 1회, 주로 고도 800 km와 1,000 km 부근</td></tr>
+</table>
+</tbl>
+
+<quote ref="odqn17_2"><orig>Results from the six different models were consistent – even with a 90% compliance of the commonly-adopted mitigation measures, the simulated LEO debris population increased by an average of approximately 30% in the next 200 years.</orig><ko>여섯 개 모델의 결과는 일관되었다. 널리 채택된 경감 조치를 90% 준수하더라도, 모의된 LEO 파편 모집단은 향후 200년 동안 평균 약 30% 증가했다.</ko></quote>
+<p>여섯 모델은 태양 활동 예측, 궤도 전파, 충돌 확률 계산, 파쇄 모델을 저마다 달리 썼지만 결론은 같았다<cite ref="odqn17_2"/>. 모집단 증가는 주로 고도 800 km 이상에서 나타났는데, 그 아래에서는 대기 항력이 파편 축적을 막아 주기 때문이다<cite ref="iadc2013"/>.</p>
+<quote ref="iadc2013"><orig>The rate of catastrophic collisions varied from 1 every 5 years to 1 every 9 years.</orig><ko>파국적 충돌의 빈도는 5년에 1회에서 9년에 1회 사이였다.</ko></quote>
+
+<h3>학계의 새 모델: MIT MOCAT</h3>
+<p>진화 모델은 오랫동안 우주기관의 전유물이었지만, 메가 컨스텔레이션 시대가 오면서 대학에서도 공개 모델이 나오고 있다. 미국 MIT의 궤도 수용력 평가 도구 MOCAT<fn term="MOCAT(MIT Orbital Capacity Assessment Tool)">미국 MIT 연구진이 개발한 우주 환경 모델 모음. 고도 껍질별 물체 수를 미분방정식으로 다루는 원천-흡수 모델(MOCAT-SSEM 등)과 개별 물체를 따라가는 몬테카를로 모델(MOCAT-MC)로 이루어져 있다.</fn>이 대표적이다. Jang 등이 2024년 발표한 MOCAT-MC는 궤도 전파의 계산 효율을 크게 높여, 200년 동안 수백만 개의 추적 가능 물체를 다루는 시나리오를 실행할 수 있게 했다<cite ref="jang2024"/>. 같은 기간 이전의 최첨단 모의 규모는 약 40만 개였다고 한다. 연구진은 IADC 비교 연구의 시나리오로 모델을 검증한 뒤, 발사가 없는 경우와 운용 위성 80,000기 이상이 포함된 메가 컨스텔레이션 시나리오를 탐색했다.</p>
+<quote ref="jang2024"><orig>A key innovation of our method is the computational efficiency in orbit propagation, which is crucial for handling potentially large numbers of objects over centuries.</orig><ko>우리 방법의 핵심 혁신은 궤도 전파의 계산 효율성으로, 이는 수 세기에 걸쳐 매우 많은 수의 물체를 다루는 데 결정적이다.</ko></quote>
+<p>MOCAT의 또 다른 축은 원천-흡수 모델<fn term="원천-흡수 모델(source-sink model)">물체를 몇 개의 종(운용 위성, 폐기 위성, 파편 등)으로 나누고, 고도 껍질마다 발사·충돌로 생기는 양(원천)과 감쇠·폐기로 사라지는 양(흡수)을 연립 미분방정식으로 나타내는 모델. 입자-상자 모델을 여러 껍질로 확장한 것이다.</fn>이다. 개별 궤도 대신 고도 껍질별 물체 수를 미분방정식으로 다루므로 매우 빠르고, 평형점이나 수용력 같은 해석적 질문에 답하기 좋다. 이 접근으로 계산한 궤도 수용력은 마지막 절에서 다룬다.</p>
+
+<h2>케슬러 증후군과 임계밀도</h2>
+
+<h3>케슬러의 경고: 1978년과 1991년</h3>
+<p>1978년 NASA의 도널드 케슬러<fn term="도널드 케슬러(Donald J. Kessler, 1940~)">미국의 천체물리학자. NASA 존슨우주센터에서 일하며 1978년 위성 충돌로 파편대가 형성될 수 있음을 처음 정량적으로 보였고, 1979년 NASA 궤도 쓰레기 연구 프로그램을 세웠다.</fn>와 버턴 쿠르-팔레는 위성 사이의 충돌 빈도를 계산한 논문에서 '파편대'의 형성을 예측했다<cite ref="kessler1978"/>. 이들은 이 과정을 소행성대의 형성 이론에 견주었고, 발사 제약과 운용 절차를 일찍 도입하면 파편대의 형성을 크게 늦출 수 있다고 보았다.</p>
+<quote ref="kessler1978"><orig>Satellite collisions would produce orbiting fragments, each of which would increase the probability of further collisions, leading to the growth of a belt of debris around the earth.</orig><ko>위성 충돌은 궤도를 도는 파편을 만들고, 그 파편 각각이 추가 충돌 확률을 높여 결국 지구 둘레에 파편대가 자라나게 될 것이다.</ko></quote>
+<p>오늘날 이 과정은 케슬러 증후군<fn term="케슬러 증후군(Kessler syndrome)">궤도의 물체 밀도가 어느 수준을 넘으면 충돌로 생긴 파편이 다시 충돌을 일으키는 연쇄가 자기유지적으로 계속되는 현상. 이름은 1978년 이를 처음 경고한 도널드 케슬러에서 왔다. 충돌 연쇄(collisional cascading)라고도 한다.</fn>으로 불린다. 흔히 영화처럼 순식간에 연쇄 충돌이 일어나는 장면을 떠올리지만, 모델이 보여 주는 실제 모습은 수십~수백 년에 걸쳐 충돌이 조금씩 잦아지는 느린 과정이다. 1991년 케슬러는 이 생각을 '성장의 한계'라는 개념으로 발전시켰다<cite ref="kessler1991"/>.</p>
+<quote ref="kessler1991"><orig>The data that already exist is sufficient to show that cascading collisions will control the future debris environment with no, or very minor increases in the current low-earth-orbit population.</orig><ko>이미 존재하는 자료만으로도, 현재 저궤도 물체 수가 전혀 늘지 않거나 아주 조금만 늘어도 연쇄 충돌이 미래 파편 환경을 지배하게 될 것임을 보이기에 충분하다.</ko></quote>
+<p>케슬러는 이 과정을 좌우하는 두 모집단으로 폭발 파편과, 사용 후 궤도에 남은 로켓 상단·탑재체를 꼽았다. 폭발을 줄이는 관행은 이미 자리 잡고 있었으므로, 이제는 궤도에 남는 대형 물체의 수를 제한해야 한다는 것이 그의 결론이었다. 이 주장은 훗날 임무 후 폐기 규칙과 능동 제거 논의의 출발점이 되었다.</p>
+
+<h3>임계밀도의 수학</h3>
+<p>케슬러가 개척한 임계 공간밀도<fn term="임계 공간밀도(critical spatial density)">어떤 고도 영역에서 충돌로 새로 생기는 파편이 대기 항력 등으로 사라지는 파편보다 많아지기 시작하는 물체 밀도. 이 값을 넘으면 새 발사가 없어도 파편 수가 늘어난다.</fn> 개념은 앞 절의 입자-상자 식으로 간단히 설명할 수 있다<cite ref="liou2008asr"/>. 어떤 고도 껍질에 온전한 물체(위성·로켓 상단) <em>I</em>개와 파편 <em>N</em>개가 있다고 하자. 온전한 물체와 파편의 충돌 하나가 파편 <em>F</em>개를 만들고, 파편은 평균 수명 τ 동안 남아 있다가 대기로 떨어진다면, 파편 수의 변화율은 다음과 같이 쓸 수 있다.</p>
+<p class="eq">d<em>N</em>/d<em>t</em> = <em>a</em> + (<em>b</em><em>I</em> − 1/τ) <em>N</em> ,    <em>b</em> = <em>F</em> · σ · <em>v</em><sub>rel</sub> / <em>V</em></p>
+<p>여기서 <em>a</em>는 온전한 물체끼리의 충돌이나 폭발처럼 <em>N</em>과 무관한 파편 공급, <em>V</em>는 고도 껍질의 부피이다. 괄호 안의 부호가 모든 것을 결정한다. <em>bI</em> &lt; 1/τ이면 파편은 일정한 평형값으로 수렴하지만, <em>bI</em> &gt; 1/τ이면 파편은 지수함수적으로 늘어난다. 경계가 되는 온전한 물체 수, 즉 <em>I</em><sub>c</sub> = 1/(<em>b</em>τ)가 임계 개수이고, 이를 껍질 부피로 나눈 것이 임계밀도이다. 물체 수가 임계값을 넘었다면 발사를 멈추어도 증가는 멈추지 않는다. 증가를 멈추려면 온전한 물체 자체를 줄여야 한다.</p>
+
+<fig src="images/ch07/critical_density.png" src-note="저자 작성 (이 장의 저자 예시 모델로 계산. 매개변수는 설명용)">임계밀도 개념을 보여 주는 저자 예시 계산. 왼쪽: 파편 수 N에 따른 파편 증가율. 온전한 물체 수 I가 임계값 I<sub>c</sub>보다 작으면 직선이 0을 가로지르는 안정 평형점이 생기고, 크면 평형점이 사라진다. 오른쪽: I를 고정했을 때 파편 수의 시간 변화(로그 눈금). 임계 초과 영역에서는 파편이 지수함수적으로 늘어난다.</fig>
+
+<p>위 그림의 예시 모델은 고도 650~950 km 껍질(부피 약 1.95×10<sup>11</sup> km³), 충돌 단면적 10 m², 상대속도 10 km/s, 충돌당 파편 300개, 파편 수명 100년을 가정했으며, 이때 임계 개수는 약 2,060개이다. 실제 임계값은 고도와 태양 활동, 물체의 크기 분포에 따라 크게 달라지므로 이 수치 자체에 의미를 두어서는 안 된다. 중요한 것은 생성(∝ <em>I</em>·<em>N</em>)과 제거(∝ <em>N</em>)의 경쟁이라는 구조이다.</p>
+
+<h3>LEGEND가 보여 준 불안정성</h3>
+<p>2006년 NASA의 Liou와 Johnson은 LEGEND로 극단적인 가정을 시험했다. 2005년 1월 이후 새 발사가 전혀 없다면 저궤도 환경은 어떻게 될까. 비현실적인 가정이지만, 미래 발사의 불확실성을 없애 현재 환경이 이미 불안정한지를 가려낼 수 있는 '최선의 경우'이다<cite ref="liou2006science,odqn10_2"/>.</p>
+<quote ref="liou2006science"><orig>In particular, we show in this paper that even if launch operations were to cease today, the population of space debris would continue to grow.</orig><ko>특히 이 논문에서 우리는 오늘 당장 발사가 중단되더라도 우주 쓰레기 모집단이 계속 증가할 것임을 보인다.</ko></quote>
+<p>결과는 충격적이었다. 10 cm 이상 저궤도 모집단은 2055년 무렵까지는 새 충돌 파편이 감쇠하는 파편을 대신해 거의 일정했지만, 그 뒤로는 충돌 파편이 감쇠를 앞질러 늘어났다. 50회 몬테카를로 실행 평균으로 앞으로 200년 동안 18.2회의 충돌(파국적 10.8회)이 예상되었다.</p>
+<quote ref="liou2006science"><orig>About 60% of all catastrophic collisions occur between 900 and 1000 km altitudes, leading to a major population increase in the same region.</orig><ko>전체 파국적 충돌의 약 60%가 고도 900~1,000 km 사이에서 일어나며, 이 영역의 큰 모집단 증가로 이어진다.</ko></quote>
+<p>ODPO는 이 영역을 '적색 구역'이라 부르며, 그곳의 모집단이 200년 동안 약 3배가 되어 충돌 확률은 10배로 커진다고 설명했다<cite ref="odqn10_2"/>. 2008년의 상세판 논문은 역사 자료를 2005년 말까지 늘리고 실행 횟수를 150회로 늘렸는데, 200년 동안 평균 17.1회 충돌(파국적 10.3회)이라는 비슷한 결과를 얻었다<cite ref="liou2008asr"/>. 이 논문은 14 km/s 부근에 몰린 충돌 속도가 경사각 약 83°와 99°의 물체 무리가 거의 정면으로 엇갈리기 때문이라고 분석했다.</p>
+
+<fig src="images/ch07/odqn_legend2006.png" size="half" src-note="출처: NASA ODPO, ODQN Vol.10 Iss.2, p.1 (퍼블릭 도메인)">2005년 이후 발사가 없다고 가정한 LEGEND 예측(10 cm 이상 저궤도 유효 물체 수). 위성·로켓 상단·임무 관련 파편(intact)과 폭발 파편은 대기 감쇠로 줄지만, 충돌 파편이 늘면서 전체 수는 2055년 무렵부터 증가한다.</fig>
+
+<quote ref="odqn10_2"><orig>Collisions will take over as the dominant debris generation mechanism, and the debris generated will feed back to the environment and induce more collisions.</orig><ko>충돌이 주된 파편 생성 메커니즘의 자리를 차지하고, 생성된 파편이 환경에 되먹임되어 더 많은 충돌을 유발할 것이다.</ko></quote>
+
+<h3>2007년과 2009년 이후의 재평가</h3>
+<p>경고가 나온 직후 두 사건이 환경을 크게 바꾸었다. 2007년 중국의 펑윈-1C<fn term="펑윈-1C(Fengyun-1C)">중국의 기상위성. 2007년 1월 11일 고도 약 865 km에서 중국의 위성요격 미사일 시험으로 파괴되어 3,000개가 넘는 추적 파편을 남겼다. 역사상 가장 많은 목록 파편을 만든 단일 사건이다. 제5장 참조.</fn> 위성요격 시험과 2009년 이리듐 33–코스모스 2251 충돌은 합쳐서 10 cm 이상 물체 약 5,000개를 만들어 목록을 약 50% 늘렸다<cite ref="odqn14_1"/>. 많은 파편이 면적질량비가 커서 25년 안에 떨어지더라도, 나머지가 장기적으로 약 2,500개의 물체를 기준선에 더한다.</p>
+
+<fig src="images/ch07/odqn_legend2009_nfl.png" src2="images/ch07/odqn_legend2009_coll.png" src-note="출처: J.-C. Liou, NASA ODPO, ODQN Vol.14 Iss.1, p.8 (퍼블릭 도메인)">2009년 이후의 LEGEND 재평가. 왼쪽: 발사 없음 가정에서 10 cm 이상 저궤도 유효 물체 수. 점선은 펑윈-1C와 이리듐-코스모스 파편을 포함한 경우로, 장기적으로 기준선이 약 2,500개 높아진다. 오른쪽: 비경감(빨강), 90% 임무 후 폐기(파랑), 발사 없음(초록) 시나리오의 누적 충돌 횟수. 향후 40년간 8~9회(약 5년에 1회)의 충돌이 예상된다.</fig>
+
+<quote ref="odqn14_1"><orig>This means about 8 or 9 collisions among the cataloged objects are expected in the next 40 years (about one every 5 years).</orig><ko>이는 향후 40년 동안 목록 물체 사이에 약 8~9회(약 5년에 한 번)의 충돌이 예상된다는 뜻이다.</ko></quote>
+<p>예상 충돌의 약 절반은 파국적 충돌이다. 현실은 비경감과 90% 폐기 곡선 사이에 있을 것이고, 2050년 이후의 충돌 빈도는 폐기 규칙의 이행 수준과 능동 제거 여부에 달려 있다<cite ref="odqn14_1"/>. 개별 파쇄 사건의 경과는 제5장에서 다룬다.</p>
+
+<h2>시나리오 분석: 경감과 제거의 효과</h2>
+
+<h3>임무 후 폐기 규칙의 효과</h3>
+<p>진화 모델의 가장 중요한 쓰임은 정책 비교이다. 대표적인 것이 임무 후 폐기<fn term="임무 후 폐기(post-mission disposal, PMD)">임무를 마친 위성이나 로켓 상단을 대기권으로 떨어뜨리거나, 혼잡하지 않은 폐기 궤도로 옮기는 조치. 저궤도에서는 일정 기간 안에 재진입하도록 궤도를 낮추는 것이 기본이다.</fn> 규칙의 효과이다. 2019년 미국 정부 궤도 쓰레기 경감 표준관행을 개정할 때 NASA는 LEGEND로 여러 폐기 규칙을 비교했다<cite ref="odqn24_1"/>. 아무 조치도 하지 않는 비경감 시나리오에서는 200년 동안 저궤도 10 cm 이상 모집단이 약 330% 늘어났다. 25년 규칙<fn term="25년 규칙(25-year rule)">저궤도 위성과 로켓 상단은 임무 종료 후 25년 안에 궤도를 떠나야 한다는 경감 기준. IADC·UN 가이드라인에 들어 있으며, 미국 연방통신위원회(FCC)는 2022년 이를 5년으로 줄였다. 제10장 참조.</fn>을 전 세계가 90% 지키면 증가가 약 110%로 줄었다.</p>
+<quote ref="odqn24_1"><orig>A 90% global compliance with the 25-year rule could reduce the LEO debris population growth to approximately 110% over the next 200 years.</orig><ko>25년 규칙을 전 지구적으로 90% 준수하면 향후 200년간 LEO 파편 모집단의 증가를 약 110%로 줄일 수 있다.</ko></quote>
+
+<fig src="images/ch07/pmd_rules.png" src-note="자료: Liou 외(2020), NASA ODPO, ODQN Vol.24 Iss.1, p.5의 수치로 저자 재작성">임무 후 폐기 기한에 따른 200년 뒤 저궤도(10 cm 이상) 모집단 증가율(LEGEND, 90% 준수, 각 100회 몬테카를로 평균). 비경감 +330%에 비해 100년 규칙 +160%, 50년 규칙 +130%, 25년 규칙 +110%, 5년 규칙 약 +100%이다. 기한을 25년에서 5년으로 줄인 추가 이득은 약 10%에 그친다.</fig>
+
+<p>이 분석에서 NASA가 강조한 것은 규칙의 기한보다 <strong>준수율</strong>이었다. 2019년 무렵 25년 규칙의 실제 준수율은 50%에 못 미쳤고, 미래 성장은 기한을 몇 년으로 잡느냐보다 얼마나 지키느냐에 훨씬 민감했다<cite ref="odqn24_1"/>. 다만 이 결론은 대형 컨스텔레이션이 본격화하기 전의 교통량을 전제로 한 것이다. 수천 기의 위성이 낮은 고도에 몰리는 오늘날에는 빠른 폐기의 가치가 더 커질 수 있으며, 실제로 ESA는 2025년 보고서에서 새 5년 기준의 이행 상황을 따로 집계했다(제10장 참조).</p>
+
+<fig src="images/ch07/odpo_legend_baseline.png" size="half" src-note="출처: NASA ODPO, LEGEND 웹페이지 (퍼블릭 도메인)">대형 컨스텔레이션이 없는 기준 교통량에서 LEGEND가 예측한 저궤도 10 cm 이상 유효 물체 수(각 100회 몬테카를로 평균). 빨강은 폐기 0%와 폭발 지속, 검정 점선은 폐기 90%와 폭발 지속, 파랑 점선은 폐기 90%에 폭발까지 없앤 경우이다.</fig>
+
+<h3>능동 제거의 효과</h3>
+<p>폐기 규칙만으로는 증가를 멈출 수 없다면 이미 궤도에 있는 대형 물체를 치워야 한다. NASA는 2006년 말부터 LEGEND로 능동 파편 제거<fn term="능동 파편 제거(active debris removal, ADR)">궤도에 남은 비운용 위성이나 로켓 상단을 별도의 우주선으로 포획해 대기권으로 떨어뜨리거나 다른 궤도로 옮기는 것. 기술과 사례는 제11장 참조.</fn>의 효과를 분석했다. 첫 연구는 어떤 물체를 먼저 치워야 하는지를 따졌고, 각 물체의 <strong>질량과 충돌 확률의 곱</strong>이 탁월한 선정 기준이라는 결론을 얻었다<cite ref="liou2009acta"/>. 무거운 물체일수록 충돌 시 파편이 많고, 붐비는 고도·경사각에 있을수록 충돌하기 쉽기 때문이다.</p>
+<p>후속 연구는 이 기준을 25년 규칙 90% 준수 환경에 적용했다. 폐기 조치만으로는 200년 동안 모집단이 약 75% 늘지만, 2020년부터 해마다 2개를 제거하면 증가가 절반으로 줄고, 5개를 제거하면 환경이 안정되었다<cite ref="odqn12_4"/>.</p>
+
+<fig src="images/ch07/odqn_adr2008.png" size="half" src-note="출처: Liou, Johnson &amp; Hill, NASA ODPO, ODQN Vol.12 Iss.4, p.6 (퍼블릭 도메인)">능동 제거율에 따른 저궤도 10 cm 이상 유효 물체 수 예측(LEGEND 100회 평균). 빨강은 임무 후 폐기만, 파랑은 폐기에 더해 연 2개 제거, 초록은 연 5개 제거이다. 연 5개 제거에서 모집단이 거의 일정하게 유지된다.</fig>
+
+<quote ref="odqn12_4"><orig>The bottom curve indicates that the future LEO environment could be stabilized with a removal rate of five objects per year.</orig><ko>맨 아래 곡선은 연간 5개의 제거율로 미래 LEO 환경을 안정시킬 수 있음을 보여 준다.</ko></quote>
+<p>'연 5개'라는 숫자는 이후 능동 제거 논의의 기준점이 되었다. 2010년 Liou는 제거 대상이 대부분 1톤에서 8톤이 넘는 사용 후 상단이며 약 10개의 경사각 대역에 몰려 있다고 정리하고, 이를 포획해 궤도에서 끌어내리는 일을 '21세기의 공학적 대과제'라 불렀다<cite ref="liou2010adr"/>.</p>
+<quote ref="liou2010adr"><orig>A 2009 modeling study by the NASA Orbital Debris Program Office has shown that, in order to maintain the LEO debris population at a constant level for the next 200 years, an active debris removal of about five objects per year is needed.</orig><ko>NASA 궤도파편프로그램사무소의 2009년 모델링 연구는 향후 200년간 LEO 파편 모집단을 일정 수준으로 유지하려면 연간 약 5개 물체의 능동 제거가 필요함을 보였다.</ko></quote>
+
+<h3>대형 컨스텔레이션 시나리오</h3>
+<p>2018년 ODPO는 수백~수천 기의 100~300 kg급 위성으로 이루어진 대형 컨스텔레이션이 환경에 미칠 영향을 300개 이상의 시나리오로 분석했다<cite ref="odqn22_3"/>. 2008~2015년 발사를 반복하는 기준 시나리오에서, 비경감은 200년 동안 약 330%의 비선형 증가를 보였다. 25년 규칙을 90% 지키면 약 110%의 선형 증가로, 폭발까지 없애면 40%로 줄었다. 200년간 파국적 충돌은 각각 61회, 27회, 21회였다.</p>
+<quote ref="odqn22_3"><orig>The non-linear increase is also an indication of the collision feedback effect in the environment.</orig><ko>이 비선형 증가는 환경 내 충돌 되먹임 효과의 징후이기도 하다.</ko></quote>
+<p>여기에 고도 1,000~1,325 km에서 8,300기가 운용되는 컨스텔레이션을 더하면 상황이 크게 달라진다. 컨스텔레이션 위성의 폐기 성공률이 90%이면 배경 대비 약 290%가 더 늘고 200년간 파국적 충돌이 260회에 이르렀다. 성공률을 95%로 올리면 파국적 충돌은 90회로 줄었다. 대형 컨스텔레이션에서는 폐기 신뢰도 몇 퍼센트포인트가 환경의 미래를 가른다는 뜻이다. 컨스텔레이션의 운영 실태와 정책은 제12장에서 다룬다.</p>
+
+<tbl caption="NASA LEGEND 연구의 주요 시나리오와 결과(저궤도 10 cm 이상, 200년 예측)" src-note="자료: Liou &amp; Johnson(2006, 2008); NASA ODPO, ODQN 10-2, 12-4, 14-1, 22-3, 24-1">
+<table>
+<tr><th>연구(발표 연도)</th><th>시나리오</th><th>주요 결과</th></tr>
+<tr><td>Liou &amp; Johnson(2006)</td><td>2005년 이후 발사 없음(50회)</td><td>2055년까지 거의 일정, 이후 증가. 충돌 18.2회(파국적 10.8회), 파국적 충돌의 약 60%가 900~1,000 km</td></tr>
+<tr><td>Liou &amp; Johnson(2008)</td><td>2006년 이후 발사 없음(150회)</td><td>충돌 17.1회(파국적 10.3회). 7,667개 → 평균 11,149개. 실행의 85%에서 증가</td></tr>
+<tr><td>ODQN 12-4(2008)</td><td>폐기 90% ± 능동 제거</td><td>폐기만 +75%, 연 2개 제거 시 증가 절반, 연 5개 제거 시 안정</td></tr>
+<tr><td>ODQN 14-1(2010)</td><td>펑윈-1C·이리듐-코스모스 반영</td><td>기준선 약 2,500개 상승, 향후 40년 충돌 8~9회</td></tr>
+<tr><td>ODQN 22-3(2018)</td><td>기준 교통 / 대형 컨스텔레이션</td><td>비경감 +330%, 폐기 90% +110%, 폭발 제거 시 +40%. 8,300기 컨스텔레이션은 폐기 90%에서 파국적 충돌 260회, 95%에서 90회</td></tr>
+<tr><td>ODQN 24-1(2020)</td><td>폐기 기한 비교</td><td>100년 +160%, 50년 +130%, 25년 +110%, 5년은 25년 대비 약 10% 추가 감소</td></tr>
+</table>
+</tbl>
+
+<h3>저자 예시 모델로 본 시나리오의 구조</h3>
+<p>LEGEND 같은 모델의 결론이 어디서 나오는지 이해하기 위해, 입자-상자 식만으로 이루어진 아주 단순한 모델을 만들어 볼 수 있다. 하나의 고도 껍질에 운용 위성 <em>S</em>, 폐기된 온전한 물체 <em>D</em>, 파편 <em>N</em>의 세 종을 두고, 해마다 위성 λ개를 투입하며 위성은 8년 뒤 임무를 마친다. 그중 폐기 준수율만큼은 곧바로 궤도를 떠나고 나머지는 <em>D</em>로 남는다. 충돌률은 앞의 식 <em>K</em> = σ<em>v</em><sub>rel</sub>/<em>V</em>(이 예시에서 쌍당 연 1.6×10<sup>−8</sup>)로 계산하고, 온전한 물체끼리의 충돌은 파편 1,000개를, 온전한 물체와 파편의 충돌은 300개를 만든다고 가정했다. 아래 그림은 이 모델로 계산한 다섯 가지 시나리오이다.</p>
+
+<fig src="images/ch07/toy_scenarios.png" src-note="저자 작성 (이 장의 저자 예시 모델로 계산. 매개변수는 설명용이며 실제 환경 예측이 아님)">저자 예시 모델(단일 고도 껍질 입자-상자 모델)로 계산한 시나리오 비교(세로축 로그 눈금). 왼쪽은 전체 물체 수, 오른쪽은 누적 충돌 횟수이다. 초기 상태가 임계값을 조금 넘도록 설정했기 때문에 발사를 멈추어도 물체 수가 서서히 늘고, 폐기 준수율이 낮으면 폭주에 가까운 증가가 나타나며, 준수율 개선과 능동 제거가 겹칠 때 비로소 감소로 돌아선다.</fig>
+
+<p>200년 뒤 이 모델의 전체 물체 수는 발사 중단 8,283개, 현행 유지(준수 30%) 약 386,000개, 준수 90% 19,291개, 준수 90%에 연 5개 제거 11,363개, 연 10개 제거 6,265개였다. 수치는 의미가 없지만 구조는 LEGEND 연구들과 닮았다. 첫째, 임계값을 넘은 환경은 발사가 없어도 나빠진다. 둘째, 폐기 준수율은 결과를 몇 자릿수나 바꾼다. 셋째, 능동 제거는 폐기 규칙을 대신하지 못하고 보완할 뿐이다. 실제 모델은 수십 개의 고도 껍질, 크기 분포, 태양주기, 궤도 진화를 다루지만, 결론의 뼈대는 이 단순한 생성-제거 경쟁에서 나온다.</p>
+
+<h2>충돌확률의 기초</h2>
+
+<h3>환경 위험과 개별 근접 접근</h3>
+<p>지금까지의 플럭스와 충돌률은 '평균적인' 위험이다. 운용자가 실제로 마주하는 문제는 다르다. 특정한 날 특정한 물체가 자기 위성 옆을 몇 km 안쪽으로 지나갈 때, 그 한 번의 근접 접근, 즉 컨정션<fn term="컨정션(conjunction)">두 우주 물체가 미리 정한 거리 기준 안으로 가까이 지나가는 사건. 컨정션 평가(conjunction assessment, CA)는 이를 미리 찾아 충돌 위험을 계산하는 작업이다.</fn>에서 충돌할 확률이 얼마인가 하는 것이다. 이를 계산하는 것이 충돌확률<fn term="충돌확률(probability of collision, Pc)">특정 근접 접근에서 두 물체가 실제로 충돌할 확률. 두 물체의 위치 불확도(공분산)와 크기를 써서 계산하며, 회피 기동 여부를 정하는 핵심 지표이다.</fn>(Pc) 계산이다. 운영 절차와 회피 기동의 실제는 제8장에서 다루고, 여기서는 그 바탕이 되는 개념만 정리한다.</p>
+<p>NASA의 컨정션 평가 모범 관행 핸드북은 Pc를 충돌 가능성을 나타내는 가장 오래되고 단순하며 널리 쓰이는 지표로 소개한다. Pc 계산에는 Foster와 Estes(1992)가 도입한 2차원 방법과 Coppola(2012)에서 출발한 3차원 방법이 있다<cite ref="nasa_ca2020"/>.</p>
+
+<h3>조우 평면과 2차원 Pc</h3>
+<p>두 물체가 수 km/s 이상으로 스쳐 지나가는 근접 접근은 매우 짧은 순간에 끝나므로, 그동안 상대운동을 직선으로 보아도 된다. 이때 상대속도에 수직인 평면, 곧 조우 평면<fn term="조우 평면(encounter plane, B-plane)">최근접 시각에 두 물체의 상대속도 벡터에 수직인 평면. 짧은 근접 접근에서는 충돌 여부가 이 평면 위의 상대 위치만으로 결정되므로, 3차원 문제를 2차원으로 줄일 수 있다.</fn>에 두 물체의 위치 불확도를 투영하면 문제가 2차원이 된다. 두 물체의 공분산<fn term="공분산(covariance)">궤도 결정 결과에 따르는 위치·속도 불확도를 나타내는 행렬. 위치 오차가 어느 방향으로 얼마나 퍼져 있는지를 타원체로 나타낸다. 궤도 결정과 공분산은 제6장 참조.</fn>을 더한 결합 공분산이 이 평면에서 표준편차 σ<sub>x</sub>, σ<sub>z</sub>인 정규분포를 이루고, 예측된 최근접 거리가 (<em>x</em><sub>m</sub>, <em>z</em><sub>m</sub>)이라면 Pc는 결합 반경<fn term="결합 반경(hard-body radius, HBR)">두 물체를 각각 감싸는 구의 반지름을 더한 값. 조우 평면에서 상대 위치가 이 반지름의 원 안에 들어오면 충돌로 본다.</fn> <em>R</em>의 원 위에서 확률밀도를 적분한 값이다.</p>
+<p class="eq">Pc = [1 / (2π σ<sub>x</sub> σ<sub>z</sub>)] ∬<sub><em>x</em>² + <em>z</em>² ≤ <em>R</em>²</sub> exp{ −½ [ (<em>x</em> − <em>x</em><sub>m</sub>)² / σ<sub>x</sub>² + (<em>z</em> − <em>z</em><sub>m</sub>)² / σ<sub>z</sub>² ] } d<em>x</em> d<em>z</em></p>
+<p>업계는 사건당 Pc 1×10<sup>−4</sup>, 즉 1만분의 1을 회피 조치 기준으로 삼는 데 폭넓게 합의했다<cite ref="nasa_ca2020"/>. 더 보수적인 임무는 1×10<sup>−5</sup>처럼 더 엄격한 값을 쓴다.</p>
+<quote ref="nasa_ca2020"><orig>In the CA mission area, however, there has been broad convergence on a per-event Pc mitigation threshold value of 1E-04, meaning that remediation actions are recommended when the likelihood of collision is greater than 1 in 10,000.</orig><ko>그러나 컨정션 평가 분야에서는 사건당 Pc 경감 기준값을 1E-04로 하는 데 폭넓게 수렴했다. 이는 충돌 가능성이 1만분의 1보다 클 때 조치를 권고한다는 뜻이다.</ko></quote>
+
+<h3>확률 희석</h3>
+<p>Pc에는 직관에 어긋나는 성질이 있다. 위치 불확도가 크면 Pc가 작아지는 구간이 있다는 것이다. 예측된 최근접 거리가 200 m이고 결합 반경이 20 m일 때, 불확도 σ가 아주 작으면 두 물체가 200 m 떨어져 지나간다는 것이 확실하므로 Pc는 0에 가깝다. σ가 커지면 Pc가 커지다가, σ가 최근접 거리의 약 0.7배(이 예에서 약 140 m)일 때 최대값(약 3.7×10<sup>−3</sup>)에 이른다. 그보다 σ가 더 커지면 확률이 넓은 영역에 '희석'되어 Pc는 다시 작아진다.</p>
+
+<fig src="images/ch07/pc_dilution.png" src-note="저자 작성 (등방 정규분포 가정의 2차원 Pc 수치 적분)">최근접 거리 200 m, 결합 반경 20 m인 근접 접근에서 위치 불확도(표준편차 σ)에 따른 2차원 Pc. σ가 약 140 m일 때 Pc가 가장 크고, 그보다 불확도가 크면 Pc가 다시 작아지는 희석 영역이 나타난다. 점선은 기동 기준 1×10<sup>−4</sup>이다.</fig>
+
+<p>희석 영역<fn term="확률 희석(probability dilution)">위치 불확도가 커질수록 계산된 충돌확률이 오히려 작아지는 현상. Pc가 낮더라도 그것이 '안전하다'는 뜻인지 '잘 모른다'는 뜻인지 구별해야 함을 보여 준다.</fn>에서 낮은 Pc는 '안전하다'가 아니라 '잘 모른다'는 뜻일 수 있다. 그래서 운용자는 Pc만 보지 않고, 추적 자료를 더 모아 불확도를 줄이거나 최악의 경우 Pc를 함께 따진다. 이처럼 Pc는 개별 사건의 위험 지표이고, 환경 모델의 플럭스는 장기 평균의 위험 지표이다. 둘은 같은 입자-상자 식의 서로 다른 얼굴이며, 공간밀도가 높아지면 컨정션 경보의 수도 그만큼 늘어난다.</p>
+
+<h2>환경 지수와 미래 전망</h2>
+
+<h3>물체 단위 지수: 위험도 순위 매기기</h3>
+<p>진화 모델의 결과는 수많은 곡선으로 나오기 때문에 정책 결정자가 한눈에 이해하기 어렵다. 그래서 환경의 상태, 또는 한 물체·임무가 환경에 주는 부담을 하나의 숫자로 요약하는 지수들이 제안되어 왔다. 이탈리아의 Rossi 등이 2015년 제안한 우주선 위험도 지수(CSI)<fn term="우주선 위험도 지수(Criticality of Spacecraft Index, CSI)">저궤도에 버려진 물체가 환경에 주는 위험을 물체의 질량, 궤도 수명, 주변 공간밀도, 경사각 등을 결합해 하나의 값으로 나타내는 지수. 능동 제거 대상 선정 등에 쓰인다.</fn>는 물체의 질량과 크기, 궤도, 그 물체가 놓인 고도의 공간밀도를 함께 고려해 버려진 물체에 순위를 매긴다<cite ref="rossi2015"/>. 앞에서 본 NASA의 '질량 × 충돌 확률' 기준과 같은 발상으로, 무겁고 붐비는 곳에 오래 머무는 물체일수록 위험도가 높다.</p>
+
+<h3>ESA 우주환경 건강지수</h3>
+<p>ESA는 2025년 연례 보고서부터 우주환경 건강지수<fn term="우주환경 건강지수(Space Environment Health Index)">ESA가 2025년 도입한 지표. 각 물체·임무의 크기, 궤도 수명, 회피 능력, 부동화 조치, 파쇄 위험을 200년 동안의 환경 영향 점수로 환산해 합한 뒤 기준선과 비교한다. 1이 장기 지속가능성의 제안 임계값이다.</fn>를 도입했다<cite ref="esa_hi2025"/>. 각 물체의 크기와 형상, 궤도 수명, 충돌 회피 능력, 부동화<fn term="부동화(passivation)">임무를 마친 우주선이나 로켓 상단에 남은 추진제, 압력, 배터리 전하 등 에너지원을 없애 폭발을 막는 조치.</fn> 여부, 파쇄 위험을 200년 동안의 환경 영향으로 환산해 합산하고, 이를 기준선과 비교한다. 기준선은 대형 컨스텔레이션 이전인 2014년의 IADC 가이드라인을 운용자들이 지킨다고 가정했을 때 200년 뒤의 '건강한' 환경이다.</p>
+<quote ref="esa_hi2025"><orig>A value of 1 represents the proposed threshold for long-term sustainability.</orig><ko>값 1은 장기 지속가능성을 위한 제안 임계값을 나타낸다.</ko></quote>
+<p>ESA에 따르면 2014년 시점의 전망도 이미 바람직한 최소 수준보다 3배 위험했고, 2025년 보고서 기준으로는 4배로 올랐다. 그리고 2026년 보고서에서 지수는 불과 1년 만에 약 50으로 뛰었다<cite ref="esa_ser2026"/>.</p>
+<quote ref="esa_hi2025"><orig>We are now at Health Index level 4, far beyond the sustainability threshold.</orig><ko>우리는 지금 건강지수 4 수준으로, 지속가능성 임계값을 훨씬 넘어서 있다.</ko></quote>
+
+<fig src="images/ch07/health_index.png" src-note="자료: ESA(2025b), ESA(2026) 웹 기사에 공개된 값으로 저자 재작성">ESA 우주환경 건강지수의 변화(세로축 로그 눈금). 1은 장기 지속가능성의 제안 임계값이다. 2014년 기준 전망 약 3, 2025년 보고서 4, 2026년 보고서 약 50이다. 2026년의 급등은 대형 컨스텔레이션 발사의 급증을 반영한다.</fig>
+
+<quote ref="esa_ser2026"><orig>The incredibly large jump of the Index from about 4 to 50 in just one year means that the already beyond sustainable effects of our space activities has worsened an entire order of magnitude within the space of just one year.</orig><ko>지수가 불과 1년 만에 약 4에서 50으로 엄청나게 뛰었다는 것은, 이미 지속가능한 수준을 넘어선 우리 우주 활동의 영향이 단 1년 사이에 한 자릿수만큼 더 나빠졌다는 뜻이다.</ko></quote>
+<p>ESA는 이 지수를 임무 설계의 목표값, 인허가·규제·보험의 기준으로 쓸 수 있다고 제안한다. 실제로 ESA는 이 모델을 써서 '제로 데브리'<fn term="제로 데브리(Zero Debris)">ESA가 2023년 제시한 접근법. 2030년까지 ESA 임무와 참여 기관이 새 우주 쓰레기를 사실상 만들지 않도록 하겠다는 목표이며, 이를 담은 '제로 데브리 헌장'에 여러 국가와 기관이 서명했다. 제10장 참조.</fn> 정책의 여러 대안을 수치로 비교했다<cite ref="esa_hi2025"/>.</p>
+
+<h3>CRASH Clock과 궤도 수용력</h3>
+<p>다른 관점의 지표도 있다. 2025년 Thiele 등은 '궤도 수용력'이 손상 허용도, 위성 유지 방식 등에 따라 달라져 본질적으로 잘 정의되지 않는다고 비판하고, 명확히 정의된 핵심 환경 지표로 CRASH Clock<fn term="CRASH Clock(Collision Realization And Significant Harm Clock)">모든 위성의 기동이 갑자기 멈추고 자세 제어도 불가능해졌을 때, 현재의 물체 분포에서 충돌이 일어날 수 있기까지의 기대 시간. 2025년 Thiele 등이 제안했다.</fn>을 제안했다<cite ref="thiele2025"/>. 태양폭풍이나 소프트웨어 사고로 모든 위성이 한꺼번에 기동 능력을 잃는다면 첫 충돌까지 며칠이 걸릴까를 묻는 지표이다.</p>
+<quote ref="thiele2025"><orig>Our calculations show that the CRASH Clock is 5.5 days as of June 2025 and continues to decrease, which suggests there is limited time to recover from a wide-spread disruptive event, such as a solar storm.</orig><ko>우리 계산에 따르면 CRASH Clock은 2025년 6월 기준 5.5일이며 계속 줄고 있는데, 이는 태양폭풍 같은 광범위한 교란 사건에서 회복할 시간이 제한적임을 시사한다.</ko></quote>
+
+<fig src="images/ch07/crash_clock.png" size="half" src-note="자료: Thiele 외(2025), arXiv:2512.09643의 수치로 저자 재작성">CRASH Clock의 변화. 2018년 164일에서 2025년 6월 5.5일로 약 30분의 1이 되었다. 같은 기간 저궤도 운용 위성 수가 급증한 결과이다.</fig>
+
+<p>반대로 '궤도가 감당할 수 있는 위성 수'를 직접 계산하려는 시도도 있다. MIT의 D'Ambrosio 등은 원천-흡수 모델 MOCAT-3으로 운용 위성, 폐기 위성, 파편 세 종의 평형점을 찾고, 이를 바탕으로 궤도 수용력<fn term="궤도 수용력(orbital carrying capacity)">환경을 불안정하게 만들지 않고 어떤 궤도 영역에 둘 수 있는 위성의 최대 수. 정의 방식(슬롯 기반, 위험 기반, 평형점 기반 등)에 따라 값이 크게 달라진다.</fn>을 정의했다<cite ref="dambrosio2022"/>. 고도 200~900 km에서 고장률 7%를 가정하면 최대 수용력은 약 1,260만 기였고, 대부분이 대기 감쇠가 빠른 낮은 고도에 배치되었다.</p>
+<quote ref="dambrosio2022"><orig>As a result, considering 7% of failure rate, the maximum orbital capacity of LEO is estimated to be about 12.6 million satellites.</orig><ko>그 결과 고장률 7%를 고려하면 LEO의 최대 궤도 수용력은 약 1,260만 기로 추정된다.</ko></quote>
+<p>이 숫자는 '궤도에 아직 여유가 많다'는 뜻으로 읽히기 쉽지만 조심해야 한다. 저자들 스스로 모델이 아직 검증되지 않아 수치가 달라질 수 있다고 밝혔고, 결과는 위성을 최적의 고도에 이상적으로 배치한다는 가정에 기댄다. 고장률이 높아지면 수용력은 빠르게 줄어든다. CRASH Clock이 보여 주듯, 평형이 존재하는 것과 그 평형이 교란에 견딜 만큼 튼튼한 것은 다른 문제이다.</p>
+
+<tbl caption="주요 우주 환경 지표 비교" src-note="자료: Rossi 외(2015), ESA(2025b, 2026), Thiele 외(2025), D'Ambrosio 외(2022)를 바탕으로 저자 정리">
+<table>
+<tr><th>지표</th><th>제안 주체(연도)</th><th>무엇을 재는가</th><th>최근 값·결과</th></tr>
+<tr><td>우주선 위험도 지수(CSI)</td><td>Rossi 외(2015)</td><td>버려진 개별 물체가 환경에 주는 위험의 순위</td><td>질량 100 kg 이상 저궤도 물체의 순위 제시</td></tr>
+<tr><td>우주환경 건강지수</td><td>ESA(2025)</td><td>현재 행동의 200년 환경 영향(기준선 대비 배수)</td><td>2025년 4 → 2026년 약 50(임계값 1)</td></tr>
+<tr><td>CRASH Clock</td><td>Thiele 외(2025)</td><td>모든 기동이 멈출 때 충돌까지의 기대 시간</td><td>2018년 164일 → 2025년 6월 5.5일</td></tr>
+<tr><td>궤도 수용력(MOCAT-3)</td><td>D'Ambrosio 외(2022)</td><td>안정 평형을 유지하는 최대 위성 수</td><td>고도 200~900 km, 고장률 7%에서 약 1,260만 기</td></tr>
+</table>
+</tbl>
+
+<h3>ESA 2025·2026 보고서가 그리는 미래</h3>
+<p>ESA의 연례 보고서는 이 장에서 다룬 모델 도구들이 한데 모이는 자리이다. 2025년 보고서는 2024년 한 해에만 대형 파쇄를 포함해 추적 물체가 최소 3,000개 이상 늘었다고 밝히고, 과학적 합의를 다음과 같이 요약했다<cite ref="esa_ser2025"/>.</p>
+<quote ref="esa_ser2025"><orig>Even without any additional launches, the number of space debris would keep growing, because fragmentation events add new debris objects faster than debris can naturally re-enter the atmosphere.</orig><ko>추가 발사가 전혀 없더라도 우주 쓰레기의 수는 계속 늘어날 것이다. 파쇄 사건이 새 파편을 더하는 속도가 파편이 자연적으로 대기에 재진입하는 속도보다 빠르기 때문이다.</ko></quote>
+<p>긍정적인 변화도 있다. 저궤도 로켓 상단의 약 90%가 25년 기준을, 약 80%가 ESA의 새 5년 기준을 충족하는 방식으로 궤도를 떠나고 있다<cite ref="esa_ser2025"/>. 그러나 2026년 보고서가 전하는 2025년의 상황은 더 급박하다. 2025년 한 해에 300회 이상의 발사로 4,000기 이상의 탑재체가 궤도에 올라 하루 평균 약 10기가 발사되었고, 하루 3개 이상의 온전한 물체가 재진입했다<cite ref="esa_ser2026"/>. 10 cm 이상 물체의 표준 장기 예측에서는 물체 수와 충돌 수가 폭주하는 양상이 나타났다.</p>
+<quote ref="esa_ser2026"><orig>In fact, the prediction horizon has been reduced from 200 to 100 years into the future and still has much higher numbers than just one year ago.</orig><ko>실제로 예측 기간을 미래 200년에서 100년으로 줄였는데도, 수치는 불과 1년 전보다 훨씬 높다.</ko></quote>
+
+<fig src="images/ch07/svs_tracked_closer.jpg" src-note="출처: NASA Scientific Visualization Studio, ID 5258 (퍼블릭 도메인)">2024년 2월 기준 공개 목록의 추적 가능 물체 약 31,000개를 지구 가까이에서 본 장면. 저궤도에 물체가 촘촘히 몰려 있다. 모델과 지수는 이 분포가 앞으로 어떻게 변할지, 그리고 우리의 선택이 그 변화를 얼마나 바꿀 수 있는지를 수치로 보여 준다.</fig>
+
+<p>ESA 보고서는 예방, 즉 우주교통관리, 임무 후 폐기, 제로 데브리만으로는 부족하고 능동 제거가 해법의 일부가 되어야 한다고 결론짓는다<cite ref="esa_ser2026"/>. 1978년 케슬러의 단순한 식에서 출발한 모델링은 반세기 동안 정교해졌지만, 그 핵심 메시지는 거의 바뀌지 않았다. 충돌은 물체 수의 제곱으로 늘고 자연 정화는 수에 비례할 뿐이므로, 대형 물체를 궤도에 남기지 않는 것이 가장 확실한 대책이다. 모델의 결론을 실제 규범과 기술로 옮기는 과정은 제10장(경감 가이드라인), 제11장(능동 제거), 제12장(메가 컨스텔레이션과 우주교통관리)에서 이어진다.</p>
+</chapter>

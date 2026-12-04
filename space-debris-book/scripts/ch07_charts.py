@@ -19,12 +19,34 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "images" / "ch07"
 OUT.mkdir(parents=True, exist_ok=True)
 
-plt.rcParams["font.family"] = "NanumGothic"
+plt.rcParams["font.family"] = ["NanumGothic", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
 plt.rcParams["font.size"] = 10
 C0, C1, C2, C3, C4 = "#0d2a52", "#c8642a", "#1d5fa8", "#6a9fd8", "#9aa5b1"
 RE = 6378.137
 MU = 398600.4418
+
+
+SUP = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+
+def _logtick(v, pos=None):
+    if v <= 0:
+        return ""
+    e = np.log10(v)
+    if abs(e - round(e)) > 1e-6:
+        return ""
+    return "10" + str(int(round(e))).translate(SUP)
+
+
+def logfmt(*axes, which="y"):
+    from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
+    for ax in axes:
+        for nm in which:
+            a = ax.yaxis if nm == "y" else ax.xaxis
+            a.set_major_locator(LogLocator(base=10, numticks=12))
+            a.set_major_formatter(FuncFormatter(_logtick))
+            a.set_minor_formatter(NullFormatter())
 
 
 def save(fig, name):
@@ -79,13 +101,14 @@ def fig_spatial_density():
         res[c] = cnt / h.shape[1] / vol
     tot = sum(res.values())
     fig, ax = plt.subplots(figsize=(7.6, 4.3))
-    ax.plot(mids, tot * 1e8, color=C0, lw=2.0, label="전체")
+    ax.semilogy(mids, tot, color=C0, lw=2.0, label="전체")
     cols = {"운용 위성": C2, "비운용 위성": C4, "로켓 상단": C1, "파편·기타": "#7a2e8a"}
     for c, v in res.items():
-        ax.plot(mids, v * 1e8, color=cols[c], lw=1.1, label=c)
-    ax.set_xlim(200, 2000)
+        ax.semilogy(mids, np.where(v > 0, v, np.nan), color=cols[c], lw=1.0, label=c)
+    ax.set_xlim(200, 2000); ax.set_ylim(1e-11, 2e-6)
+    logfmt(ax)
     ax.set_xlabel("고도 (km)")
-    ax.set_ylabel("공간밀도 (10⁻⁸ 개/km³)")
+    ax.set_ylabel("공간밀도 (개/km³)")
     ax.grid(alpha=0.3)
     ax.legend(frameon=False, ncol=2)
     ax.set_title("공개 목록 물체의 고도별 공간밀도 (10 km 구간)", fontsize=11)
@@ -115,6 +138,7 @@ def fig_flux_vs_alt(mids, tot):
     ax2.semilogy(mids, flux * A, alpha=0)
     ax2.set_ylim(np.array(ax.get_ylim()) * A)
     ax2.set_ylabel("단면적 10 m² 위성의 연간 충돌 기대값")
+    logfmt(ax, ax2)
     ax.grid(alpha=0.3, which="both")
     ax.set_title("목록 물체(약 10 cm 이상)와의 충돌 플럭스 근사 (v_rel = 10 km/s 가정)", fontsize=10.5)
     save(fig, "flux_vs_alt.png")
@@ -167,7 +191,7 @@ def fig_impact_velocity():
 
 
 # ---------------------------------------------------------------- 저자 예시 모델
-P = dict(V=1.95e11, sig=1e-5, v=10.0, F_II=1000.0, F_IN=300.0, tauD=120.0, tauN=40.0, life=8.0)
+P = dict(V=1.95e11, sig=1e-5, v=10.0, F_II=1000.0, F_IN=300.0, tauD=400.0, tauN=100.0, life=8.0)
 K = P["sig"] * P["v"] * 3.15576e7 / P["V"]  # 쌍당 연간 충돌률
 
 
@@ -186,6 +210,7 @@ SCEN = [
     ("현행 유지: 연 60개 투입, 폐기 준수 30%", 60.0, 0.3, 0.0, C1),
     ("준수 개선: 연 60개 투입, 폐기 준수 90%", 60.0, 0.9, 0.0, C2),
     ("준수 90% + 능동 제거 연 5개", 60.0, 0.9, 5.0, C0),
+    ("준수 90% + 능동 제거 연 10개", 60.0, 0.9, 10.0, "#2e8a57"),
 ]
 INIT = (400.0, 1800.0, 4500.0)
 
@@ -209,10 +234,12 @@ def fig_toy_scenarios():
         axs[1].plot(2026 + r[:, 0], r[:, 4], color=c, lw=1.7)
         print(f"  {name}: 200년 후 총수 {r[-1,1]+r[-1,2]+r[-1,3]:.0f}, 누적충돌 {r[-1,4]:.1f}")
     axs[0].set_ylabel("물체 수 (가상 고도 껍질)")
+    axs[0].set_yscale("log"); axs[1].set_yscale("log"); logfmt(axs[0], axs[1])
+    axs[1].set_ylim(1, 3000)
     axs[1].set_ylabel("누적 충돌 횟수")
     for a in axs:
         a.set_xlabel("연도"); a.grid(alpha=0.3); a.set_xlim(2026, 2226)
-    axs[0].legend(frameon=False, fontsize=7.6, loc="upper left")
+    axs[0].legend(frameon=False, fontsize=7.2, loc="upper left")
     fig.suptitle("저자 예시 모델: 단일 고도 껍질 입자-상자 모델의 시나리오 비교 (개념 설명용)", fontsize=10.5)
     fig.tight_layout()
     save(fig, "toy_scenarios.png")
@@ -281,8 +308,8 @@ def fig_critical_density():
         N0 = 4000.0
         Nt = N0 + a * yrs if abs(g) < 1e-12 else (N0 + a / g) * np.exp(g * yrs) - a / g
         axs[1].plot(yrs, Nt, color=c, lw=1.7)
-    axs[1].set_yscale("log"); axs[1].set_xlabel("경과 연수"); axs[1].set_ylabel("파편 수 N")
-    axs[1].grid(alpha=0.3, which="both"); axs[1].set_title("무손 상태(intact 수 고정) 가정의 시간 변화", fontsize=10)
+    axs[1].set_yscale("log"); logfmt(axs[1]); axs[1].set_xlabel("경과 연수"); axs[1].set_ylabel("파편 수 N")
+    axs[1].grid(alpha=0.3, which="both"); axs[1].set_title("intact 수를 고정했을 때의 시간 변화", fontsize=10)
     fig.suptitle(f"저자 예시: 케슬러 임계밀도 개념 (이 모델의 임계 intact 수 I_c ≈ {Ic:,.0f}개)", fontsize=10.5)
     fig.tight_layout()
     save(fig, "critical_density.png")
@@ -311,6 +338,9 @@ def fig_health_index():
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     bars = ax.bar(lab, val, color=[C4, C3, C2, C1], width=0.58)
     ax.set_yscale("log"); ax.set_ylim(0.5, 120)
+    from matplotlib.ticker import FixedLocator, FixedFormatter, NullFormatter
+    ax.yaxis.set_major_locator(FixedLocator([1, 3, 10, 30, 100])); ax.yaxis.set_major_formatter(FixedFormatter(["1", "3", "10", "30", "100"]))
+    ax.yaxis.set_minor_formatter(NullFormatter())
     for b_, v in zip(bars, val):
         ax.text(b_.get_x() + b_.get_width() / 2, v * 1.12, f"약 {v}" if v > 1 else "1", ha="center", fontsize=10, color=C0)
     ax.axhline(1, color=C0, lw=1, ls="--")
@@ -352,20 +382,21 @@ def fig_pc():
     ax.set_aspect("equal"); ax.set_xlim(-0.6, 0.75); ax.set_ylim(-0.55, 0.55)
     for k, al in [(3, 0.12), (2, 0.18), (1, 0.28)]:
         ax.add_patch(Ellipse((0, 0), 2 * k * 0.15, 2 * k * 0.09, angle=20, fc=C3, alpha=al, ec=C2, lw=0.6))
-    ax.plot(0, 0, "+", color=C0); ax.text(0.02, -0.08, "상대위치 오차\n(1·2·3σ 타원)", fontsize=7.5, color=C0)
+    ax.plot(0, 0, "+", color=C0); ax.text(-0.55, -0.5, "파란 타원: 상대위치 오차\n(1·2·3σ)", fontsize=7.5, color=C0)
     ax.add_patch(Circle((d, 0.25), R * 4, fc=C1, alpha=0.8))
-    ax.text(d + 0.04, 0.33, "합성 반경 R 원\n(확대 표시)", fontsize=7.5, color=C1)
-    ax.annotate("", xy=(d, 0.25), xytext=(0, 0), arrowprops=dict(arrowstyle="->", color="#555"))
-    ax.text(0.03, 0.17, "예상 최근접 거리", fontsize=7.5, color="#555", rotation=48)
+    ax.text(0.33, 0.36, "합성 반경 R 원\n(4배 확대 표시)", fontsize=7.5, color=C1)
+    ax.annotate("", xy=(d - 0.06, 0.22), xytext=(0, 0), arrowprops=dict(arrowstyle="->", color="#555"))
+    ax.text(0.22, 0.02, "예상 최근접\n거리 200 m", fontsize=7.5, color="#555")
     ax.set_xlabel("조우 평면 x (km)"); ax.set_ylabel("조우 평면 y (km)")
     ax.set_title("조우 평면의 기하", fontsize=10)
     sig = np.logspace(np.log10(0.02), np.log10(5), 70)
     vals = np.array([pc(s) for s in sig])
     axs[1].loglog(sig * 1000, vals, color=C0, lw=1.8)
+    logfmt(axs[1], which="xy")
     axs[1].axhline(1e-4, color=C1, ls="--", lw=1); axs[1].text(25, 1.4e-4, "기동 검토 기준 예: 1×10⁻⁴", color=C1, fontsize=8)
     i = np.argmax(vals)
     axs[1].plot(sig[i] * 1000, vals[i], "o", color=C1)
-    axs[1].text(sig[i] * 1000 * 1.15, vals[i] * 1.3, f"최대 ≈ {vals[i]:.1e}\n(σ ≈ {sig[i]*1000:.0f} m)", fontsize=8)
+    axs[1].text(sig[i] * 1000 * 1.25, vals[i] * 0.25, f"최댓값 약 {vals[i]*1000:.1f}×10⁻³\n(σ 약 {sig[i]*1000:.0f} m)", fontsize=8)
     axs[1].set_xlabel("위치 불확도 σ (m)"); axs[1].set_ylabel("충돌확률 Pc")
     axs[1].set_ylim(1e-9, 1e-2); axs[1].grid(alpha=0.3, which="both")
     axs[1].set_title("최근접 200 m, R = 20 m 일 때 Pc와 σ", fontsize=10)

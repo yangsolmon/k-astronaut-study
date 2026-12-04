@@ -1,0 +1,507 @@
+{
+  "hoosf16": {
+    "short": "Anz-Meador·Opiela·Liou (2022)",
+    "cite": "Anz-Meador, P., Opiela, J., and Liou, J.-C. History of On-orbit Satellite Fragmentations, 16th Edition. NASA/TP-20220019160. Houston: NASA Johnson Space Center, Orbital Debris Program Office, December 2022.",
+    "url": "https://ntrs.nasa.gov/citations/20220019160",
+    "summary": [
+      "NASA 궤도 쓰레기 프로그램국(ODPO)이 1984년 초판 이래 개정해 온 궤도상 위성 파쇄 사건의 표준 목록으로, 16판의 자료 기준일은 2022년 5월 1일이다.",
+      "파쇄(breakup)를 '넓은 분리 속도를 동반하는 대개 파괴적인 분해'로, 이상 사건(anomalous event)을 '본체가 대체로 온전한 채 저속으로 물체가 떨어져 나가는 사건'으로 구분해 정의한다.",
+      "임무 관련 파편(mission-related debris)은 정상 운용 중 의도적으로 방출된 물체로, 미르 정거장의 323개, 웨스트포드 바늘 140여 개 같은 예외적 사례가 있으며 궤도상 물체의 약 8%를 차지한다고 적는다.",
+      "1957년 이후 267개 위성이 파쇄된 것으로 보이며(표 2.1에는 동일 물체의 두 사건을 포함해 268개 항목), 파쇄 파편은 궤도상 목록 물체 25,437개의 47%를 차지한다.",
+      "알려진 파쇄 원인은 추진계 관련(41.8%, 그중 SOZ 얼리지 모터 19.8%)과 의도적 파괴(22.8%)가 크고, 원인 미상이 29.1%에 이른다.",
+      "2001~2021년 사이 연평균 약 5건의 파쇄가 일어났으며, 델타 2단·무기 시험·코스모스 862급 사건 등 1980년대 파쇄의 4분의 1 이상을 차지한 원인은 경감 조치로 사라졌다고 평가한다.",
+      "가장 큰 10개 파편 구름이 궤도상 목록 물체의 28%를 차지하며, FY-1C·코스모스 1408 ASAT 시험과 이리듐 33–코스모스 2251 충돌 네 위성이 약 21%를 차지한다.",
+      "브리즈-M 상단 파쇄(2007)는 1,000개 이상이 관측되었으나 107개만 목록화되는 등, 타원궤도와 저고도 사건은 목록화가 체계적으로 과소하다는 점을 강조한다."
+    ],
+    "quotes": [
+      {
+        "orig": "A satellite breakup is the usually destructive disassociation of an orbital payload, rocket body, or structure, often with a wide range of separation velocities.",
+        "ko": "위성 파쇄란 궤도상의 탑재체, 로켓 본체 또는 구조물이 대개 파괴적으로 분해되는 것으로, 흔히 넓은 범위의 분리 속도를 동반한다.",
+        "loc": "p. 3"
+      },
+      {
+        "orig": "From one perspective, satellite breakups may be viewed as a measure of the effects of human activity on the environment, while anomalous events may be interpreted as a measure of the effects of the environment on human-made objects.",
+        "ko": "한 관점에서 보면, 위성 파쇄는 인간 활동이 환경에 미친 영향의 척도로, 이상 사건은 환경이 인공물에 미친 영향의 척도로 해석할 수 있다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "anzmeador2019": {
+    "short": "Anz-Meador (2019)",
+    "cite": "Anz-Meador, P. Root Cause Classification of Breakup Events 1961-2018. First International Orbital Debris Conference (IOC), Sugar Land, Texas, 9-12 December 2019. NTRS 20190033947.",
+    "url": "https://ntrs.nasa.gov/citations/20190033947",
+    "summary": [
+      "NASA 파쇄 이력(15판, 2018년 7월 기준 246건)을 바탕으로 파쇄의 근본 원인을 분류하고 경감 조치의 효과를 사례별로 검토한 논문이다.",
+      "로켓 본체와 위성에는 추진계, 압력 계통, 전력 계통, 반작용 휠, 히트파이프, 자폭용 화약 등 여러 저장 에너지원이 있어 폭발 파쇄의 원인이 된다고 정리한다.",
+      "가장 큰 원인 범주는 추진계 관련 폭발이지만 그 거의 절반이 프로톤 4단(블록 DM)의 SOZ 얼리지 모터라는 단일 유형에서 비롯되었다.",
+      "SOZ 장치는 50회의 폭발이 알려져 있고, 잔류 추진제의 과압 또는 공통 격벽 파손에 따른 자연발화성 추진제 혼합이 원인으로 지목된다.",
+      "코스모스 862급 위성은 지상과의 교신이 끊기면 작동하는 자폭 장치 때문에 1983년 이전 31기 중 18기가 파쇄되었고, 장치 제거 후에는 파쇄가 없었다.",
+      "DMSP 블록 5D2 위성은 9기 중 4기가 파쇄되었고, USA 109(2015) 조사에서 배터리 충전기 단락에 의한 배터리 파열이 원인으로 밝혀졌다.",
+      "델타·델타 II 2단은 1981년 델타 155 비행부터 잔여 추진제 소진 연소와 가스 배출을 도입한 뒤 파쇄율이 9%에서 1%로 떨어졌다.",
+      "경감 이전 비행이 목록 파편의 98.13%를, 이후 비행이 1.87%만을 만들어 패시베이션의 효과가 수치로 확인된다."
+    ],
+    "quotes": [
+      {
+        "orig": "Unlike accidental collisions, accidental explosions may be minimized by the implementation of debris mitigation standard practices.",
+        "ko": "우발적 충돌과 달리, 우발적 폭발은 쓰레기 경감 표준 관행을 이행함으로써 최소화할 수 있다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "odqn26_4": {
+    "short": "Anz-Meador (2022, ODQN)",
+    "cite": "Anz-Meador, P. The Influence of Fragmentations and Mission-related Objects on the Space Environment. Orbital Debris Quarterly News, Vol. 26, Issue 4, pp. 5-8, December 2022.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv26i4.pdf",
+    "summary": [
+      "HOOSF 16판의 주요 결과와 함께, ODPO가 새로 도입한 '임무 관련 물체(MRO)' 범주에 대한 연구를 요약한 ODQN 프로젝트 리뷰이다.",
+      "파쇄 파편은 고에너지 파쇄 사건의 산물인 파쇄 파편과 저에너지 방출(일명 '탈락') 사건의 산물인 이상 사건 파편으로 구성된다고 정의한다.",
+      "목록 파편 수 기준과 궤도 잔존 파편 수 기준의 상위 10대 파쇄 사건 표를 제시하며, 두 기준 모두 FY-1C가 1위이다.",
+      "STEP II 위성의 페가수스 HAPS 상단 파쇄는 발생 당시 최대 규모였으나 지금은 비교적 작은 파편 구름이 되었음을 예로 든다.",
+      "기준일(2022년 5월 1일)에 궤도상 물체의 거의 50%가 파쇄 파편이라고 적는다.",
+      "7,672개의 역사적 임무 관련 파편을 모체별로 다시 분류한 결과, 위성 관련과 로켓 본체 관련 비율이 거의 같았다.",
+      "위성 관련 임무 관련 파편에는 렌즈·방열기 덮개처럼 위성이 기능하는 데 필요한 물체와 위성이 살포한 물체가 포함되며, 대부분은 웨스트포드 바늘이다.",
+      "로켓 본체 관련 임무 관련 파편은 탑재체 덮개 계통(PES, 예: 아리안의 SYLDA), 지지·분리 구조물, 덮개, 분리 부품, 분리형 추진제 탱크 등 하위 범주로 나뉜다."
+    ],
+    "quotes": [
+      {
+        "orig": "Nearly 50% of all objects on orbit are fragmentation debris.",
+        "ko": "궤도상 모든 물체의 거의 50%가 파쇄 파편이다.",
+        "loc": "p. 6"
+      }
+    ]
+  },
+  "unmitig": {
+    "short": "UN COPUOS (2010)",
+    "cite": "United Nations Office for Outer Space Affairs. Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space. Vienna: United Nations, 2010 (COPUOS 2007년 채택, 유엔총회 결의 62/217로 승인).",
+    "url": "https://www.unoosa.org/pdf/publications/st_space_49E.pdf",
+    "summary": [
+      "유엔 우주공간평화이용위원회(COPUOS)가 채택한 7개 항목의 우주 쓰레기 경감 지침을 담은 공식 간행물이다.",
+      "서문에서 1994년 과학기술소위원회가 우주 쓰레기를 처음 의제로 다룬 이후의 논의 과정을 정리한다.",
+      "지침 1은 정상 운용 중 쓰레기 방출을 제한하도록 요구하며, 초기에는 센서 덮개·분리 장치·전개 부품이 의도적으로 방출되었다고 설명한다.",
+      "지침 2는 운용 단계의 파쇄 가능성을 최소화하도록 고장 양식을 피하는 설계와, 이상 징후 발견 시 폐기·패시베이션을 요구한다.",
+      "지침 3은 우발적 궤도 충돌 가능성을 제한하도록 요구한다.",
+      "지침 4는 장기 잔존 파편을 만드는 의도적 파괴를 피하고, 불가피할 경우 충분히 낮은 고도에서 하도록 한다.",
+      "지침 5는 저장 에너지로 인한 임무 후 파쇄를 막기 위해 모든 온보드 에너지원을 소진하거나 안전하게 만들 것을 요구한다.",
+      "목록화된 우주 쓰레기의 대부분이 위성과 발사체 궤도단의 파쇄에서 비롯되었고, 그중 다수가 저장 에너지를 지닌 채 방치된 물체였다고 진단한다."
+    ],
+    "quotes": [
+      {
+        "orig": "During the early decades of the space age, launch vehicle and spacecraft designers permitted the intentional release of numerous mission-related objects into Earth orbit, including, among other things, sensor covers, separation mechanisms and deployment articles.",
+        "ko": "우주 시대 초기 수십 년 동안 발사체와 우주선 설계자들은 센서 덮개, 분리 장치, 전개 부품 등 수많은 임무 관련 물체를 지구 궤도에 의도적으로 방출하는 것을 허용했다.",
+        "loc": "Guideline 1"
+      }
+    ]
+  },
+  "kellogg1993": {
+    "short": "Kellogg (1993)",
+    "cite": "Kellogg, J. W. The Solar Anomalous and Magnetospheric Particle Explorer (SAMPEX) Yo-Yo Despin and Solar Array Deployment Mechanism. The 27th Aerospace Mechanisms Symposium, NASA Ames Research Center, May 1993. NTRS 19940025142.",
+    "url": "https://ntrs.nasa.gov/citations/19940025142",
+    "summary": [
+      "NASA 고다드 우주비행센터의 소형 탐사선 SAMPEX에 쓰인 요요 디스핀 장치와 태양전지판 전개 장치의 설계·시험·비행 결과를 보고한 학회 논문이다.",
+      "요요 디스핀 장치는 한 쌍의 추와 케이블을 위성 둘레에 감아 두었다가 풀어 내어, 4단 분리 후 회전하던 위성의 회전율을 3 rpm 미만으로 낮추도록 요구되었다.",
+      "추는 전기 화약식 핀 풀러로 고정되어 있었고, 핀 풀러를 작동시키면 추가 풀려나 케이블이 감긴 방향의 반대로 풀린다.",
+      "케이블이 완전히 풀려 위성 반지름 방향에 이르면 위성에서 떨어져 날아가며, 각운동량과 운동에너지 보존에 의해 위성의 회전이 멈춘다.",
+      "디스핀 계통 전체(케이블, 추, 핀 풀러, 케이블 가이드 등)의 질량은 1.8 kg이었다.",
+      "케이블은 위성 둘레를 두 번 감았고, 이 케이블이 태양전지판의 1차 고정 장치를 겸해 디스핀과 전지판 전개가 한 동작으로 이어지도록 했다.",
+      "여러 단계의 지상 시험을 통해 디스핀 성능을 검증했다.",
+      "비행에서 장치가 성공적으로 작동했다고 보고한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Firing the pin pullers released the yo-yo weights, allowing the cables to unwind and fly free, thereby despinning the spacecraft.",
+        "ko": "핀 풀러를 작동시키자 요요 추가 풀려나 케이블이 풀리며 날아가 버렸고, 그 결과 위성의 회전이 멈추었다.",
+        "loc": "p. 2"
+      }
+    ]
+  },
+  "odqn17_4": {
+    "short": "NASA ODPO (2013a)",
+    "cite": "NASA Orbital Debris Program Office. West Ford Needles: Where are They Now? Orbital Debris Quarterly News, Vol. 17, Issue 4, pp. 3-4, October 2013.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv17i4.pdf",
+    "summary": [
+      "미국이 1960년대 초 수동 통신 시험을 위해 수억 개의 가는 구리선(쌍극자)을 궤도에 띄운 웨스트포드 계획의 잔해를 50년 만에 정리한 기사이다.",
+      "아틀라스-아제나로 두 차례(1961년 10월 21일, 1963년 5월 9일) 발사되었으며, 첫 번째 시도는 쌍극자가 퍼지지 않아 실패했다.",
+      "두 번째 시도(1963-14)에서는 길이 1.8 cm, 지름 0.00178 cm의 구리선 약 1억 2,000만~2억 1,500만 개를 약 3,600×3,680 km, 경사각 87.4°의 궤도에 방출했다.",
+      "사후 조사에서 계획된 4억 8,000만 개 중 25~45%만 제대로 퍼진 것으로 결론지었고, 나머지는 뭉친 덩어리로 남아 미국 우주감시망에 발견되었다.",
+      "1966년 이후 감시망은 두 번째 실험과 관련된 작은 물체 144개를 목록화했다.",
+      "개별 바늘은 태양복사압의 영향으로 몇 년 안에 재진입한 것으로 보이지만, 덩어리들은 그보다 훨씬 오래 궤도에 남았다.",
+      "기사 작성 시점에 46개의 덩어리가 궤도에 남아 있다고 적는다.",
+      "1989년 이후 골드스톤 레이더로 2~3 mm 크기의 작은 덩어리도 탐지해 왔다."
+    ],
+    "quotes": [
+      {
+        "orig": "The others were believed to have remained in clumps, which were later discovered by the SSN.",
+        "ko": "나머지(쌍극자)는 덩어리 상태로 남은 것으로 여겨지며, 이 덩어리들은 이후 우주감시망에 발견되었다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "johnson2009iss": {
+    "short": "Johnson (2009)",
+    "cite": "Johnson, N. The International Space Station and the Space Debris Environment: 10 Years on. 초록, Orbital Debris Quarterly News, Vol. 13, Issue 2, April 2009.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i2.pdf",
+    "summary": [
+      "국제우주정거장(ISS) 운용 10년 동안 정거장과 우주 쓰레기 환경의 상호작용을 정리한 발표 초록이다.",
+      "ISS가 궤도상에서 가장 두껍게 보호된 비행체로서 쓰레기 환경을 잘 견뎌 왔으며, 표면에서 작은 쓰레기와 유성체에 의한 초고속 충돌 흔적이 다수 관찰되었다고 적는다.",
+      "정거장 질량이 초기 20톤에서 10년 뒤 약 300톤으로 늘면서 예상 충돌률도 증가했다고 지적한다.",
+      "정거장 외부 전체를 체계적으로 촬영·검사한 적이 없어 충돌 흔적 대부분이 우연히 발견되었다는 한계를 언급한다.",
+      "ISS 자체도 의도적·비의도적으로 우주 쓰레기의 발생원이었다고 밝힌다.",
+      "1998년 11월부터 2008년 11월까지 미국 우주감시망이 ISS에서 나온 파편 65개를 공식 목록화했으며, 여기에는 잃어버린 카메라·소켓·공구 가방과 의도적으로 버린 장비, 낡은 우주복이 포함된다.",
+      "이 물체들의 평균 궤도 수명은 2개월 미만, 최대 15개월 남짓이었다.",
+      "누적 '파편·연(object-year)'은 거의 정확히 10으로, 파편 하나가 10년 동안 궤도에 있는 것과 같다."
+    ],
+    "quotes": [
+      {
+        "orig": "Inadvertently and deliberately, the ISS has also been the source of space debris.",
+        "ko": "비의도적으로, 또 의도적으로, ISS 역시 우주 쓰레기의 발생원이 되어 왔다.",
+        "loc": "p. 8"
+      }
+    ]
+  },
+  "odqn02_2": {
+    "short": "NASA ODPO (1997)",
+    "cite": "NASA Johnson Space Center. Orbital Debris Quarterly News, Vol. 2, Issue 2, April-June 1997 (Kessler, D. “The Search for a Previously Unknown Source of Orbital Debris”; Johnson, N. “Newly Recognized 1996 Breakup”; Jackson, A. and Bernhard, R. SRM 입자의 셔틀 창 충돌; “Rocket Body Components Survive Reentry” 수록).",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv2i2.pdf",
+    "summary": [
+      "1997년 2분기 ODQN으로, 이 장의 여러 발생원에 관한 초기 1차 기록을 담고 있다.",
+      "케슬러는 1989년 시작된 1 mm~10 cm 물체 측정에서 폭발·충돌 모델로 설명되지 않는 저속·구형 파편 집단이 850~1,000 km에서 발견되었음을 보고한다.",
+      "헤이스택 레이더로 이 파편 원천의 경사각이 63~67°로 RORSAT과 일치함을 밝히고, 냉각재인 나트륨-칼륨(NaK) 합금 누출 가설을 제시했다.",
+      "LDEF 재검사에서 NaK를 포함한 초고속 충돌 크레이터가, 레이더·광학 측정에서 NaK와 같은 밀도의 금속 구체 9개가 확인되었다.",
+      "존슨은 1991년 GTO에 남은 아리안 4 H10 상단(1991-003C)이 1996년 4~5월 파쇄되었음을 보고하며, 아리안의 GTO 상단 패시베이션은 1993년에야 시행되었다고 적는다.",
+      "잭슨과 번하드는 STS-50 셔틀 창 6번의 약 1 mm 크레이터 잔류물이 산화알루미늄으로, 100~150 μm 크기 고체 모터 입자 충돌의 첫 문서화 사례라고 보고한다.",
+      "LDEF 후면에서 발견된 약 1,000개 충돌 흔적 중 86%가 마이크론 크기 고체 모터 연소 생성물로 판정되었다.",
+      "1997년 1월 22일 재진입한 델타 2단(1996-024B)의 250 kg 이상 스테인리스강 주 추진제 탱크가 텍사스 조지타운 부근에, 30 kg 티타늄 가압 구체가 시귄 부근에 떨어졌다."
+    ],
+    "quotes": [
+      {
+        "orig": "This maneuver reduced the orbital lifetime of the stage from several hundred years to only nine months.",
+        "ko": "이 기동으로 이 상단의 궤도 수명은 수백 년에서 불과 9개월로 줄었다.",
+        "loc": "p. 4"
+      }
+    ]
+  },
+  "odqn11_2": {
+    "short": "NASA ODPO (2007)",
+    "cite": "NASA Orbital Debris Program Office. Orbital Debris Quarterly News, Vol. 11, Issue 2, April 2007 (2007년 2월 파쇄 사건 기사 및 “Publication of An Assessment of the Role of Solid Rocket Motors in the Generation of Orbital Debris” 수록).",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf",
+    "summary": [
+      "2007년 1~2월에 잇달아 일어난 위성 파쇄 사건들과 고체 로켓 모터 보고서 발간 소식을 담은 호이다.",
+      "2006년 2월 아랍샛 4A를 투입하던 프로톤의 브리즈-M 4단이 두 번째 점화에서 조기 정지한 뒤 재점화에 실패해 위성이 목표 궤도에 오르지 못했다.",
+      "약 2톤의 이 브리즈-M(2006-006B)은 발사 1주년을 9일 앞둔 2007년 2월 19일 495×14,705 km, 경사각 51.5° 궤도에서 폭발해 1,000개가 넘는 탐지 가능한 파편을 냈을 수 있다.",
+      "폭발 장면은 오스트레일리아의 천문가 최소 3명이 우연히 촬영했고, 희미한 파편 구름이 퍼지는 모습이 찍혔다.",
+      "폭발 원인은 엔진 고장 후 남은 추진제와 관련된 것으로 추정된다.",
+      "기사는 2월의 네 건의 우발적 파쇄 중 적어도 세 건은 임무 종료 시 패시베이션으로 막을 수 있었다고 지적한다.",
+      "추진계 고장 시 남은 추진제를 배출하는 예비 명령이 있었다면 브리즈-M 폭발도 막을 수 있었다고 본다.",
+      "같은 호는 NASA 기술보고서 'An Assessment of the Role of Solid Rocket Motors in the Generation of Orbital Debris'(NASA/TP-2007-213738) 발간을 알린다."
+    ],
+    "quotes": [
+      {
+        "orig": "Even in the case of the Briz-M malfunction, a backup command to vent unused propellants in the event of a propulsion system failure could have prevented the subsequent explosion.",
+        "ko": "브리즈-M 고장의 경우에도, 추진계 고장 시 쓰지 않은 추진제를 배출하는 예비 명령이 있었다면 이후의 폭발을 막을 수 있었을 것이다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "odqn27_1": {
+    "short": "NASA ODPO (2023)",
+    "cite": "NASA Orbital Debris Program Office. More 2022 Fragmentations. Orbital Debris Quarterly News, Vol. 27, Issue 1, pp. 1-2, March 2023.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv27i1.pdf",
+    "summary": [
+      "2022년 말에 일어난 파쇄 사건들을 보고한 기사로, 중심은 장정 6A(CZ-6A) 상단의 대규모 파쇄이다.",
+      "중국 기상위성 윈하이-3을 투입한 CZ-6A 상단(2022-151B, 건조 질량 약 5,800 kg)이 2022년 11월 12일 05:24~05:29 GMT경 파쇄되었다.",
+      "파쇄 당시 상단의 원지점·근지점·경사각은 약 847 km, 813 km, 98.8°였다.",
+      "2023년 1월 말까지 미국 제18우주방어대대가 533개 파편을 목록화했다.",
+      "가바드 다이어그램상 파편은 대부분 600~1,000 km에 모여 있고 약 300~1,600 km까지 퍼져 있다.",
+      "과거 지상 관측 자료에 비추어 목록 파편은 빙산의 일각이며, 1 mm 크기까지 수십만 개의 파편이 생겼을 것으로 본다.",
+      "높은 고도 때문에 이 파편들은 약 1,100 km 이하에서 운용하는 임무에 장기적이고 무시할 수 없는 악영향을 미칠 것이라고 평가한다.",
+      "533개라는 수치는 이 사건을 역사상 최악의 파쇄 사건 상위권에 올려놓는다."
+    ]
+  },
+  "odqn28_4": {
+    "short": "NASA ODPO (2024)",
+    "cite": "NASA Orbital Debris Program Office. Three New On-orbit Fragmentations. Orbital Debris Quarterly News, Vol. 28, Issue 4, pp. 1-2, October 2024.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv28i4.pdf",
+    "summary": [
+      "2024년 여름 미국 우주군 제18우주방어대대가 확인한 세 건의 궤도상 파쇄를 보고한 기사이다.",
+      "첫째는 2013년 발사되어 2022년 퇴역한 6톤급 러시아 원격탐사 위성 레수르스-P1으로, 2024년 6월 26일 약 388×353 km 궤도에서 파쇄되었다.",
+      "레수르스-P1은 고도가 낮아 많은 파편이 목록화 전에 재진입했으며, 8월 26일까지 목록화된 18개 중 17개가 이미 재진입했다.",
+      "둘째는 1987년 발사되어 2006년 퇴역한 700 kg급 DMSP 5D-2 F8 위성으로, 2024년 7월 19일 약 837×818 km 궤도에서 파쇄되어 4개 파편이 목록화되었다.",
+      "DMSP 5D-2·5D-3 계열과 같은 설계의 NOAA 위성들이 2004~2021년 큰 파쇄를 겪었고, 그 근본 원인은 배터리 관련일 가능성이 높다고 적는다.",
+      "셋째는 중국 첸판(千帆) 대형 군집의 첫 18기를 투입한 CZ-6A 상단(2024-140U, 건조 질량 약 5,800 kg)이다.",
+      "이 상단은 2024년 8월 6일 약 857×797 km, 경사각 89°의 궤도에서 파쇄되었다.",
+      "2024년 9월 15일까지 283개의 대형 파편이 목록화되었다."
+    ]
+  },
+  "odqn29_1": {
+    "short": "NASA ODPO (2025a)",
+    "cite": "NASA Orbital Debris Program Office. Two New On-orbit Fragmentations. Orbital Debris Quarterly News, Vol. 29, Issue 1, p. 1, February 2025.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv29i1.pdf",
+    "summary": [
+      "미국 우주군 우주부대(S4S)가 2024년 하반기에 확인한 두 건의 궤도상 파쇄를 보고한 짧은 기사이다.",
+      "첫째는 2018년 3월 1일 GOES-17을 투입한 아틀라스 V 센타우르 상단(2018-022B, 2.2톤)의 2024년 9월 6일 파쇄이다.",
+      "이 센타우르는 위성 분리 후 중궤도(MEO) 폐기 궤도로 성공적으로 이동한 상태였고, 파쇄 당시 원지점·근지점은 약 34,949 km와 7,622 km, 경사각은 9.3°였다.",
+      "10개 이상의 파편이 처음 식별되었으나 2025년 1월 13일까지 목록화된 것은 없었다.",
+      "비슷한 MEO 폐기 궤도의 다른 센타우르 두 기도 2018년 8월(2014-055B, 109개 목록화)과 2019년 4월(2018-079B, 214개 목록화)에 파쇄되었다.",
+      "기사는 이 센타우르 파쇄들의 원인이 패시베이션과 관련되었을 가능성이 높다고 본다.",
+      "둘째는 2024년 10월 19일 04:30 UTC경 정지궤도에서 운용 중이던 인텔샛 33e(2016-053B)의 파쇄이다.",
+      "파쇄 당시 인텔샛 33e는 원지점 35,797 km, 근지점 35,773 km, 경사각 0.037°의 궤도에 있었다."
+    ],
+    "quotes": [
+      {
+        "orig": "It is likely that the cause of the breakups was related to passivation.",
+        "ko": "이 파쇄들의 원인은 패시베이션과 관련되었을 가능성이 높다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "odqn30_3": {
+    "short": "NASA ODPO (2026)",
+    "cite": "NASA Orbital Debris Program Office. Orbital Debris Quarterly News, Vol. 30, Issue 3, September 2026 (“Breakup of ZQ-2E Upperstage”, p. 1; “The NASA Battery Passivation Workshop”, p. 5 수록).",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i3.pdf",
+    "summary": [
+      "2026년 9월호 ODQN으로, 최근 상단 파쇄와 배터리 패시베이션 논의를 담고 있다.",
+      "중국 주췌-2E(ZQ-2E) 상단(2026-128C)이 2026년 6월 9일 08:47 GMT에 탑재체 분리 직후 파쇄된 것으로 보인다고 보고한다.",
+      "파쇄 당시 상단의 원지점·근지점은 약 416 km와 327 km, 경사각은 54.53°였다.",
+      "2026년 7월 16일까지 7개 파편이 목록화되었고 그중 4개가 재진입했다.",
+      "같은 계열 로켓이 2025년 8월 이륙 몇 분 뒤 폭발한 적이 있다고 덧붙인다.",
+      "존슨우주센터에서 열린 NASA 배터리 패시베이션 워크숍은 배터리 패시베이션 요건의 이해와 이행이 일관되지 않다는 문제를 다루었다.",
+      "패시베이션의 핵심 목적을 1 mm보다 큰 장수명 파편의 생성 방지로 정리한다.",
+      "배터리 고장은 내·외부 단락, 과충전·과방전, 고온 노출, 기계적 손상 등으로 일어나며, PTC·CID·벤트 같은 내부 안전장치가 열폭주와 파편 생성을 완전히 막지 못한다고 지적한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Hard passivation, the historically preferred method, involves permanently disconnecting the battery from its charging source and draining it to a near-zero state of charge.",
+        "ko": "역사적으로 선호되어 온 하드 패시베이션은 배터리를 충전원에서 영구히 분리하고 충전 상태가 거의 0이 될 때까지 방전시키는 것이다.",
+        "loc": "p. 5"
+      }
+    ]
+  },
+  "manis2025": {
+    "short": "Manis·Matney (2025)",
+    "cite": "Manis, A., and Matney, M. An Updated Explosion Rate Methodology for Long-Term Orbital Debris Environment Modeling. Orbital Debris Quarterly News, Vol. 29, Issue 3, pp. 1-3, September 2025.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv29i3.pdf",
+    "summary": [
+      "NASA의 장기 환경 진화 모델 LEGEND에 쓰이는 폭발률 산정 방법을 시간 의존적 방식으로 갱신한 연구를 요약한 프로젝트 리뷰이다.",
+      "2024년 말까지의 역사적 파쇄 282건 가운데 214건이 우발적 폭발이었다고 적는다.",
+      "우발적 폭발에서 나온 파편이 역사적으로 목록 파편의 절반 이상을 차지해 왔다.",
+      "1961~2024년 동안 평균적으로 연간 약 3건의 폭발이 일어났다.",
+      "기존(2002년경) 모델은 물체 계열별로 배치 후 일정 기간 동안 일정한 폭발 확률을 주었다.",
+      "새 방법은 위성(S/C), 로켓 본체(R/B), SOZ 장치의 세 범주로 나누어 궤도 체류 시간에 따라 변하는 폭발률을 포아송 과정으로 적합한다.",
+      "SOZ는 역사적 파쇄에 대한 기여가 크고 시간에 따른 폭발 양상이 독특해 따로 다룬다.",
+      "자료 범위는 위성과 로켓 본체가 1995~2022년, SOZ가 사용 시작 연도인 1970년부터 2022년까지이며, 마지막으로 목록화된 SOZ 분리는 2012년이었다."
+    ],
+    "quotes": [
+      {
+        "orig": "On average, approximately three explosions per year occurred from 1961 through 2024.",
+        "ko": "1961년부터 2024년까지 평균적으로 해마다 약 3건의 폭발이 일어났다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "esa2025": {
+    "short": "ESA (2025)",
+    "cite": "European Space Agency. ESA Space Environment Report 2025 (웹 개요 기사). ESA Space Safety, 1 April 2025. 보고서 원문: ESA Space Debris Office, ESA's Annual Space Environment Report 2025.",
+    "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025",
+    "summary": [
+      "ESA 우주 쓰레기 사무국(SDO)이 2017년부터 매년 펴내는 우주 환경 보고서의 2025년판(2024년 말까지의 자료)을 소개하는 공식 기사이다.",
+      "약 4만 개의 물체가 우주감시망에 추적되며 그중 약 1만 1,000개가 운용 중인 탑재체라고 적는다.",
+      "1 cm보다 큰 우주 쓰레기는 120만 개 이상, 10 cm보다 큰 것은 5만 개 이상으로 추정된다.",
+      "2024년에는 여러 건의 대형 파쇄와 작은 파쇄가 일어나 한 해 동안 최소 3,000개 이상의 추적 물체가 더해졌다.",
+      "파쇄 원인별 추가 파편 수는 주로 연료(추진계)와 위성요격 시험(의도적)에 기인한다고 보고서 그림 3을 설명한다.",
+      "이러한 사건을 막으려면 연료와 배터리 충전이 남지 않도록 하는 패시베이션과 주요 궤도에서의 안전한 제거가 중요하다고 강조한다.",
+      "약 550 km 고도대에서는 위험한 쓰레기 수가 운용 위성 수와 같은 크기 수준이 되었다고 지적한다.",
+      "온전한 위성이나 로켓 본체가 평균 하루 세 번 이상 재진입하고 있다고 적는다."
+    ],
+    "quotes": [
+      {
+        "orig": "In 2024, there were several major fragmentation events, as well as several smaller ones.",
+        "ko": "2024년에는 여러 건의 대형 파쇄 사건과 함께 몇 건의 작은 파쇄 사건이 있었다.",
+        "loc": "웹 기사 'Fragmentations are still a problem' 절"
+      }
+    ]
+  },
+  "horstman2007": {
+    "short": "Horstman·Mulrooney (2007)",
+    "cite": "Horstman, M. F., and Mulrooney, M. An Analysis of the Orbital Distribution of Solid Rocket Motor Slag. 58th International Astronautical Congress, Hyderabad, 2007, IAC-07-6.2.03. NTRS 20070026735.",
+    "url": "https://ntrs.nasa.gov/citations/20070026735",
+    "summary": [
+      "궤도상 고체 로켓 모터(SRM)가 만드는 슬래그 입자의 궤도 분포와 시간 변화를 모델링한 NASA 연구자들의 논문이다.",
+      "SRM 추진제는 합성고무 결합제, 금속 알루미늄, 과염소산암모늄으로 이루어지며, 연소의 주 부산물은 10~100 μm의 분진으로 궤도 쓰레기 위험은 크지 않다고 설명한다.",
+      "그러나 침수형 노즐(immersion-type nozzle)을 쓰는 모터에서는 연소 중 고인 용융 Al2O3 슬래그가 연소 종료(tail-off) 때 노즐 밖으로 방출된다.",
+      "이 슬래그 입자는 주 연소의 전단력을 받지 않아 약 1 mm~5 cm로 연소 분진보다 훨씬 크다.",
+      "진공 지상 시험에서는 1 cm에 이르는 입자가 관측되었고, 준궤도 관측에서도 비슷한 크기가 추정되었다.",
+      "5 mm 입자는 ISS의 민감한 부위를, 3 mm 입자는 우주복을 관통할 수 있어 큰 입자의 분포를 아는 것이 중요하다고 지적한다.",
+      "SRM 방출물의 질량 분포는 이봉(bi-modal)이며, 이 연구는 큰 입자(1 mm~10 cm, 1 cm 중심의 분포)에 초점을 둔다.",
+      "역사적 SRM 발사 데이터베이스, 추진제 질량, 방출 위치와 시점을 결합해 궤도 집단을 모의했다."
+    ],
+    "quotes": [
+      {
+        "orig": "These particles are formed during SRM tail-off, or the termination of burn, by the rapid expansion, dissemination, and solidification of the molten Al2O3 slag pool accumulated during the main burn phase of SRMs utilizing immersion-type nozzles.",
+        "ko": "이 입자들은 SRM의 연소 종료(tail-off) 때, 침수형 노즐을 쓰는 SRM의 주 연소 단계 동안 고인 용융 Al2O3 슬래그가 급격히 팽창·산포·응고하면서 만들어진다.",
+        "loc": "p. 1 (Abstract)"
+      }
+    ]
+  },
+  "matney2019": {
+    "short": "Matney 외 (2019)",
+    "cite": "Matney, M., Anz-Meador, P., Murray, J., Miller, R., and Kennedy, T. The NaK Population: A 2019 Status. First International Orbital Debris Conference (IOC), Sugar Land, Texas, December 2019. NTRS 20190033494.",
+    "url": "https://ntrs.nasa.gov/citations/20190033494",
+    "summary": [
+      "구소련 레이더 해양정찰위성(RORSAT)에서 나온 나트륨-칼륨(NaK) 냉각재 방울 집단의 현황을 HUSIR 레이더 자료로 정리한 논문이다.",
+      "NaK 집단은 1990년대 초 골드스톤·헤이스택 레이더 자료에서 처음 확인되었으며, 수 mm에서 수 cm 크기의 전도성 구체가 경사각 65°, 고도 850~1,000 km의 원궤도에 모여 있었다.",
+      "레이더 편파(강한 주편파, 매우 약한 직교편파)로 구형임을 추정했고, 무중력에서 액체 방울이 각각 구체를 이룬 것으로 설명한다.",
+      "RORSAT(US-A)은 부크(Бук) 원자로를 썼고, 코스모스 1176(1980)부터 임무 종료 시 원자로 노심을 분리해 높은 폐기 궤도로 보냈다.",
+      "1차 냉각 회로의 NaK 13 kg 가운데 약 5.3 kg이 노심 분리 때 방출된 것으로 추정되며, TOPAZ 원자로를 실은 코스모스 1818·1867도 NaK를 방출했다.",
+      "표 1에 NaK를 낸 비행 목록과 각 비행의 목록화된 냉각재 물체 수를 제시한다.",
+      "편파비와 경사각 필터로 NaK를 일반 파편과 높은 신뢰도로 분리할 수 있어, 레이더 자료의 2차 보정에도 쓸 수 있다.",
+      "2014년 HUSIR 자료에서는 대기항력으로 이미 사라졌어야 할 6 mm 미만 방울이 높은 고도에 남아 있어, 노심을 분리하지 않은 RORSAT 등에서 지속적으로 누출되는 원천이 있을 가능성을 제기한다."
+    ],
+    "quotes": [
+      {
+        "orig": "While it was previously believed that atmospheric drag would start to clear this particular population in the near future, we now believe that NaK debris are not likely to be removed from the environment anytime soon, and will continue to contribute to the space debris risk at centimeter debris sizes below 1000 km altitude.",
+        "ko": "예전에는 대기항력이 가까운 미래에 이 집단을 치우기 시작할 것으로 믿었으나, 이제 우리는 NaK 파편이 당분간 환경에서 제거되지 않을 것이며 고도 1,000 km 이하에서 센티미터급 우주 쓰레기 위험에 계속 기여할 것이라고 본다.",
+        "loc": "p. 5"
+      }
+    ]
+  },
+  "odqn14_2": {
+    "short": "NASA ODPO (2010)",
+    "cite": "NASA Orbital Debris Program Office. Orbital Debris Success Story – A Decade in the Making. Orbital Debris Quarterly News, Vol. 14, Issue 2, pp. 1-2, April 2010.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv14i2.pdf",
+    "summary": [
+      "우주왕복선의 미소유성체·궤도 쓰레기(MMOD) 방호 강화가 실제 임무를 구한 사례를 소개한 기사이다.",
+      "2009년 STS-128 비행 후 검사에서 승무원실 창 14곳, 날개 앞전·노즈캡 최대 16곳, 화물칸 방열기 21곳의 충돌 흔적이 발견되었다.",
+      "그중 방열기 냉각관 바로 위의 크레이터는 1990년대의 방호 강화가 없었다면 프레온 냉각 회로를 뚫어 조기 귀환을 강요했을 것이다.",
+      "왕복선은 1970년대에 설계되어 원래 미소유성체 방호 요건만 갖고 있었다.",
+      "운용 초기부터 궤도 쓰레기 손상이 나타나기 시작했다.",
+      "최초의 중대한 충돌은 1983년 STS-7 임무에서 창을 손상시킨 0.2 mm 페인트 조각이었다.",
+      "그 창은 다음 비행 전에 교체해야 했다.",
+      "1990년대 초 NASA는 BUMPER 코드로 비행 자세에 따른 표면별 손상 위험을 예측했다."
+    ],
+    "quotes": [
+      {
+        "orig": "The first significant impact was a 0.2-mm paint chip that damaged a window during the 1983 STS-7 mission and required the window to be replaced prior to re-flight.",
+        "ko": "최초의 중대한 충돌은 1983년 STS-7 임무 중 창을 손상시킨 0.2 mm 페인트 조각으로, 그 창은 다음 비행 전에 교체해야 했다.",
+        "loc": "p. 1"
+      }
+    ]
+  },
+  "matney2019ordem": {
+    "short": "Matney 외 (2019, ORDEM 3.1)",
+    "cite": "Matney, M., Manis, A., Anz-Meador, P., Gates, D., Seago, J., Vavrin, A., and Xu, Y.-L. The NASA Orbital Debris Engineering Model 3.1: Development, Verification, and Validation. First International Orbital Debris Conference (IOC), Sugar Land, Texas, December 2019. NTRS 20190033490.",
+    "url": "https://ntrs.nasa.gov/citations/20190033490",
+    "summary": [
+      "NASA의 궤도 쓰레기 공학 모델 ORDEM 3.1의 개발, 검증, 확인 과정을 설명한 논문이다.",
+      "ORDEM은 저궤도(2,000 km 이하)에서 10 μm 이상, 정지궤도에서 10 cm 이상 물체의 플럭스를 모델링한다.",
+      "ORDEM 3.0부터 쓰레기를 물질 밀도 범주로 나누어 위험을 평가하도록 했고, 3.1도 이를 유지한다.",
+      "모델 집단은 온전한 물체(위성·로켓 본체), 저밀도(1.4 g/cc) 파편, 중밀도(2.8 g/cc) 파편과 미세 파편, 고밀도(7.9 g/cc) 파편과 미세 파편, RORSAT의 NaK 냉각재 방울(0.9 g/cc)의 다섯 가지이다.",
+      "모델 입력은 미국 우주감시망 목록, HUSIR·HAX·골드스톤 레이더, MODEST 망원경 관측, 회수된 표면의 충돌 흔적 자료 등이다.",
+      "허블 우주망원경 베이 5의 MLI 덮개와 WFPC-2 방열기 같은 회수 표면이 작은 쓰레기 자료로 쓰였다.",
+      "NaK 집단은 지속적 누출 원천 가능성 때문에 미래 예측에서도 정상 상태로 다루었다.",
+      "정지궤도 영역의 파편은 MODEST 관측에서 파쇄 사건을 가정해 모델링했다."
+    ],
+    "quotes": [
+      {
+        "orig": "A major advancement in the development of ORDEM 3.0, and maintained for ORDEM 3.1, was the breakdown of debris into material density categories, which were incorporated to better assess the risk to spacecraft from different families of debris.",
+        "ko": "ORDEM 3.0 개발의 주요 진전이자 ORDEM 3.1에서도 유지된 것은 쓰레기를 물질 밀도 범주로 나눈 것으로, 이는 서로 다른 계열의 쓰레기가 우주선에 미치는 위험을 더 잘 평가하기 위해 도입되었다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "krisko2011": {
+    "short": "Krisko (2011)",
+    "cite": "Krisko, P. Proper Implementation of the 1998 NASA Breakup Model. Orbital Debris Quarterly News, Vol. 15, Issue 4, pp. 4-5, October 2011.",
+    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv15i4.pdf",
+    "summary": [
+      "1998년 개정된 NASA 파쇄 모델을 올바르게 구현하는 방법, 특히 질량 보존 처리를 설명한 ODQN 프로젝트 리뷰이다.",
+      "모델은 Johnson 외(2001)에 발표되었고 ODPO가 계속 사용 중이며, 다섯 개 국제 우주기관이 성공적으로 구현했다고 적는다.",
+      "파편 특성 길이를 독립 변수로 써서 모델을 관측 가능한 크기와 연결했다.",
+      "작은 파편에는 NASA 경험 자료에 근거한 면적질량비 분포를 적용한다.",
+      "폭발의 누적 크기 분포는 N(Lc) = S·6·Lc^-1.6이며, S는 폭발체 유형에 따른 0.1~1의 경험 계수이다.",
+      "충돌의 분포는 N(Lc) = 0.1·M^0.75·Lc^-1.71이며, 파국적 충돌에서는 M = Mt + Mp, 비파국적 충돌에서는 M = Mp·vimp^2(km/s)이다.",
+      "이 거듭제곱 법칙은 1 mm에서 1 m 이상까지 적용된다.",
+      "폭발식은 600~1,000 kg 상단 7개의 궤도상 폭발에서 도출되었으며, 1 m 이상에서는 장비 선반·압력 탱크·노즐 같은 소수의 큰 조각이 질량의 대부분을 차지한다."
+    ],
+    "quotes": [
+      {
+        "orig": "The NASA Breakup Model for on-orbit explosions and collisions was significantly updated in 1998 and is still in use by the NASA Orbital Debris Program Office today.",
+        "ko": "궤도상 폭발과 충돌에 대한 NASA 파쇄 모델은 1998년에 크게 개정되었으며, 오늘날까지 NASA 궤도 쓰레기 프로그램국이 사용하고 있다.",
+        "loc": "p. 4"
+      }
+    ]
+  },
+  "sakuraba2007": {
+    "short": "Sakuraba 외 (2007)",
+    "cite": "Sakuraba, K., Tsuruda, Y., Hanada, T., Liou, J.-C., and Akahoshi, Y. Investigation and Comparison between New Satellite Impact Test Results and NASA Standard Breakup Model. 2007 Hypervelocity Impact Symposium 발표 원고(학술지 투고본). NTRS 20070026093.",
+    "url": "https://ntrs.nasa.gov/citations/20070026093",
+    "summary": [
+      "규슈대학·NASA·규슈공업대학 연구진이 소형 위성 모형 두 기에 대한 충돌 시험 결과를 NASA 표준 파쇄 모델과 비교한 논문이다.",
+      "740 g의 15 cm 입방체 모형 위성에 40 g 알루미늄 구를 1.5 km/s로, 4 g 구를 4.4 km/s로 충돌시켰다.",
+      "두 시험의 충돌 에너지 대 표적 질량 비는 모두 약 55 J/g으로, NASA 기준(40 J/g 이상이면 파국적)에 따라 두 표적 모두 완전히 파쇄되었다.",
+      "각 시험에서 약 1,500개의 파편을 수집해 NASA 모델 2000년 개정판의 방법으로 분석했다.",
+      "NASA 모델의 충돌 크기 분포 N = 0.1 M^0.75 Lc^-1.71은 질량 12자릿수, 크기 4자릿수 이상에서 여섯 개 자료를 합리적으로 맞춘다고 소개한다.",
+      "NASA 모델의 충돌 자료 기반은 비파국적 2회, 파국적 3회의 실험실 시험과 1회의 궤도 충돌(P78/솔윈드)이다.",
+      "8 cm 미만 파편의 면적질량비 분포 함수(평균 μ와 표준편차 σ의 구간별 식)를 명시한다.",
+      "저속과 초고속 충돌의 질량 분포가 비슷해 넓은 속도 범위에 적용 가능한 일반 분포 모델을 개발할 수 있음을 시사한다."
+    ],
+    "quotes": [
+      {
+        "orig": "If the ratio is equal to or greater than 40 J/g, then the collision is catastrophic.",
+        "ko": "그 비가 40 J/g 이상이면 그 충돌은 파국적이다.",
+        "loc": "p. 3"
+      }
+    ]
+  },
+  "murray2019": {
+    "short": "Murray 외 (2019)",
+    "cite": "Murray, J., Cowardin, H., Liou, J.-C., Sorge, M., Fitz-Coy, N., and Huynh, T. Analysis of the DebriSat Fragments and Comparison to the NASA Standard Satellite Breakup Model. First International Orbital Debris Conference (IOC), Sugar Land, Texas, December 2019. NTRS 20190034081.",
+    "url": "https://ntrs.nasa.gov/citations/20190034081",
+    "summary": [
+      "현대식 저궤도 위성을 모사한 56 kg급 시험 위성 DebriSat의 초고속 충돌 시험 파편을 분석해 NASA 표준 위성 파쇄 모델(SSBM)과 비교한 논문이다.",
+      "기존 국방부·NASA 파쇄 모델은 1992년 SOCIT 시험(1960년대 해군 트랜싯 위성을 표적으로 사용)에 기반한다.",
+      "SOCIT 기반 모델은 오랫동안 구형 위성의 궤도상 사건을 비교적 잘 맞추었다.",
+      "그러나 이리듐 33, 펑윈-1C 등 현대 위성 파쇄의 관측과 모델 예측 사이에 차이가 나타나 새 시험이 필요해졌다.",
+      "2014년 NASA ODPO, 미 공군 우주미사일시스템센터, 에어로스페이스사, 플로리다대학이 공동으로 DebriSat 충돌 시험을 수행했다.",
+      "DebriSat은 현대 위성 설계 조사에 근거해 만들어졌고, MLI로 덮였으며 한쪽 면에 태양전지판 3장을 달았다.",
+      "2 mm 크기까지의 모든 파편을 수집해 형상, 밀도, 치수를 측정하고 있다.",
+      "특성 길이·질량 누적 분포, 면적질량비 분포, 특성 길이 대 질량 관계를 SSBM과 비교한다."
+    ],
+    "quotes": [
+      {
+        "orig": "Existing DOD and NASA satellite breakup models are based on a key laboratory test, the 1992 Satellite Orbital debris Characterization Impact Test, which has supported many applications and matched on-orbit events involving older satellite designs reasonably well over the years.",
+        "ko": "기존 국방부와 NASA의 위성 파쇄 모델은 핵심 실험실 시험인 1992년의 위성 궤도 쓰레기 특성화 충돌 시험(SOCIT)에 기반하며, 이 모델은 여러 해 동안 많은 응용을 뒷받침하고 구형 위성 설계가 관련된 궤도상 사건을 비교적 잘 맞추어 왔다.",
+        "loc": "Abstract"
+      }
+    ]
+  },
+  "chhabra2026": {
+    "short": "Chhabra·Beeson (2026)",
+    "cite": "Chhabra, A., and Beeson, R. A Probabilistic Modeling Framework for Transient Debris Outcomes in Low Lunar Orbits. arXiv:2609.21955 [stat.AP], September 2026.",
+    "url": "https://arxiv.org/abs/2609.21955",
+    "summary": [
+      "NASA 표준 파쇄 모델을 바탕으로 저달궤도(LLO)에서 파쇄 파편이 달에 충돌하거나 궤도에 남을 확률을 계산하는 틀을 제안한 프린스턴대학 논문이다.",
+      "논문의 2장은 EVOLVE 4.0 표준 파쇄 모델의 절차를 식으로 정리한다.",
+      "우발적 궤도상 파쇄에서 파편 수는 N = S·6·Lc,min^-1.6이며, 우발적 파쇄에 대해 S = 1을 쓴다.",
+      "모체를 알루미늄 밀도의 구로 가정해 최대 특성 길이를 정하고, 지수 -2.6의 거듭제곱 분포에서 Lc를 표본 추출한다.",
+      "면적질량비는 Lc ≥ 11 cm와 Lc ≤ 8 cm에 대한 분포와 그 사이의 연결 함수로 부여한다.",
+      "파편 면적은 Lc의 함수(A = 0.556945 Lc^2.0047077 등)로, 질량은 면적을 면적질량비로 나누어 구한다.",
+      "질량 보존을 위해 마지막 2~8개 파편을 거듭제곱 분포의 마지막 구간에서 따로 뽑는다.",
+      "분리 속도의 크기는 log10(Δv) ~ N(0.2 log10(A/m) + 1.85, 0.4)에서, 방향은 단위구 위에서 균일하게 뽑는다."
+    ]
+  },
+  "celestrak2026": {
+    "short": "CelesTrak SATCAT (2026)",
+    "cite": "Kelso, T. S. CelesTrak Satellite Catalog (SATCAT). 2026년 12월 2일 내려받은 전체 목록(약 71,500개 물체).",
+    "url": "https://celestrak.org/satcat/",
+    "summary": [
+      "CelesTrak이 미국 우주군 공개 목록(space-track.org)을 바탕으로 제공하는 인공 우주 물체 목록이다.",
+      "각 물체의 이름, 국제 식별부호, NORAD 목록 번호, 유형(탑재체·로켓 본체·파편·미상), 운용 상태, 소유 주체를 담는다.",
+      "발사일, 발사장, 재진입(소멸)일과 함께 궤도 주기, 경사각, 원지점·근지점 고도, 레이더 단면적 등이 포함된다.",
+      "국제 식별부호의 앞 8자리(연도-발사 번호)로 같은 발사에서 나온 물체를 묶을 수 있어, 파편을 모체 발사별로 집계할 수 있다.",
+      "재진입일이 비어 있는 물체를 궤도상 물체로 볼 수 있다.",
+      "2026년 12월 2일 기준 지구 궤도를 도는 물체는 약 35,300개이며, 이 중 파편이 약 12,500개, 로켓 본체가 약 2,400개이다(저자 집계).",
+      "목록에는 분석용·기밀 물체 등 공개되지 않은 물체가 빠져 있어 실제 추적 물체 수보다 적다.",
+      "유형 분류는 목록 관리 기관의 판단에 따르며, NASA HOOSF의 '임무 관련 파편'과 '파쇄 파편' 구분과는 일치하지 않는다."
+    ]
+  }
+}

@@ -132,6 +132,11 @@
     ],
     "quotes": [
       {
+        "orig": "The first accidental hypervelocity collision of two intact spacecraft occurred on 10 February, leaving two distinct debris clouds extending through much of low Earth orbit (LEO).",
+        "ko": "온전한 두 우주선 사이의 첫 사고성 초고속 충돌이 2월 10일 일어나, 저궤도(LEO)의 상당 부분에 걸쳐 뻗은 두 개의 뚜렷한 파편 구름을 남겼다.",
+        "loc": "p. 1"
+      },
+      {
         "orig": "The previous impacts involved an intact spacecraft or launch vehicle orbital stage with a smaller piece of debris and resulted in only a maximum of four cataloged debris being produced per event.",
         "ko": "앞선 충돌들은 온전한 우주선이나 발사체 궤도단이 더 작은 파편과 부딪힌 것이었고, 사건마다 등재 파편을 많아야 네 개만 만들었다.",
         "loc": "p. 2"

@@ -261,7 +261,7 @@ def build(chapters, make_pdf=True, out="우주쓰레기.pdf", bare=False):
     for c in chs:
         lof.append(f'<li class="l1"><a href="#c{c.num}">제{c.num}장 {esc(c.title)}</a></li>')
         for fid, label, cap in c.figs:
-            short = cap if len(cap) < 70 else cap[:68] + "…"
+            short = cap if len(cap) < 40 else cap[:38] + "…"
             lof.append(f'<li class="l2"><a href="#{fid}">{esc(label)}  {esc(short)}</a></li>')
     lof.append('</ul></nav>')
 

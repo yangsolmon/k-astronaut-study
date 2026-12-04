@@ -27,7 +27,7 @@
 @page frontnum:right { @top-right{content:none} @bottom-right { content: counter(page); font-size: 9pt; } }
 @page chapteropen { @top-right { content: none; } @top-left { content: none; } }
 
-html { font-family: "Noto Serif CJK KR", "NanumMyeongjo", serif; font-size: 9.8pt; line-height: 1.6; color: #1b1b1b; text-align: justify; word-break: keep-all; hyphens: auto; }
+html { font-family: "Noto Serif CJK KR", "NanumMyeongjo", serif; font-size: 9.5pt; line-height: 1.56; color: #1b1b1b; text-align: justify; word-break: keep-all; hyphens: auto; }
 body { margin: 0; }
 p { margin: 0 0 0.55em 0; text-indent: 0.8em; orphans: 2; widows: 2; }
 
@@ -39,7 +39,8 @@ p { margin: 0 0 0.55em 0; text-indent: 0.8em; orphans: 2; widows: 2; }
 .blankpage.last { break-after: auto; }
 
 /* ---- Front matter ---- */
-.front { page: frontnum; break-before: right; }
+.front { page: frontnum; break-before: page; }
+#preface, #toc { break-before: right; }
 .front h1.fronttitle { font-family: "NanumSquare_ac", sans-serif; font-size: 22pt; color: #0d2a52; border-bottom: 1.5pt solid #0d2a52; padding-bottom: 3mm; margin: 0 0 8mm 0; }
 .titlepage { page: front; break-before: right; text-align: center; padding-top: 55mm; }
 .titlepage p { text-indent: 0; text-align: center; }
@@ -57,7 +58,9 @@ nav.toc li.l3 { padding-left: 15mm; font-size: 8.6pt; color: #444; }
 nav.toc li.lx { font-family: "NanumSquare_ac", sans-serif; font-weight: bold; font-size: 10pt; margin-top: 2.5mm; color: #0d2a52; }
 nav.lof li { font-size: 7.6pt; padding-left: 0; line-height: 1.35; }
 nav.lof li.l1 { font-size: 8.6pt; margin-top: 2mm; }
-nav.lof { columns: 2; column-gap: 6mm; }
+nav.lof { columns: 3; column-gap: 5mm; }
+nav.lof li a::after { content: " " target-counter(attr(href), page); }
+nav.lof li.l2 { padding-left: 0; font-size: 7pt; }
 
 /* ---- Chapters ---- */
 section.chapter { break-before: right; counter-reset: footnote; }
@@ -76,7 +79,7 @@ h4 { font-size: 10.6pt; margin: 4.5mm 0 2mm 0; color: #23446e; }
 h2 .secnum, h3 .secnum, h4 .secnum { color: #c8642a; margin-right: 2.5mm; }
 
 /* ---- Footnotes (용어 설명, 장별 번호) ---- */
-.fn { float: footnote; font-family: "Noto Sans CJK KR", sans-serif; font-size: 7.6pt; line-height: 1.45; text-align: left; text-indent: 0; color: #222; font-weight: normal; font-style: normal; }
+.fn { float: footnote; font-family: "Noto Sans CJK KR", sans-serif; font-size: 7.3pt; line-height: 1.4; text-align: left; text-indent: 0; color: #222; font-weight: normal; font-style: normal; }
 .fn::footnote-call { content: counter(footnote); font-size: 6.5pt; vertical-align: super; line-height: 0; color: #c8642a; font-family: "NanumSquare_ac", sans-serif; }
 .fn::footnote-marker { content: counter(footnote) ") "; color: #c8642a; font-weight: bold; }
 .fn b.term { color: #0d2a52; }
@@ -86,7 +89,7 @@ a.en { font-size: 6.8pt; vertical-align: super; line-height: 0; color: #1d5fa8; 
 
 /* ---- Figures / tables ---- */
 figure { margin: 4mm 0 5mm 0; text-align: center; break-inside: avoid; }
-figure img { max-width: 100%; max-height: 165mm; }
+figure img { max-width: 90%; max-height: 145mm; }
 figure.half img { max-width: 72%; }
 figure.small img { max-width: 55%; }
 figure.full img { max-height: 210mm; }
@@ -120,7 +123,7 @@ li { margin-bottom: 0.8mm; text-indent: 0; }
 /* ---- Endnotes ---- */
 section.endnotes { margin-top: 8mm; }
 section.endnotes h2.en-title { border-bottom: 1.2pt solid #0d2a52; }
-.endnote { margin: 0 0 3.5mm 0; font-size: 8pt; line-height: 1.48; font-family: "Noto Sans CJK KR", sans-serif; text-align: left; }
+.endnote { margin: 0 0 3mm 0; font-size: 7.7pt; line-height: 1.42; font-family: "Noto Sans CJK KR", sans-serif; text-align: left; }
 .endnote .en-head { font-weight: bold; color: #0d2a52; text-indent: 0; margin: 0; break-after: avoid; }
 .endnote .en-head .n { color: #1d5fa8; margin-right: 1.5mm; }
 .endnote .en-cite { text-indent: 0; margin: 0.4mm 0 1mm 0; color: #222; }
@@ -134,8 +137,8 @@ section.endnotes h2.en-title { border-bottom: 1.2pt solid #0d2a52; }
 .endnote .en-url { font-size: 7.4pt; color: #1d5fa8; text-indent: 0; word-break: break-all; }
 
 /* ---- Back matter ---- */
-.backmatter { break-before: right; }
+.backmatter { break-before: page; }
 .glossary dt { font-family: "NanumSquare_ac", sans-serif; font-weight: bold; color: #0d2a52; font-size: 7.8pt; margin-top: 1mm; break-after: avoid; line-height:1.3; }
 .glossary dd { margin: 0 0 0 3mm; font-size: 7.2pt; line-height: 1.3; color:#444; }
-.glossary { columns: 3; column-gap: 5mm; }
+.glossary { columns: 3; column-gap: 5mm; text-align: left; }
 .glossary dd .pg { color: #666; font-size: 7.5pt; }

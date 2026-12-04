@@ -80,28 +80,6 @@
       }
     ]
   },
-  "greene2023": {
-    "short": "Greene (2023), ODQN 27-2",
-    "cite": "Greene, B. Two Years of Space Traffic: Current Trends in New Payloads and Debris in Orbit. Orbital Debris Quarterly News, Vol. 27, Issue 2, pp. 5-6, NASA ODPO, June 2023.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv27i2.pdf",
-    "summary": [
-      "NASA ODPO가 2021년 2분기부터 2023년 1분기까지 미 위성 목록에 새로 추가된 물체를 범주별로 분석한 글이다.",
-      "이 기간 분기마다 평균 975개의 새 추적 물체가 목록에 추가되었다.",
-      "새 물체의 37.8%는 기존 위성의 파쇄에서, 4.4%는 임무관련 물체에서, 2.8%는 로켓 상단과 궤도 투입 모터에서 나왔고 55.1%가 위성이었다.",
-      "파편 생성의 두 봉우리는 2021년 11월 코스모스 1408 위성요격 시험과 2022년 11월 장정 6A 상단 파쇄에 해당한다.",
-      "대형 컨스텔레이션(100기 이상) 발사는 대체로 일정한 수의 물체를 궤도에 올렸으며 전체 발사 위성의 절반 이상을 차지했다.",
-      "같은 기간 새로 목록에 오른 위성의 63.0%가 스타링크, 11.5%가 원웹이었다(그림 3).",
-      "위성의 거의 4분의 3이 대형 컨스텔레이션 소속이고, 나머지의 절반 이상은 100 kg 미만 소형 위성이었다.",
-      "저자는 이러한 추세 분석이 우주 정책 수립에 필요한 기초 정보가 된다고 강조했다."
-    ],
-    "quotes": [
-      {
-        "orig": "nearly three quarters of all payloads are members of a large constellation and over half of the remaining payloads have a mass of less than 100 kg each.",
-        "ko": "전체 위성의 거의 4분의 3이 대형 컨스텔레이션의 일원이고, 나머지 위성의 절반 이상은 각각 질량이 100 kg 미만이다.",
-        "loc": "p. 6"
-      }
-    ]
-  },
   "odqn28_4": {
     "short": "NASA ODPO (2024), ODQN 28-4",
     "cite": "NASA Orbital Debris Program Office. Three New On-orbit Fragmentations. Orbital Debris Quarterly News, Vol. 28, Issue 4, pp. 1-2, October 2024.",
@@ -120,11 +98,6 @@
       {
         "orig": "The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of the first 18 spacecraft for China’s Qianfan large constellation.",
         "ko": "세 번째 파쇄는 중국 첸판 대형 컨스텔레이션의 첫 위성 18기를 성공적으로 투입한 장정 6A(CZ-6A) 상단과 관련된 것이었다.",
-        "loc": "p. 1"
-      },
-      {
-        "orig": "As of 15 September 2024, 283 large fragments have been cataloged.",
-        "ko": "2024년 9월 15일 현재 대형 파편 283개가 목록에 등록되었다.",
         "loc": "p. 1"
       }
     ]
@@ -148,11 +121,6 @@
         "orig": "Within certain heavily populated altitude bands the density of active objects is now the same order of magnitude as space debris.",
         "ko": "위성이 밀집한 일부 고도대에서는 이제 운용 중인 물체의 밀도가 우주 쓰레기와 같은 자릿수에 이르렀다.",
         "loc": "Key 2025 takeaways"
-      },
-      {
-        "orig": "However, compared to previous years, a significant chunk of the active payloads in constellations are flying significantly lower, with about a quarter now in the sub-500 km altitude bands.",
-        "ko": "그러나 예년과 비교하면 컨스텔레이션 운용 위성의 상당 부분이 훨씬 낮은 고도에서 비행하고 있으며, 이제 약 4분의 1이 500 km 아래 고도대에 있다.",
-        "loc": "figure 2 설명"
       }
     ]
   },
@@ -220,11 +188,6 @@
       "이 연구의 '7등급' 기준은 이후 천문학계와 업계 논의의 기준점이 되었다."
     ],
     "quotes": [
-      {
-        "orig": "Future Starlink darkening plans may reach g ∼ 7 mag, a brightness level that enables nonlinear image artifact correction to well below background noise.",
-        "ko": "향후 스타링크 어둡게 하기 계획은 g 약 7등급에 이를 수 있는데, 이 밝기 수준이면 비선형 영상 결함을 배경 잡음보다 충분히 낮게 보정할 수 있다.",
-        "loc": "p. 1 (Abstract)"
-      },
       {
         "orig": "LEOsats should not be brighter than g ∼ 7 mag at any airmass.",
         "ko": "저궤도 위성은 어떤 대기 질량에서도 g 약 7등급보다 밝아서는 안 된다.",
@@ -298,43 +261,6 @@
       }
     ]
   },
-  "boley2021": {
-    "short": "Boley 외 (2021)",
-    "cite": "Boley, A., Lawler, S., Barmby, P., Di Francesco, J., Falle, A., Howse, J., Kavelaars, J. J., et al. Report on Mega-Constellations to the Government of Canada and the Canadian Space Agency. Independent Working Group of Astronomers (CASCA), 2021. arXiv:2104.05733.",
-    "url": "https://arxiv.org/abs/2104.05733",
-    "summary": [
-      "캐나다천문학회 산하 독립 작업반이 메가 컨스텔레이션 대응에 관해 캐나다 정부와 캐나다우주청에 제출한 권고 보고서이다.",
-      "메가 컨스텔레이션이 원격지 연결과 수색·구조 등에서 사회에 도움이 될 수 있음을 인정하면서도, 천문 관측과 밤하늘, 환경에 미치는 영향을 줄여야 한다고 본다.",
-      "캐나다는 발사국이 아니지만 시장 접근 인허가를 통제할 수 있다는 점을 정책 수단의 출발점으로 삼는다.",
-      "IAU '어둡고 조용한 하늘' 보고서의 권고를 국내외에서 우선 이행할 것을 첫째 권고로 제시했다.",
-      "메가 컨스텔레이션 사업자의 자국 방송·통신 허가 요건을 신속히 개정해 외부 효과를 평가하도록 권고했다.",
-      "허가 심사에서 박명·야간에 보이는 위성 수에 대한 기여, 대역 외 전파 방출, 재진입 지상 위험, 대기 영향 등을 함께 고려해야 한다고 했다.",
-      "지속가능한 개발에 대한 브룬틀란 보고서의 정의를 우주 개발에 적용하는 관점을 취한다.",
-      "발사국이 아닌 나라도 시장 접근 조건을 통해 우주 지속가능성에 기여할 수 있음을 보여 주는 정책 문서이다."
-    ],
-    "quotes": [
-      {
-        "orig": "Canada should with all due speed update its Licencing of Space Stations (LSS) requirements to appropriately evaluate requests by mega-constellation satellite companies to broadcast in Canada, and to identify externalities.",
-        "ko": "캐나다는 우주국 허가(LSS) 요건을 가능한 한 신속히 개정하여, 메가 컨스텔레이션 위성 기업이 캐나다에서 송신하겠다는 요청을 적절히 평가하고 외부 효과를 파악해야 한다.",
-        "loc": "p. 2"
-      }
-    ]
-  },
-  "spd3_2018": {
-    "short": "백악관 (2018), SPD-3",
-    "cite": "The White House. Space Policy Directive-3, National Space Traffic Management Policy. 18 June 2018. Federal Register, Vol. 83, No. 120, pp. 28969-28976 (21 June 2018).",
-    "url": "https://www.federalregister.gov/documents/2018/06/21/2018-13521/national-space-traffic-management-policy",
-    "summary": [
-      "미국 대통령이 2018년 6월 서명한 세 번째 우주정책 지침으로, 미국 최초의 국가 우주교통관리(STM) 정책이다.",
-      "우주가 점점 혼잡해지고 경쟁적으로 바뀌는 상황에서 우주상황인식(SSA)과 STM을 개선해 안전과 안정, 지속가능성을 확보하는 것을 목표로 한다.",
-      "기본적인 SSA 자료와 STM 서비스는 미국 정부가 무료로 제공하되, 상업 부문의 혁신과 서비스를 장려하는 원칙을 제시한다.",
-      "상무부가 공개 아키텍처 데이터 저장소를 통해 민간·국제 사용자에게 SSA 자료와 근접 접근 정보를 제공하는 역할을 맡도록 했다.",
-      "이에 따라 국방부가 수행하던 민간 대상 근접 접근 경보 업무를 민간 부처로 옮기는 과정이 시작되었다.",
-      "기동 능력, 추적 가능성, 신뢰성, 폐기 등을 고려한 안전 표준과 모범 관행을 개발하도록 했다.",
-      "미국 정부 궤도잔해 경감 표준 관행(ODMSP)을 갱신하도록 지시했으며, 이는 2019년 개정으로 이어졌다.",
-      "NASA의 근접 접근 평가 모범사례 핸드북(2020)과 상무부 TraCSS 사업의 정책적 근거가 되었다."
-    ]
-  },
   "nasa_ca2020": {
     "short": "NASA (2020), CA 모범사례 핸드북",
     "cite": "NASA. NASA Spacecraft Conjunction Assessment and Collision Avoidance Best Practices Handbook. NASA/SP-20205011318, December 2020.",
@@ -353,11 +279,6 @@
       {
         "orig": "Given the recent industry trend to extremely large satellite constellations, the individual reaching out to other O/Os is unlikely to scale adequately as such constellations continue to grow.",
         "ko": "최근 업계가 초대형 위성 컨스텔레이션으로 가는 추세를 고려하면, 담당자가 다른 운영자에게 개별적으로 연락하는 방식은 컨스텔레이션이 계속 커짐에 따라 충분히 확장되기 어렵다.",
-        "loc": "PDF p. 45"
-      },
-      {
-        "orig": "SPD-3 directs the movement of CA activities away from DOD to a Federal civil agency by 2024",
-        "ko": "SPD-3은 근접 접근 평가 업무를 2024년까지 국방부에서 연방 민간 기관으로 옮기도록 지시한다.",
         "loc": "PDF p. 45"
       }
     ]
@@ -562,28 +483,6 @@
       {
         "orig": "Thus, ROK, acknowledging the need for both technical and policy discussions, as well as for cooperation among all stakeholders, has become the first Asian country to join the GoF, further solidifying our commitment to global efforts in this regard.",
         "ko": "이에 대한민국은 기술적·정책적 논의와 모든 이해관계자 간 협력의 필요성을 인식하여 아시아 국가 최초로 우방국 그룹에 가입했으며, 이 분야의 국제적 노력에 대한 의지를 더욱 확고히 했다.",
-        "loc": "p. 2"
-      }
-    ]
-  },
-  "rok_stsc2025gen": {
-    "short": "대한민국 (2025), STSC 일반 발언",
-    "cite": "Republic of Korea. Statement on Agenda Item 3: General Exchange of Views. UN COPUOS Scientific and Technical Subcommittee, 62nd session, 3 February 2025.",
-    "url": "https://www.unoosa.org/documents/pdf/copuos/stsc/2025/Statements/3_Republic_of_Korea_revpdf.pdf",
-    "summary": [
-      "한국 정부가 COPUOS 과학기술소위원회 제62차 회의 일반 토의에서 한 발언이다.",
-      "2024년 5월 우주항공청(KASA)이 설립된 뒤 첫 국가우주위원회 회의를 열었다고 밝혔다.",
-      "위성 사업, 달·화성 탐사, 우주 수송 기술을 강화하는 종합 계획에 착수했다고 소개했다.",
-      "2024년 10월 제3차 위성정보 활용 종합계획을 채택해 재난 대응에 위성자료를 활용하는 기반을 마련했다.",
-      "KASI가 NASA와 함께 개발한 코로나그래프 CODEX를 발사했다고 밝혔다.",
-      "2024년 7월 부산에서 국제우주연구위원회(COSPAR) 총회를 열어 3,000명 이상이 참가했다고 소개했다.",
-      "NASA와 협력한 SPHEREx 관측선 발사와 ICG 연례회의 개최 계획도 언급했다.",
-      "한국이 책임 있는 우주활동국으로서 평화적 우주 이용에 기여하겠다고 밝혔다."
-    ],
-    "quotes": [
-      {
-        "orig": "Following the establishment of the Korea Aerospace Administration (KASA) in May, we successfully hosted our inaugural National Space Committee meeting",
-        "ko": "5월 우주항공청(KASA)이 설립된 데 이어, 우리는 첫 국가우주위원회 회의를 성공적으로 개최했다.",
         "loc": "p. 2"
       }
     ]

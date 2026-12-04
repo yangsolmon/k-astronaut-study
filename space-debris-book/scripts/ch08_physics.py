@@ -33,29 +33,37 @@ ax.set_xlim(0, 16); ax.set_ylim(0, 0.25); ax.legend(frameon=False, fontsize=8.5,
 save(fig, "encounter_speed.png")
 print(stats)
 
-# ---------- 2) 운동에너지: 충돌 속도에 따른 변화 ----------
-# (제1장 그림은 10 km/s 고정·지름별 막대. 여기서는 속도 축으로 보고, 위 1)의 중앙값을 표시)
+# ---------- 2) 운동에너지 ----------
 rho = 2.8  # g/cm3 알루미늄
+items = [("0.1 mm 입자", 0.01), ("1 mm 입자", 0.1), ("1 cm 입자", 1.0), ("10 cm 파편", 10.0)]
+def sci(x, unit):
+    e = int(np.floor(np.log10(x))); m = x / 10 ** e
+    if -2 <= e <= 3:
+        return f"{x:,.3g} {unit}"
+    return f"${m:.2g}\\times10^{{{e}}}$ {unit}"
+def mstr(g):
+    return f"{g/1000:,.3g} kg" if g >= 1000 else sci(g, "g")
 TNT = 4.184e6  # J/kg
-from matplotlib.ticker import FuncFormatter, LogLocator
 fig, ax = plt.subplots(figsize=(7.5, 3.4))
-V = np.linspace(1, 15, 300)
-for lab, dcm, col in [("지름 0.3 mm", 0.03, C5), ("지름 1 mm", 0.1, C4), ("지름 3 mm", 0.3, C3), ("지름 1 cm", 1.0, C1)]:
-    m = rho * np.pi / 6 * dcm ** 3 / 1000
-    ax.plot(V, 0.5 * m * (V * 1e3) ** 2, color=col, lw=1.8)
-    ax.text(15.15, 0.5 * m * (15e3) ** 2, lab, color=col, fontsize=8.5, va="center")
-ref = [(0.5 * 0.0042 * 900 ** 2, "소총탄(4.2 g, 900 m/s)"), (0.5 * 0.145 * (115 / 3.6) ** 2, "야구공(145 g, 시속 115 km)")]
-for (E, lab), xt, yf, va in zip(ref, [4.2, 2.3], [1.25, 0.75], ["bottom", "top"]):
-    ax.axhline(E, color=C2, ls="--", lw=0.9)
-    ax.text(xt, E * yf, lab, color=C2, fontsize=8, va=va)
-for vm, lab in [(stats[0][2], "ISS 고도 중앙값"), (stats[1][2], "태양동기궤도 중앙값")]:
-    ax.axvline(vm, color="0.45", ls=":", lw=1)
-    ax.text(vm + 0.1, 2e-2, f"{lab}\n{vm:.1f} km/s", fontsize=7.5, color="0.3")
-ax.set_yscale("log"); ax.set_xlim(1, 15); ax.set_ylim(1e-2, 3e5)
-ax.yaxis.set_major_locator(LogLocator(base=10, numticks=12))
-ax.yaxis.set_major_formatter(FuncFormatter(lambda x, p: f"$10^{{{int(round(np.log10(x)))}}}$"))
-ax.set_xlabel("충돌 속도 (km/s)"); ax.set_ylabel("운동에너지 (J, 로그 눈금)")
+names, ens = [], []
+for n, dcm in items:
+    m = rho * np.pi / 6 * dcm ** 3 / 1000  # kg
+    E = 0.5 * m * (10e3) ** 2
+    names.append(f"{n}\n(질량 {mstr(m*1000)})"); ens.append(E)
+bars = ax.barh(names, ens, color=[C5, C4, C3, C1])
+ax.set_xscale("log"); ax.set_xlabel("10 km/s 충돌 시 운동에너지 (J, 로그 눈금)")
+for b, E in zip(bars, ens):
+    ax.text(E * 1.4, b.get_y() + b.get_height() / 2, f"{sci(E, 'J')}  (TNT {mstr(E/TNT*1000)} 상당)", va="center", fontsize=8.5)
+ref = [(0.5 * 0.0042 * 900 ** 2, "소총탄(4.2 g, 900 m/s)"), (0.5 * 1500 * (100 / 3.6) ** 2, "승용차(1.5 t, 시속 100 km)")]
+for E, lab in ref:
+    ax.axvline(E, color=C2, ls="--", lw=1)
+    ax.text(E * 1.1, -0.62, lab, color=C2, fontsize=8, rotation=0, va="bottom")
+ax.set_xlim(1e-2, 1e9); ax.invert_yaxis()
+from matplotlib.ticker import FuncFormatter, LogLocator
+ax.xaxis.set_major_locator(LogLocator(base=10, numticks=12))
+ax.xaxis.set_major_formatter(FuncFormatter(lambda x, p: f"$10^{{{int(round(np.log10(x)))}}}$"))
 save(fig, "kinetic_energy.png")
+print([f"{e:.3g}" for e in ens], [f"{r[0]:.3g}" for r in ref])
 
 # ---------- 3) 탄도한계곡선 ----------
 # 단일벽: 0.44 cm Al6061-T6, BHN=95, Ct=5.1 km/s (6061-T6 일반 물성), 관통 k=1.8

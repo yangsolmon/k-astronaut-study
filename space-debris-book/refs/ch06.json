@@ -726,5 +726,27 @@
    "SATCAT 형식 문서는 각 열의 정의와 RCS 값의 출처가 미국 우주군 자료임을 설명한다."
   ],
   "quotes": []
+ },
+ "ussf2026": {
+  "short": "U.S. Space Force (2026)",
+  "cite": "U.S. Space Force (photo by Dave Grim). \"The Mighty Watchful Eye: Space Force Team Operates and Maintains Upgraded GEODSS System\" (photo and caption, DVIDS image 9863594, 15 June 2026). Wikimedia Commons.",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Mighty_Watchful_Eye-_Space_Force_Team_Operates_and_Maintains_Upgraded_GEODSS_System_(9863594).jpg",
+  "summary": [
+   "미 우주군이 공개한 GEODSS 뉴멕시코 시설 사진과 그 공식 설명문으로, 이 장의 오프너 사진 출처이기도 하다.",
+   "미 우주군 제2임무델타(Mission Delta 2) 예하 제15우주감시대대의 군인과 민간 인력이 화이트샌즈 미사일 시험장의 GEODSS를 운용·정비하는 모습을 담았다.",
+   "사진은 2026년 6월 15일 촬영되었다.",
+   "GEODSS는 궤도의 작고 어두운 위협을 빠르게 탐색하고 발견하고 추적하는 체계라고 설명한다.",
+   "GEODSS는 전 세계 세 곳에 있으며, 뉴멕시코 시설이 지상 광학 센서 체계(GBOSS) 업그레이드를 처음 받았다.",
+   "GBOSS 업그레이드는 시야를 두 배, 탐색 속도를 두 배로 늘리고 감도를 세 배 이상 높인다고 밝힌다.",
+   "하와이의 두 번째 GEODSS 시설은 2026년 4월 GBOSS 업그레이드를 마쳤다.",
+   "업그레이드로 중궤도, 정지궤도, 고궤도, 지구-달 궤도의 감시가 더 빠르고 넓고 선명해졌다고 설명한다."
+  ],
+  "quotes": [
+   {
+    "orig": "One of three locations around the globe, the New Mexico facility was the first to receive the Ground-Based Optical Sensor System (GBOSS) upgrade, which doubles the field of view, doubles the search speed and more than triples the sensitivity of what the U.S. Space Force can see on orbit.",
+    "ko": "전 세계 세 곳 가운데 하나인 뉴멕시코 시설은 지상 광학 센서 체계(GBOSS) 업그레이드를 처음 받았으며, 이 업그레이드는 미 우주군이 궤도에서 볼 수 있는 시야를 두 배로, 탐색 속도를 두 배로 늘리고 감도를 세 배 넘게 높인다.",
+    "loc": "사진 설명문"
+   }
+  ]
  }
 }

@@ -20,7 +20,7 @@ JOBS = [
     ('eglin_c6.jpg', 'ch06_photo_eglin.jpg', None),
     ('haystack.jpg', 'ch06_photo_haystack.jpg', None),
     ('odpo_modest-telescope.png', 'ch06_photo_modest.jpg', None),
-    ('tira.jpg', 'ch06_photo_tira.jpg', None),
+    ('tira.jpg', 'ch06_photo_tira.jpg', (0, 330, 1920, 1300)),
 ]
 for src, dst, box in JOBS:
     p = os.path.join(SRC, src)

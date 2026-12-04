@@ -131,12 +131,13 @@ section.endnotes h2.en-title { border-bottom: 1.2pt solid #0d2a52; }
 .endnote .en-head .n { color: #1d5fa8; margin-right: 1.5mm; }
 .endnote .en-cite { text-indent: 0; margin: 0.4mm 0 1mm 0; color: #222; }
 .endnote .en-sum { margin: 0.5mm 0 1mm 5mm; padding-left: 3mm; border-left: 1pt solid #b9c4d6; color: #333; }
-.endnote .en-sum p { text-indent: 0; margin: 0 0 0.6mm 0; }
+.endnote .en-sum p { text-indent: -3mm; padding-left: 3mm; margin: 0 0 0.6mm 0; }
+.endnote .en-sum p .b { display: inline-block; width: 3mm; text-indent: 0; }
 .endnote .en-label { font-weight: bold; color: #c8642a; font-size: 7.8pt; text-indent: 0; margin: 1mm 0 0.3mm 0; }
 .endnote .en-q { margin: 0.6mm 0 1mm 5mm; padding: 1mm 3mm; background: #fbf6f2; border-left: 1.5pt solid #c8642a; }
 .endnote .en-q p { text-indent: 0; margin: 0; }
 .endnote .en-q .orig { font-family: "Noto Serif", "Noto Serif CJK KR", serif; font-style: italic; }
-.endnote .en-q .ko { color: #333; margin-top: 0.5mm; }
+.endnote .en-q .ko { color: #333; margin-top: 0.5mm; text-indent: -3.4mm; padding-left: 3.4mm; }
 .endnote .en-url { font-size: 7.4pt; color: #1d5fa8; text-indent: 0; word-break: break-all; }
 
 /* ---- Back matter ---- */

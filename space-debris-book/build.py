@@ -226,7 +226,7 @@ class Chapter:
                 if r.get("summary"):
                     h.append('<p class="en-label">▣ 요지</p><div class="en-sum">')
                     for line in r["summary"]:
-                        h.append(f'<p>· {esc(line)}</p>')
+                        h.append(f'<p><span class="b">·</span>{esc(line)}</p>')
                     h.append('</div>')
                 qs = r.get("quotes") or []
                 if qs:

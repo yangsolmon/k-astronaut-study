@@ -65,28 +65,6 @@
    }
   ]
  },
- "odqn2021": {
-  "short": "NASA ODPO (2021)",
-  "cite": "NASA Orbital Debris Program Office. \"The NASA-DOD Orbital Debris Working Group (Virtual) Meeting, 30 September 2021\" (meeting report). Orbital Debris Quarterly News, Vol. 25, Issue 4, December 2021, p. 8.",
-  "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv25i4.pdf",
-  "summary": [
-   "2021년 9월 30일 비대면으로 열린 NASA–미 우주군(USSF) 궤도 쓰레기 실무그룹 회의를 요약한 보고다.",
-   "회의는 NASA ODPO와 미 우주군 우주작전사령부 작전평가부가 공동 주관했다.",
-   "NASA와 우주군이 스페이스 펜스 자료 수집과 그것이 SSN 목록에 기여한 바를 공동 발표했다.",
-   "스페이스 펜스는 콰절린 환초에 있는 S밴드 위상배열 우주감시 레이더로, 2020년 3월 초기 운용 능력에 도달했다고 적는다.",
-   "서오스트레일리아에 설치된 우주감시망원경(SST)은 초기 운용 능력을 향해 가고 있으며 2022년 말 운용이 예상된다고 소개되었다.",
-   "미 우주군은 위성 목록을 아홉 자리 목록 번호로 전환하는 과정을 보고했다.",
-   "발사와 대형 군집 위성 배치가 늘어 다섯 자리 번호가 빠르게 소진되면서 아홉 자리 전환을 앞당겨야 했다는 설명이 붙어 있다.",
-   "NASA 측은 ORDEM 4.0 개발, DebriSat, HUSIR·골드스톤 측정, ES-MCAT 현황을 발표했다."
-  ],
-  "quotes": [
-   {
-    "orig": "The Space Fence is an S-band, phased-array space surveillance radar located on Kwajalein Atoll that reached initial operational capability in March 2020.",
-    "ko": "스페이스 펜스는 콰절린 환초에 있는 S밴드 위상배열 우주감시 레이더로, 2020년 3월 초기 운용 능력에 도달했다.",
-    "loc": "p. 8"
-   }
-  ]
- },
  "matney2025": {
   "short": "Matney·Liou (2025)",
   "cite": "Matney, M., and Liou, J.-C. \"Overview of the Cataloged Population Over the Past 20 Years.\" Orbital Debris Quarterly News, Vol. 29, Issue 3, September 2025.",
@@ -310,7 +288,9 @@
    "공식 미국 우주군 SATCAT 번호가 101557에 이르렀으며, 새로 목록화되는 물체는 100000 이상의 여섯 자리 번호를 받아 TLE 형식으로는 GP 자료를 얻을 수 없다고 밝힌다.",
    "TLE는 전송 대역폭과 디지털 저장 공간이 극히 제한되던 시대에 궤도 전파에 필요한 최소한의 자료를 담도록 설계되었다고 설명한다.",
    "대안으로 CCSDS 궤도 평균요소 메시지(OMM, CCSDS 502.0-B-3)를 XML, KVN, JSON, CSV 등으로 제공한다.",
-   "미 우주군 제18우주방어대대(18 SDS) 계열은 내부적으로 아홉 자리 번호를 쓰며, 80000번대는 분석용(analyst) 물체에 쓰여 왔다고 설명한다.",
+   "미국 정부는 1970년대부터 SSN 관측을 SGP4에 맞춰 얻은 브라우어 평균 요소 형태의 GP 자료를 전 세계에 제공해 왔다고 배경을 설명한다.",
+   "당시 제18우주통제대대(18 SPCS)는 내부적으로 아홉 자리 번호로 전환했으며, 80000번대는 이름과 국제 식별부호가 없는 분석용(analyst) 물체에 쓰였다.",
+   "두 자리 연도 때문에 생긴 Y2K 문제는 연도 해석을 재정의하는 방식으로 피했을 뿐, 늦어도 2057년에 다시 닥친다고 지적한다.",
    "스페이스 펜스가 2020년 3월 27일 초기 운용 능력에 도달한 뒤 목록 물체 증가가 가속되었다는 맥락을 제시한다.",
    "CelesTrak의 GP 질의 기본 형식은 2026년 5월 9일부터 CSV로 바뀌었다."
   ],

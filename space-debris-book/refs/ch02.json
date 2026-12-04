@@ -359,63 +359,6 @@
       }
     ]
   },
-  "odqn28_4": {
-    "short": "NASA ODPO, ODQN 28-4 (2024)",
-    "cite": "NASA Orbital Debris Program Office. [Three on-orbit fragmentation events: Resurs P1, DMSP 5D-2 F8, CZ-6A 2024-140U]. Orbital Debris Quarterly News, Vol. 28, Issue 4, pp. 1-2, October 2024.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv28i4.pdf",
-    "summary": [
-      "2024년 여름 미 우주군 제18우주방위대대가 확인한 세 건의 궤도상 파쇄를 보고한 호이다.",
-      "2024년 6월 26일 퇴역한 러시아 지구관측위성 리소스-P1이 약 388×353 km 궤도에서 파쇄되었으나, 낮은 고도 탓에 파편 대부분이 곧 재진입하였다.",
-      "2024년 7월 19일 1987년 발사된 미국 기상위성 DMSP 5D-2 F8이 약 837×818 km 궤도에서 파쇄되었다.",
-      "2024년 8월 6일에는 중국 첸판(千帆) 대형 컨스텔레이션의 첫 18기를 올린 창정 6A 상단(2024-140U, 건조질량 약 5,800 kg)이 약 857×797 km 궤도에서 파쇄되었다.",
-      "2024년 9월 15일까지 창정 6A 상단의 큰 파편 283개가 목록화되었다.",
-      "같은 호의 학회 초록은 ODPO가 1979년 존슨우주센터에서 출범한 이래 잔해 연구·모형화·정책 개발의 선두에 있었다고 소개한다.",
-      "메가 컨스텔레이션 배치용 상단의 파쇄라는 새로운 유형의 위험을 보여 주는 사례이다."
-    ],
-    "quotes": []
-  },
-  "odqn29_1": {
-    "short": "NASA ODPO, ODQN 29-1 (2025)",
-    "cite": "NASA Orbital Debris Program Office. Two New On-orbit Fragmentations. Orbital Debris Quarterly News, Vol. 29, Issue 1, pp. 1-2, February 2025.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv29i1.pdf",
-    "summary": [
-      "미 우주군(S4S)이 2024년 하반기에 확인한 두 건의 새로운 궤도상 파쇄를 보고한 기사이다.",
-      "첫째는 2018년 GOES-17을 발사한 아틀라스 V 센타우어 상단(2018-022B)이 2024년 9월 6일 중궤도 폐기궤도에서 파쇄된 사건이다.",
-      "비슷한 중궤도 폐기궤도의 센타우어가 2018년 8월과 2019년 4월에도 파쇄된 바 있어 부동화 문제가 원인일 가능성이 있다고 본다.",
-      "둘째는 정지궤도에서 운용 중이던 인텔샛 33E(2016-053B)가 2024년 10월 19일 04:30 UTC경 파쇄된 사건이다.",
-      "파쇄 당시 인텔샛 33E의 궤도는 원지점 35,797 km, 근지점 35,773 km, 경사각 0.037°였다.",
-      "2025년 1월 13일까지 인텔샛 33E 파편 18개가 목록화되었다.",
-      "가동 중인 정지궤도 상용 위성이 파쇄된 드문 사례로, 정지궤도 환경 역시 안전하지 않음을 보여 준다(제5장 참조)."
-    ],
-    "quotes": [
-      {
-        "orig": "Intelsat 33E was launched in 2016 and was still operational when the breakup occurred.",
-        "ko": "인텔샛 33E는 2016년에 발사되었으며, 파쇄가 일어났을 때 아직 운용 중이었다.",
-        "loc": "p. 1"
-      }
-    ]
-  },
-  "odqn30_1": {
-    "short": "NASA ODPO, ODQN 30-1&2 (2026)",
-    "cite": "NASA Orbital Debris Program Office. Monthly Number of Cataloged Objects in Earth Orbit by Object Type; Satellite Box Score (as of 4 May 2026). Orbital Debris Quarterly News, Vol. 30, Issue 1 & 2, pp. 9, 14, July 2026.",
-    "url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv30i1.pdf",
-    "summary": [
-      "ODQN이 정기적으로 싣는 '물체 유형별 지구 궤도 목록 물체의 월별 수' 도표와 '위성 박스 스코어' 표의 2026년판이다.",
-      "도표는 미 우주감시망이 공식 목록화한 지구 궤도 물체 전체를 우주선, 파쇄 잔해, 로켓 상단, 임무 관련 잔해로 나누어 1957년부터 2026년 5월 3일까지 보여 준다.",
-      "'파쇄 잔해'에는 위성 파쇄 잔해와 이상 사건 잔해가, '임무 관련 잔해'에는 계획된 임무의 일부로 분리·방출된 모든 물체가 포함된다.",
-      "2007년과 2009년의 계단식 급증, 2020년대 우주선 수의 가파른 증가가 뚜렷하다.",
-      "2026년 5월 4일 기준 박스 스코어에 따르면 지구 궤도 목록 물체는 모두 33,098개이며, 그중 우주선(가동·비가동)은 18,189기, 로켓 상단과 기타 잔해는 14,909개이다.",
-      "국가별로는 미국 17,540개, 독립국가연합(러시아 등) 6,586개, 중국 5,633개 순이다.",
-      "공식 목록 기준의 장기 통계로서, 이 장의 SATCAT 재구성 결과를 검증하는 기준 자료로 쓰였다."
-    ],
-    "quotes": [
-      {
-        "orig": "This chart displays a summary of all objects in Earth orbit officially cataloged by the U.S. Space Surveillance Network.",
-        "ko": "이 도표는 미국 우주감시망이 공식적으로 목록화한 지구 궤도의 모든 물체를 요약해 보여 준다.",
-        "loc": "p. 9"
-      }
-    ]
-  },
   "odqn30_3": {
     "short": "NASA ODPO, ODQN 30-3 (2026)",
     "cite": "NASA Orbital Debris Program Office. Don Kessler Recognized with Honorary Doctorate. Orbital Debris Quarterly News, Vol. 30, Issue 3, pp. 1-2, September 2026.",

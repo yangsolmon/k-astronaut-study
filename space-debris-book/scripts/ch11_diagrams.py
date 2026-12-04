@@ -29,7 +29,7 @@ def arrow(ax, x1, y1, x2, y2, col="#444"):
 
 # ---------------- 1. ADR 임무 단계 ----------------
 fig, ax = plt.subplots(figsize=(7.8, 4.6), dpi=200)
-ax.set_xlim(0, 10); ax.set_ylim(0, 6); ax.axis("off")
+ax.set_xlim(0, 10.1); ax.set_ylim(0, 6); ax.axis("off")
 steps = [
     ("① 발사·궤도 투입", "표적과 같은 궤도면 근처로\n(궤도면 변경은 Δv가 매우 큼)"),
     ("② 위상 조정·원거리 랑데부", "지상 추적 궤도(TLE 등)와\n절대항법으로 수십~수 km까지"),
@@ -44,7 +44,7 @@ for (t, d), (x, y), c in zip(steps, pos, cols):
     box(ax, x, y + 1.15, 3.0, 0.75, t, c, fs=9.5)
     ax.text(x + 1.5, y + 0.55, d, ha="center", va="center", fontsize=8.0, color="#222", linespacing=1.4)
 arrow(ax, 3.22, 4.82, 3.48, 4.82); arrow(ax, 6.52, 4.82, 6.78, 4.82)
-arrow(ax, 8.3, 4.42, 8.3, 2.42)
+arrow(ax, 9.95, 4.42, 9.95, 2.42)
 arrow(ax, 6.78, 2.02, 6.52, 2.02); arrow(ax, 3.48, 2.02, 3.22, 2.02)
 ax.text(5.0, 3.0, "비협력 표적: 항법 보조장치·도킹 인터페이스·자세제어가 없음", ha="center", fontsize=8.2,
         color=C2, style="italic")
@@ -129,7 +129,7 @@ a.add_patch(Rectangle((0.6, 3.4), 1.6, 1.2, fc=C3, ec=C1))
 a.add_patch(Polygon([[2.2, 3.8], [6.5, 2.6], [6.5, 5.4], [2.2, 4.2]], fc=C4, alpha=0.45, ec="none"))
 a.add_patch(Ellipse((7.4, 4.0), 2.0, 1.4, fc="#c9b28a", ec="#6b5a3a"))
 a.add_patch(Polygon([[0.6, 3.8], [-0.0, 3.6], [-0.0, 4.4], [0.6, 4.2]], fc=C2, ec="none"))
-arrow(a, 8.5, 4.0, 9.7, 4.0, C2); arrow(a, 0.0, 6.2, -0.0, 6.2)
+arrow(a, 8.5, 4.0, 9.7, 4.0, C2)
 a.text(5, 7.2, "이온빔 셰퍼드", ha="center", fontsize=9.5)
 a.text(5, 1.4, "이온빔을 쏘아 표적을 밀고\n반대쪽 추력기로 거리 유지", ha="center", fontsize=7.4)
 a = axs[1]
@@ -141,7 +141,7 @@ for ang in (40, 60, 80):
     a.plot([7.0, 7.0 + 0.9 * np.cos(r)], [5.7, 5.7 + 0.9 * np.sin(r)], color=C2, lw=1)
 a.plot([0, 10], [0.8, 0.8], color="#2e8b57", lw=2)
 a.text(5, 7.2, "레이저 어블레이션", ha="center", fontsize=9.5)
-a.text(5.6, 1.6, "표면을 증발시킨 반동으로\n감속·궤도 변경(주로 1~10 cm)", ha="center", fontsize=7.4)
+a.text(6.9, 1.7, "표면을 증발시킨 반동으로\n감속·궤도 변경(주로 1~10 cm)", ha="center", fontsize=7.4)
 a = axs[2]
 a.add_patch(Rectangle((4.2, 5.8), 1.6, 1.0, fc=C3, ec=C1))
 a.plot([5.0, 5.0], [5.8, 1.6], color="#b8860b", lw=1.6)

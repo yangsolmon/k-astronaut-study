@@ -299,7 +299,8 @@ def esa_compliance():
     vals = [4, 50]
     b = ax.bar(["2024년 상태\n(2025년 보고서)", "2025년 상태\n(2026년 보고서)"], vals, color=[C4, C1], width=0.55)
     ax.axhline(1, color=C2, ls="--", lw=1.2)
-    ax.text(-0.42, 2.2, "지속 가능 기준선 = 1", color=C2, fontsize=8, ha="left")
+    ax.annotate("지속 가능 목표치 = 1", xy=(0.5, 1), xytext=(0.5, 16), color=C2, fontsize=8, ha="center",
+                arrowprops=dict(arrowstyle="->", color=C2, lw=1))
     for bb, v in zip(b, vals):
         ax.text(bb.get_x() + bb.get_width() / 2, v + 1.5, f"약 {v}", ha="center", fontsize=10, fontweight="bold")
     ax.set_ylim(0, 60)
